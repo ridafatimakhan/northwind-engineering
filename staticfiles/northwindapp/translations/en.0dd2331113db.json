@@ -1,0 +1,215 @@
+{
+    "home": "HOME",
+    "testimonials": "TESTIMONIALS",
+    "services": "SERVICES",
+    "reports": "REPORTS",
+    "projects": "PROJECTS",
+    "team": "TEAM",
+    "clients": "CLIENTS",
+    "contact": "CONTACT",
+    "login": "LOGIN",
+    "title": "WIND TURBINE ENGINEERING SERVICES",
+    "paragraph1": "Experienced engineers in wind turbine design, modeling, validation and certification.",
+    "paragraph2": "Specializing in aeroelastic modeling with OpenFAST and HAWC2.",
+    "learnMore": "Learn More",
+    "atYourService": "AT YOUR SERVICE",
+    "testimonialsHeading": "TESTIMONIALS",
+    "testimonial1": "Drew did some FAST modeling for us and delivered some much needed data very quickly. Communications from him were very timely, precise and professional. He confirmed what he understood to be done and proceeded to do exactly that in a very timely and precise way. He is extremely competent and a pleasure to work with. We would not at all hesitate to work with him again.",
+    "testimonial2": "We were recommended to work with Northwind Engineering back in 2019. We followed that advice and we have always been pleased with the work produced by Northwind Engineering since then. Drew Gertz has been very diligent and is always available on short notice to answer questions.",
+    "testimonial3": "EDGE Solutions has developed armourEDGE, a superior product to protect wind turbine blades, which features several valuable competitive advantages over alternative options. Northwind Engineering has been providing our business with analysis and expertise relating to wind turbine blade aerodynamics, aeroelasticity, and testing on an ongoing basis since 2019. We have found their input to be invaluable to the development and testing of our product. We appreciate their responsiveness and professionalism and look forward to continued collaboration.",
+    "testimonial4": "Drew Gertz (CEO, Principal Consultant) is an ambitious, high-energy individual skilled at developing collaborative industry relationships. He was able to assemble a team to produce high quality results that surpassed expectations. His motivation and drive ensure that Northwind Engineering delivers high quality, focused results.",
+    "testimonial5": "We have hired Northwind Engineering for a variety of tasks including loads modeling, mechanical design, structural analysis, measurements analysis, and certification support. They consistently deliver at or beyond expectations. They keep us well-informed throughout project execution, work well with our team, and deliver on time. We would highly recommend them.",
+    "testimonial6": "Northwind Engineering provided real value to our firm in the form of technical expertise and practical experience, particularly in wind turbine aeroelastic modeling and blade design. I would highly recommend them.",
+    "testimonial7": "We engaged with Northwind Engineering to provide us with an aeroelastic model to support an ongoing Type Certification. Drew kept us well informed throughout the project without any need for prompting, enabling us to trust the project was progressing on schedule. Drew surpassed expectations, delivering the project reports in advance of the proposed date. The professionalism and high levels of motivation mean we would not hesitate to use Northwind Engineering again in the future.",
+    "testimonial8": "Northwind Engineering built an aeroelastic model of our active pitch, variable speed turbine and ran a full set of IEC certification simulations to generate our complete load basis. They understood the unique challenges and technical uncertainties of generating loads for a new wind turbine. They worked with us to troubleshoot issues, made suggestions for improvement, and guided us with industry best practices. It felt like they were part of our team rather than an external consultant. This is the kind of unique service that I don’t think we would be able to get anywhere else. Perhaps most importantly, I found them to be honest and reasonably priced. We will continue working with them for future loads iterations.",
+    "weCanHelpYou": "WE CAN HELP YOU",
+    "servicesHeading": "SERVICES",
+    "service1": {
+        "title": "PERFORMANCE & LOADS CALCULATIONS",
+        "description": "Modeling and analysis of the entire turbine from specific cases to full certification load sets.",
+        "details": [
+            "AEROELASTIC MODELING ACCORDING TO IEC 61400-1 (OPENFAST, HAWC2)",
+            "SIMPLIFIED LOAD MODELING ACCORDING TO IEC 61400-2",
+            "AUTOMATED CLOUD-BASED SIMULATION INFRASTRUCTURE",
+            "POWER CURVE & AEP CALCULATIONS"
+        ]
+    },
+    "service2": {
+        "title": "POWER CURVE & LOADS VALIDATION",
+        "description": "Design validation using simulations and measurements",
+        "details": [
+            "MET MAST INSTALLATION AND MONITORING",
+            "PERFORMANCE TROUBLESHOOTING, DIAGNOSTICS AND SOLUTIONS",
+            "CONTROLLER TUNING",
+            "SITE SPECIFIC SIMULATIONS AND VALIDATION"
+        ]
+    },
+    "service3": {
+        "title": "NEW DESIGNS",
+        "description": "We can make sure you have the best offering",
+        "details": [
+            "CONCEPTUAL DESIGN EXPLORATION",
+            "SYSTEM LEVEL DESIGN & OPTIMIZATION",
+            "AERO-STRUCTURAL BLADE DESIGN OPTIMIZATION (NREL WISDEM)",
+            "2D & 3D DRAFTING",
+            "COMPONENT STRUCTURAL ANALYSIS (ANALYTICAL, FEA)",
+            "CERTIFICATION DOCUMENTATION"
+        ]
+    },
+    "service4": {
+        "title": "UPGRADES AND NEW TECHNOLOGIES",
+        "description": "Create new revenue streams with upgrade offerings",
+        "details": [
+            "AERODYNAMIC ROTOR UPGRADES (BLADE ADD-ONS) FOR INCREASED PRODUCTION",
+            "MODELING NEW FEATURES AND CONCEPTS",
+            "TECHNOLOGY DEVELOPMENT AND INTEGRATION"
+        ]
+    },
+    "haveALook": "HAVE A LOOK",
+    "sampleReports": "SAMPLE REPORTS",
+    "report1": {
+        "title": "POWER CURVES",
+        "description": "Power curves can be generated from aeroelastic simulations with uniform or turbulent inflow, or from measurements. Comparisons can be made to data from other sites, turbines, or configurations.",
+        "linkText": "Read More"
+    },
+    "report2": {
+        "title": "EXTREME LOADS",
+        "description": "Ultimate loads are generated by extracting the extremes from aeroelastic simulations of the design load cases defined by the certification standard (IEC 61400-1 or -2, ANSI/ACP 101, ClassNK, etc.). Contemporaneous loads tables are provided. A summary page is created for each channel providing graphical overviews of the extremes from all simulations, DLC specific extremes, as well as the specific simulations producing the top-10 highest loads.",
+        "linkText": "Read More"
+    },
+    "report3": {
+        "title": "FATIGUE LOADS",
+        "description": "Fatigue loads are generated by post-processing aeroelastic simulations of the design load cases defined by the certification standard (IEC 61400-1 or -2, ANSI/ACP 101, ClassNK, etc.). Lifetime damage equivalent loads (LDELs) are generated by rainflow counting the timeseries data and accumulating the damage from each cycle according to Miner’s Rule.",
+        "linkText": "Read More"
+    },
+    "weveDoneIt": "WE'VE DONE IT",
+    "projectExperience": "PROJECT EXPERIENCE",
+    "weHaveThePeople": "WE HAVE THE PEOPLE",
+    "network": "NETWORK",
+    "weWantToHearFromYou": "WE WANT TO HEAR FROM YOU",
+    "getInTouch": "GET IN TOUCH",
+    "readyToStart": "Ready to start your next project with us?",
+    "sendUsMessage":" Send us a message and we will get back to you as soon as possible!",
+    "contactForm": {
+        "fullName": "Full name:",
+        "emailAddress": "Email address:",
+        "phoneNumber": "Phone number:",
+        "message": "Message:",
+        "namePlaceholder": "Enter your name...",
+        "emailPlaceholder": "name@example.com",
+        "phonePlaceholder": "(123) 456-7890",
+        "messagePlaceholder": "Enter your message here...",
+        "Send": "Send"
+    },
+    "footerText1": "We appreciate the funding received from the European",
+    "footerText2": "Institute of Innovation and Technology (EIT).",
+    "teamMember1": {
+        "name": "Drew Gertz",
+        "role": "Founder, CEO Mechanical Engineer, MASc.",
+        "bio": "Over 10 years experience in wind turbine aeroelastics, rotor design and performance."
+    },
+    "teamMember2": {
+        "name": "Ali Hassan Khan",
+        "role": "Design & Simulation Engineer, PhD.",
+        "bio": "Expertise lies in crafting 3D CAD modeling. FEM/CFD simulations for design optimization."
+    },
+    "teamMember3": {
+        "name": "Michael Shives",
+        "role": "Simulation Engineer, PhD.",
+        "bio": "Specialist in fluid dynamics of turbines. Industry experience in simulation and analysis methods."
+    },
+    "teamMember4": {
+        "name": "Giorgio Demurtas",
+        "role": "Design Control Engineer, PhD",
+        "bio": "Specialist in wind turbine electrical, design, controls and measurements."
+    },
+    "teamMember5": {
+        "name": "Joseph M. Spossey",
+        "role": "Technical Expert Manager, B.Sc.",
+        "bio": "10 years experience at Intertek as a technical expert and manager of the global wind team."
+    },
+    "project1": {
+            "title":"AEROELASTIC SIMULATIONS OF 2.3MW WIND TURBINE FOR LIFETIME EXTENSION",
+            "title1": "AEROELASTIC SIMULATIONS OF 2.3MW",
+            "title2": "WIND TURBINE FOR LIFETIME EXTENSION",
+            "readMore": "Read More",
+            "projectDescription": "Description: This project involved the creation of an OpenFAST aeroelastic turbine model, tuning of variable speed, pitch regulated controller algorithms, and running simulations according to IEC 61400-1 fatigue requirements. The aim was to extend the lifetime of a 2.3MW wind turbine.",
+            "keyFeatures": "Key Features:",
+            "features": {
+                "feature1": "Creation of OpenFAST aeroelastic turbine model",
+                "feature2": "Tuning of controller algorithms",
+                "feature3": "Simulation of 1000s of scenarios",
+                "feature4": "Lifetime extension analysis methodology",
+                "feature5": "Development of custom Python scripts for post-processing"
+            }
+        },
+        "project2": {
+            "title": "AEROELASTIC SIMULATIONS OF 75KW WIND TURBINE FOR DESIGN LOADS",
+            "title1": "AEROELASTIC SIMULATIONS OF 75KW",
+            "title2": "WIND TURBINE FOR DESIGN LOADS",
+            "readMore": "Read More",
+            "projectDescription": "This project involved building up and tuning a fixed pitch, fixed speed model in OpenFAST, and performing loads and performance simulations using the FAST aeroelastic code to design loads for a 75kW wind turbine.",
+            "keyFeatures": "Key Features:",
+            "features": {    
+                "feature1": "Build up and tuning of fixed pitch, fixed speed model in OpenFAST",
+                "feature2": "Loads and performance simulations using FAST aeroelastic code",
+                "feature3": "Ran 1000s of simulations according to IEC 61400-1 fatigue and extreme loads requirements",
+                "feature4": "Full post-processing, analysis, and reporting"
+            }    
+        },
+        "project3": {
+            "title": "DEVELOPMENT OF PASSIVE MECHANICAL BLADE PITCH ANGLE CONTROL SYSTEM",
+            "title1": "DEVELOPMENT OF PASSIVE MECHANICAL",
+            "title2": "BLADE PITCH ANGLE CONTROL SYSTEM",
+            "readMore": "Read More",
+            "projectDescription": "Description: This project involved the development of an analytical model for design optimization, performing loads and performance simulations using the FAST aeroelastic code, and creating 3D CAD drawings, FEA analysis, and 2D production drawings for a passive mechanical blade pitch angle control system.",
+            "keyFeatures": "Key Features",
+            "features.feature1": "Development of analytical model for design optimization",
+            "features.feature2": "Loads and performance simulations using FAST aeroelastic code",
+            "features.feature3": "3D CAD drawings, FEA analysis, and 2D production drawings",
+            "features.feature4": "Integrated pitch angle sensor",
+            "features.feature5": "Prototype assembly",
+            "features.feature6": "Field validation on test turbine"
+        },
+        "project4": {
+            "title": "CERTIFICATION SUPPORT FOR 10KW WIND TURBINE (AWEA 9.1)",
+            "title1": "CERTIFICATION SUPPORT FOR",
+            "title2": "10KW WIND TURBINE (AWEA 9.1)",
+            "readMore": "Read More",
+            "projectDescription": "Description: This project involved providing certification support for a 10kW wind turbine according to the AWEA 9.1 standard, ensuring compliance with additional standards such as IEC 61400-2 and ClassNK.",
+            "keyFeatures": "Key Features",
+            "features":{
+                "feature1": "Simple load model calculations according to AWEA 9.1 standard (passes also IEC 61400-2 / ClassNK)",
+                "feature2": "Component stress analysis (analytical & FEA)",
+                "feature3": "Power curve & AEP calculations",
+                "feature4": "Certification documentation",
+                "feature5": "Cooperation with certification authorities (Intertek)"
+              }
+        },
+        "project5": {
+            "title": "POWER CURVE AND LOADS VALIDATION & OPTIMIZATION",
+            "title1": "POWER CURVE AND LOADS",
+            "title2": "VALIDATION & OPTIMIZATION",
+            "readMore": "Read More"
+        },
+        "project6": {
+            "title": "BLADE AND UPGRADE KIT DESIGN",
+            "readMore": "Read More"
+        },
+        "project7": {
+            "title": "WIND TUNNEL ROTOR TESTING",
+            "readMore": "Read More"
+        },
+        "project8": {
+            "title": "DEVELOPMENT OF ACTIVE FLAP FOR WIND TURBINE",
+            "readMore": "Read More"
+        },
+        "project9": {
+            "title": "20KW WIND TURBINE DESIGN SUPPORT",
+            "readMore": "Read More"
+        },
+    "projectDetails": "PROJECT DETAILS",
+    "projectOverview": "Project Overview",
+    "backToProjects": "Back to Projects"
+
+}

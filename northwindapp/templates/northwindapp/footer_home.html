@@ -1,0 +1,203 @@
+         <!-- Load static files -->
+         {% load static %}  
+<footer id="footer">
+    <div class="container">
+    <!-- Centered content -->
+    <div class="row">
+        <div class="col-lg-12 text-center mb-3">
+            <div class="image-container">
+        <img src="{% static 'northwindapp/assets/clients/EITC.png' %}" alt="Image" class="footer-image"><br>
+        <p class="footer-text" >We appreciate the funding received from the European</p>
+        <p class="footer-text" >Institute of Innovation and Technology (EIT). </p>
+        </div>
+    </div>
+    </div>
+    <br><br>
+    <!-- Footer content -->
+    <div class="row">
+        <div class="col-lg-6 text-center">
+            <p>
+                <img src="{% static 'northwindapp/assets/logos/NWE.png' %}" alt="Icon" class="icon-img"> &copy; 2024 Northwind Engineering. All rights reserved.
+            </p>
+        </div>
+        
+        <div class="col-lg-6 text-center">
+            <ul class="footer-nav">
+                <li><a href="#page-top">HOME</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <li><a href="#" data-bs-toggle="modal" data-bs-target="#newsletterModal">JOIN NEWSLETTER</a></li>
+                <li><a href="https://www.linkedin.com/company/northwind-engineering/?trk=similar-pages&originalSubdomain=ee" target="_blank"><i class="bi bi-linkedin"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+<!-- Newsletter Modal -->
+<div class="modal fade" id="newsletterModal" tabindex="-1" role="dialog" aria-labelledby="newsletterModalLabel" aria-hidden="true">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+    <div class="modal-header">
+        <h5 class="modal-title" id="newsletterModalLabel" >Join Our Newsletter</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+    <div class="modal-body">
+        <form id="newsletterForm" method="post" action="{% url 'newsletter_signup' %}">
+            {% csrf_token %}
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-group"><br>
+                <label for="email">Email:</label>
+                <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+            </div><br>
+            <div class="form-group">
+                <label for="company">Company/Institution Name:</label><br>
+                <br><input type="text" class="form-control" id="company" name="company" autocomplete="organization" required>
+            </div><br>
+            <button type="submit" class="btn btn-newsletter-submit">Submit</button>
+        </form>
+    </div>
+    
+    <div class="modal-footer">
+        <button type="button" class="btn btn-newsletter" data-dismiss="modal" style="color: rgb(63, 120, 39) ;">Close</button>
+    </div>
+</div>
+</div>
+</div>
+
+
+<style>
+    .icon-img {
+        width: 30px; /* Adjust the size as needed */
+        height: auto; /* Maintain aspect ratio */
+        vertical-align: middle; /* Align with the text */
+        margin-right: 8px; /* Space between the icon and the text */
+
+    }
+    .text-center {
+        text-align: center; /* Align text to the left */
+    }
+
+#newsletterModal .modal-body {
+display: flex;
+flex-direction: column;
+justify-content: space-between; /* Distribute space between elements */
+height: 300px; /* Adjust height as needed */
+position: relative; /* Make sure to set position to relative for the button positioning */
+}
+
+
+#newsletterModal .modal-header h5 {
+color: rgb(63, 120, 39) !important; /* Change the modal title heading color */
+
+}
+
+#newsletterModal .modal-body label {
+color: black; /* Make form labels black */
+}
+
+#newsletterModal .modal-body input {
+border: 1px solid #ced4da; /* Add a border to input fields */
+border-radius: 4px; /* Add border radius to input fields */
+}
+
+#newsletterModal .modal-body .btn-newsletter-submit {
+background-color: rgb(63, 120, 39); /* Set button background color */
+color: white; /* Set text color */
+border: 1px solid black; /* Optional: Add border for visibility */
+padding: 10px 20px; /* Add padding */
+font-size: 16px; /* Font size */
+border-radius: 4px; /* Rounded corners */
+opacity: 1; /* Fully opaque */
+transition: background-color 0.3s ease; /* Smooth transition */
+cursor: pointer; /* Pointer cursor */
+align-self: flex-end; /* Align button to the end of the flex container */
+align: right;
+}
+
+/* Ensure visibility on hover */
+#newsletterModal .modal-body .btn-newsletter-submit:hover {
+background-color: black; /* Darker color on hover for better visibility */
+}
+
+/* Optional: Style the secondary button */
+#newsletterModal .modal-footer .btn-newsletter {
+background-color: rgb(63, 120, 39) !important; /* Customize the secondary button color */
+border: none; /* Remove button border */
+}
+
+</style>      
+
+
+
+{% comment %} script for newsletter {% endcomment %}
+
+        <script>
+        $(document).ready(function() {
+        // Function to get CSRF token from the HTML
+        function getCookie(name) {
+            let cookieValue = null;
+            if (document.cookie && document.cookie !== '') {
+                const cookies = document.cookie.split(';');
+                for (let i = 0; i < cookies.length; i++) {
+                    const cookie = cookies[i].trim();
+                    // Check if this cookie string begins with the name we want
+                    if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+
+        const csrfToken = getCookie('csrftoken');
+
+        $('#newsletterForm').on('submit', function(event) {
+            event.preventDefault();
+
+            $.ajax({
+                type: 'POST',
+                url: '{% url "newsletter_signup" %}',  // Use Django's URL template tag to get the URL
+                data: $(this).serialize(),
+                headers: {
+                    'X-CSRFToken': csrfToken  // Include CSRF token in the request header
+                },
+                success: function(response) {
+                    if (response.status === 'success') {
+                        alert(response.message);
+                        $('#newsletterModal').modal('hide');
+                    } else {
+                        alert(response.message);
+                    }
+                },
+                error: function() {
+                    alert('An error occurred. Please try again.');
+                }
+            });
+        });
+        });
+        </script>
+
+
+
+
+
+
+    <!-- Scroll-to-Top Button -->
+    <div class="row">
+        <div class="col-lg-12 text-left">
+        <a href="#top" class="scroll-to-top-btn"><i class="bi bi-arrow-up"></i></a>
+        </div>
+    </div>
+    </div>
+</footer>
+
+
+
+
+
+

@@ -1,0 +1,122 @@
+/* client_detail_styles.css */
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: rgb(63, 120, 39);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    border-bottom: 2px solid rgb(63, 120, 39);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: rgb(63, 120, 39);
+    font-size: 30px;
+
+}
+
+a {
+    color: rgb(63, 120, 39);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: rgb(63, 120, 39);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left:1100px;
+}
+
+.button-link:hover {
+    background-color: black !important;
+    color:white;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+form button {
+    background-color: rgb(63, 120, 39);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: black;
+
+}
+
+ul {
+    list-style-type:none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+li a {
+    font-weight: bold;
+
+}
+
+li span {
+    color: #999;
+}
+/* Custom styles for specific links */
+.report-actions a {
+    color: black;
+    font-weight: bold; /* Optional: to maintain the bold text style */
+}
+
+.report-actions a:hover {
+    text-decoration: underline;
+}
+/* Styles for Client Details Section */
+.client-details {
+    background-color: #e0e0e0; /* Grey background */
+    padding: 20px;             /* Padding around the content */
+    border-radius: 8px;        /* Rounded corners */
+    margin-bottom: 20px;       /* Space below the section */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.client-details p {
+    margin: 0;                 /* Remove default margin */
+    padding: 5px 0;            /* Padding for spacing between paragraphs */
+    font-size: 16px;           /* Adjust font size as needed */
+}
+
+.client-details p:first-of-type {
+    font-weight: bold;         /* Bold for the first item or heading */
+}

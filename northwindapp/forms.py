@@ -1,0 +1,93 @@
+from django import forms
+from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth import get_user_model
+from .models import Report
+from django.core.exceptions import ValidationError
+from django.conf import settings
+from django.core.validators import FileExtensionValidator
+from django.contrib.auth.forms import PasswordChangeForm
+
+
+CustomUser = get_user_model()
+
+class CustomUserCreationForm(UserCreationForm):
+    class Meta:
+        model = CustomUser
+        fields = ('email', 'full_name', 'phone_number', 'address', 'user_type')
+
+    password1 = forms.CharField(
+        label="Password",
+        strip=False,
+        widget=forms.PasswordInput,
+        help_text="Your password must contain at least 8 characters."
+    )
+
+    password2 = forms.CharField(
+        label="Password confirmation",
+        widget=forms.PasswordInput,
+        strip=False,
+        help_text="Enter the same password as before, for verification."
+    )
+
+    def clean_email(self):
+        email = self.cleaned_data.get('email')
+        if CustomUser.objects.filter(email=email).exists():
+            raise forms.ValidationError("This email address is already taken.")
+        return email
+    
+    def save(self, commit=True):
+        user = super().save(commit=False)
+        user.set_password(self.cleaned_data["password1"])  # Set the hashed password
+        if commit:
+            user.save()
+        return user
+    
+    #reports form
+class ReportForm(forms.ModelForm):
+    class Meta:
+        model = Report
+        fields = ['report_file', 'description']
+        validators = [
+            FileExtensionValidator(
+                allowed_extensions=['pdf', 'docx', 'xlsx', 'csv', 'pptx', 'zip', 'png', 'jpg']
+            )
+        ]
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['report_file'].required = False  # Allow updating without requiring a new file
+
+    def clean_report_file(self):
+        report_file = self.cleaned_data.get('report_file')
+        if report_file:
+            max_size = settings.FILE_UPLOAD_MAX_SIZE  # Use FILE_UPLOAD_MAX_SIZE for validation
+            if report_file.size > max_size:
+                raise forms.ValidationError("File size exceeds limit.")
+        return report_file
+
+    def save(self, commit=True):
+        instance = super().save(commit=False)
+        if not self.cleaned_data['report_file']:
+            instance.report_file = instance.report_file  # Retain existing file if not updated
+        if commit:
+            instance.save()
+        return instance
+    
+class PasswordChangeForm(PasswordChangeForm):
+    def __init__(self, user, *args, **kwargs):
+        super().__init__(user, *args, **kwargs)
+
+
+#cotact form for the index.html page
+class ContactForm(forms.Form):
+    name = forms.CharField(max_length=100)
+    email = forms.EmailField()
+    phone = forms.CharField(max_length=15)
+    message = forms.CharField(widget=forms.Textarea)        
+
+
+#form for newsletter
+class NewsletterForm(forms.Form):
+    name = forms.CharField(max_length=100, required=True)
+    email = forms.EmailField(required=True)
+    company = forms.CharField(max_length=100, required=True)   

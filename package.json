@@ -1,0 +1,17 @@
+{
+  "name": "northwind-engineering",
+  "version": "1.0.0",
+  "description": "Internship Django project for Northwind Enginnering.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wind",
+    "turbine",
+    "engineering",
+    "design"
+  ],
+  "author": "Rida Fatima",
+  "license": "ISC"
+}

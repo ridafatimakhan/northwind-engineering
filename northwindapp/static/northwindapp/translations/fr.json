@@ -1,0 +1,219 @@
+{
+    "home": "ACCUEIL",
+    "testimonials": "TÉMOIGNAGES",
+    "services": "SERVICES",
+    "reports": "RAPPORTS",
+    "projects": "PROJETS",
+    "team": "ÉQUIPE",
+    "clients": "CLIENTS",
+    "contact": "CONTACT",
+    "login": "CONNEXION",
+    "title": "SERVICES D'INGÉNIERIE DES ÉOLIENNES",
+    "paragraph1": "Ingénieurs expérimentés dans la conception, la modélisation, la validation et la certification des éoliennes.",
+    "paragraph2": "Spécialisé dans la modélisation aérodynamique avec OpenFAST et HAWC2.",
+    "learnMore": "En Savoir Plus",
+    "atYourService": "À VOTRE SERVICE",
+    "testimonialsHeading": "TÉMOIGNAGES",
+    "testimonial1": "Drew a réalisé des modélisations FAST pour nous et a livré des données très rapidement. Les communications de sa part étaient très ponctuelles, précises et professionnelles. Il a confirmé ce qu'il avait compris et a procédé exactement comme prévu de manière très rapide et précise. Il est extrêmement compétent et agréable à travailler avec. Nous n'hésiterions pas à retravailler avec lui.",
+    "testimonial2": "Nous avons été recommandés de travailler avec Northwind Engineering en 2019. Nous avons suivi ce conseil et nous avons toujours été satisfaits du travail produit par Northwind Engineering depuis lors. Drew Gertz a été très diligent et est toujours disponible à court terme pour répondre aux questions.",
+    "testimonial3": "EDGE Solutions a développé armourEDGE, un produit supérieur pour protéger les pales d'éoliennes, qui présente plusieurs avantages compétitifs précieux par rapport aux autres options. Northwind Engineering fournit à notre entreprise des analyses et une expertise en aérodynamique des pales d'éoliennes, en aérolastique et en tests de manière continue depuis 2019. Nous avons trouvé leur contribution inestimable pour le développement et les tests de notre produit. Nous apprécions leur réactivité et leur professionnalisme et nous nous réjouissons de continuer à collaborer.",
+    "testimonial4": "Drew Gertz (PDG, Consultant Principal) est une personne ambitieuse et dynamique, experte dans le développement de relations industrielles collaboratives. Il a pu assembler une équipe pour produire des résultats de haute qualité qui ont dépassé les attentes. Sa motivation et son dynamisme garantissent que Northwind Engineering fournit des résultats de haute qualité et ciblés.",
+    "testimonial5": "Nous avons engagé Northwind Engineering pour une variété de tâches, y compris la modélisation des charges, la conception mécanique, l'analyse structurelle, l'analyse des mesures et le soutien à la certification. Ils livrent systématiquement au niveau ou au-delà des attentes. Ils nous tiennent bien informés tout au long de l'exécution du projet, travaillent bien avec notre équipe et respectent les délais. Nous les recommandons vivement.",
+    "testimonial6": "Northwind Engineering a apporté une réelle valeur à notre entreprise en termes d'expertise technique et d'expérience pratique, en particulier dans la modélisation aérolastique des éoliennes et la conception des pales. Je les recommande vivement.",
+    "testimonial7": "Nous avons fait appel à Northwind Engineering pour nous fournir un modèle aérolastique afin de soutenir une certification de type en cours. Drew nous a bien informés tout au long du projet sans nécessiter de relance, nous permettant de faire confiance à la progression du projet dans les délais. Drew a dépassé les attentes, livrant les rapports du projet avant la date proposée. Le professionnalisme et le niveau élevé de motivation signifient que nous n'hésiterions pas à utiliser Northwind Engineering à nouveau à l'avenir.",
+    "testimonial8": "Northwind Engineering a construit un modèle aérolastique de notre éolienne à pas actif et à vitesse variable et a réalisé un ensemble complet de simulations de certification IEC pour générer notre base de charges complète. Ils ont compris les défis uniques et les incertitudes techniques de la génération de charges pour une nouvelle éolienne. Ils ont travaillé avec nous pour résoudre les problèmes, ont fait des suggestions d'amélioration et nous ont guidés avec les meilleures pratiques de l'industrie. On avait l'impression qu'ils faisaient partie de notre équipe plutôt qu'un consultant externe. C'est le genre de service unique que je ne pense pas que nous pourrions obtenir ailleurs. Peut-être surtout, je les ai trouvés honnêtes et à des prix raisonnables. Nous continuerons à travailler avec eux pour les itérations futures des charges.",
+    "weCanHelpYou": "NOUS POUVONS VOUS AIDER",
+    "servicesHeading": "SERVICES",
+    "service1": {
+        "title": "CALCULS DE PERFORMANCE & DE CHARGES",
+        "description": "Modélisation et analyse de l'ensemble de l'éolienne, des cas spécifiques aux ensembles de charges pour la certification.",
+        "details": [
+            "MODÉLISATION AÉROÉLASTIQUE CONFORMÉMENT À L'IEC 61400-1 (OPENFAST, HAWC2)",
+            "MODÉLISATION SIMPLIFIÉE DES CHARGES CONFORMÉMENT À L'IEC 61400-2",
+            "INFRASTRUCTURE DE SIMULATION AUTOMATISÉE BASÉE SUR LE CLOUD",
+            "COURBE DE PUISSANCE & CALCULS AEP"
+        ]
+    },
+    "service2": {
+        "title": "VALIDATION DE LA COURBE DE PUISSANCE & DES CHARGES",
+        "description": "Validation du design par des simulations et des mesures",
+        "details": [
+            "INSTALLATION ET SURVEILLANCE DU MAST MÉT",
+            "DÉPANNAGE DE LA PERFORMANCE, DIAGNOSTIC ET SOLUTIONS",
+            "AJUSTEMENT DU CONTRÔLEUR",
+            "SIMULATIONS ET VALIDATION SPÉCIFIQUES AU SITE"
+        ]
+    },
+    "service3": {
+        "title": "NOUVEAUX DESIGNS",
+        "description": "Nous pouvons nous assurer que vous avez la meilleure offre",
+        "details": [
+            "EXPLORATION DE CONCEPTUAL DESIGN",
+            "CONCEPTION ET OPTIMISATION AU NIVEAU SYSTÉME",
+            "OPTIMISATION DU DESIGN AÉRO-STRUCTUREL DES LAMES (NREL WISDEM)",
+            "DESSIN 2D & 3D",
+            "ANALYSE STRUCTURELLE DES COMPOSANTS (ANALYTIQUE, FEA)",
+            "DOCUMENTATION POUR LA CERTIFICATION"
+        ]
+    },
+    "service4": {
+        "title": "AMÉLIORATIONS ET NOUVELLES TECHNOLOGIES",
+        "description": "Créez de nouvelles sources de revenus avec des offres de mise à niveau",
+        "details": [
+            "AMÉLIORATIONS AÉRODYNAMIQUES DU ROTOR (ACCESSOIRES DE LAME) POUR UNE PRODUCTION ACCRUE",
+            "MODÉLISATION DE NOUVELLES FONCTIONS ET CONCEPTS",
+            "DÉVELOPPEMENT ET INTÉGRATION DE TECHNOLOGIES"
+        ]
+    },
+    "haveALook": "JETEZ UN ŒIL",
+    "sampleReports": "EXEMPLES DE RAPPORTS",
+    "report1": {
+        "title": "COURBES DE PUISSANCE",
+        "description": "Les courbes de puissance peuvent être générées à partir de simulations aérolastiques avec un flux uniforme ou turbulent, ou à partir de mesures. Des comparaisons peuvent être effectuées avec des données d'autres sites, turbines ou configurations.",
+        "linkText": "En Savoir Plus"
+    },
+    "report2": {
+        "title": "CHARGES EXTRÊMES",
+        "description": "Les charges ultimes sont générées en extrayant les extrêmes des simulations aérolastiques des cas de charge de conception définis par la norme de certification (IEC 61400-1 ou -2, ANSI/ACP 101, ClassNK, etc.). Des tableaux de charges contemporains sont fournis. Une page de résumé est créée pour chaque canal fournissant des vues graphiques des extrêmes de toutes les simulations, des extrêmes spécifiques aux DLC, ainsi que les simulations spécifiques produisant les 10 charges les plus élevées.",
+        "linkText": "En Savoir Plus"
+    },
+    "report3": {
+        "title": "CHARGES DE FATIGUE",
+        "description": "Les charges de fatigue sont générées par le post-traitement des simulations aérolastiques des cas de charge de conception définis par la norme de certification (IEC 61400-1 ou -2, ANSI/ACP 101, ClassNK, etc.). Les charges équivalentes de dommages sur la durée de vie (LDEL) sont générées en comptant les flux de pluie des données temporelles et en accumulant les dommages de chaque cycle selon la règle de Miner.",
+        "linkText": "En Savoir Plus"
+    },
+    "weveDoneIt": "NOUS L'AVONS FAIT",
+    "projectExperience": "EXPÉRIENCE DE PROJET",
+    "weHaveThePeople": "NOUS AVONS LES PERSONNES",
+    "network": "RÉSEAU",
+    "weWantToHearFromYou": "NOUS VOULONS AVOIR DE VOS NOUVELLES",
+    "getInTouch": "PRENEZ CONTACT",
+    "readyToStart": "Prêt à commencer votre prochain projet avec nous ? ",
+    "sendUsMessage":"Envoyez-nous un message et nous vous répondrons dès que possible !",
+    "contactForm": {
+        "fullName": "Nom complet:",
+        "emailAddress": "Adresse e-mail:",
+        "phoneNumber": "Numéro de téléphone:",
+        "message": "Message:",
+        "namePlaceholder": "Entrez votre nom...",
+        "emailPlaceholder": "nom@exemple.com",
+        "phonePlaceholder": "(123) 456-7890",
+        "messagePlaceholder": "Entrez votre message ici...",
+        "Send": "Envoyer"
+    },
+    "footerText1": "Nous apprécions le financement reçu de l'Union Européenne",
+    "footerText2": "Institut de l'Innovation et de la Technologie (EIT).",
+    "teamMember1": {
+        "name": "Drew Gertz",
+        "role": "Fondateur, CEO Ingénieur Mécanique,MASc.",
+        "bio": "Plus de 10 ans d'expérience dans l'aéroélasticité des éoliennes, la conception et la performance des rotors."
+    },
+    "teamMember2": {
+        "name": "Ali Hassan Khan",
+        "role": "Ingénieur Conception & Simulation, PhD.",
+        "bio": "Expertise en modélisation 3D CAD. Simulations FEM/CFD pour l'optimisation de la conception."
+    },
+    "teamMember3": {
+        "name": "Michael Shives",
+        "role": "Ingénieur Simulation, PhD.",
+        "bio": "Spécialiste en dynamique des fluides des turbines. Expérience industrielle dans les méthodes de simulation et d'analyse."
+    },
+    "teamMember4": {
+        "name": "Giorgio Demurtas",
+        "role": "Ingénieur Contrôle Conception, PhD",
+        "bio": "Spécialiste en électricité, conception, contrôles et mesures des éoliennes."
+    },
+    "teamMember5": {
+        "name": "Joseph M. Spossey",
+        "role": "Responsable Expert Technique, B.Sc.",
+        "bio": "10 ans d'expérience chez Intertek en tant qu'expert technique et responsable de l'équipe éolienne mondiale."
+    },
+    "project1": {
+        "title": "SIMULATIONS AÉROÉLASTIQUES D'UNE ÉOLIENNE DE 2,3MW POUR L'EXTENSION DE LA DURÉE DE VIE",
+        "title1": "SIMULATIONS AÉROÉLASTIQUES D'UNE ÉOLIENNE DE 2,3MW",
+        "title2": "POUR L'EXTENSION DE LA DURÉE DE VIE",
+        "readMore": "Lire la suite",
+        "projectDescription": "Description : Ce projet impliquait la création d'un modèle de turbine aérosélastique OpenFAST, l'ajustement des algorithmes de contrôle à vitesse variable et régulés en pas, et la réalisation de simulations conformément aux exigences de fatigue de la norme IEC 61400-1. L'objectif était de prolonger la durée de vie d'une éolienne de 2,3 MW.",
+        "keyFeatures": "Caractéristiques clés :",
+        "features": {
+            "feature1": "Création d'un modèle de turbine aérosélastique OpenFAST",
+            "feature2": "Ajustement des algorithmes de contrôle",
+            "feature3": "Simulation de milliers de scénarios",
+            "feature4": "Méthodologie d'analyse de l'extension de la durée de vie",
+            "feature5": "Développement de scripts Python personnalisés pour le post-traitement"
+        }
+    },
+    "project2": {
+        "title": "SIMULATIONS AÉROÉLASTIQUES D'UNE ÉOLIENNE DE 75KW POUR LES CHARGES DE CONCEPTION",
+        "title1": "SIMULATIONS AÉROÉLASTIQUES D'UNE ÉOLIENNE DE 75KW",
+        "title2": "POUR LES CHARGES DE CONCEPTION",
+        "readMore": "Lire la suite",
+        "projectDescription": "Ce projet a impliqué la création et le réglage d'un modèle à vitesse fixe et à pas fixe dans OpenFAST, ainsi que la réalisation de simulations de charges et de performance en utilisant le code aeroélastique FAST pour concevoir des charges pour une éolienne de 75 kW.",
+        "keyFeatures": "Caractéristiques clés :",
+        "features":{
+            "feature1": "Création et réglage d'un modèle à vitesse fixe et à pas fixe dans OpenFAST",
+            "feature2": "Simulations de charges et de performance en utilisant le code aeroélastique FAST",
+            "feature3": "Réalisation de milliers de simulations selon les exigences de fatigue et de charges extrêmes IEC 61400-1",
+            "feature4": "Post-traitement complet, analyse et rapport"
+        }
+    },
+    "project3": {
+        "title": "DÉVELOPPEMENT D'UN SYSTÈME DE CONTRÔLE D'ANGLE DE PAS DE PALE MÉCANIQUE PASSIF",
+        "title1": "DÉVELOPPEMENT D'UN SYSTÈME DE CONTRÔLE D'ANGLE",
+        "title2": "DE PAS DE PALE MÉCANIQUE PASSIF",
+        "readMore": "Lire la suite",
+        "projectDescription": "Description : Ce projet a impliqué le développement d'un modèle analytique pour l'optimisation de la conception, la réalisation de simulations de charges et de performances en utilisant le code aérolastique FAST, et la création de dessins CAD 3D, d'analyses FEA et de dessins de production 2D pour un système de contrôle d'angle de pales mécaniques passif.",
+        "keyFeatures": "Caractéristiques principales",
+        "features.feature1": "Développement d'un modèle analytique pour l'optimisation de la conception",
+        "features.feature2": "Simulations de charges et de performances en utilisant le code aérolastique FAST",
+        "features.feature3": "Dessins CAD 3D, analyse FEA et dessins de production 2D",
+        "features.feature4": "Capteur d'angle de pales intégré",
+        "features.feature5": "Assemblage du prototype",
+        "features.feature6": "Validation sur le terrain sur une turbine de test"
+    },
+    "project4": {
+        "title": "SUPPORT DE CERTIFICATION POUR ÉOLIENNE DE 10KW (AWEA 9.1)",
+        "title1": "SUPPORT DE CERTIFICATION POUR",
+        "title2": "ÉOLIENNE DE 10KW (AWEA 9.1)",
+        "readMore": "Lire la suite",
+        "projectDescription": "Description: Ce projet a consisté à fournir un soutien à la certification pour une éolienne de 10 kW conformément à la norme AWEA 9.1, en veillant à la conformité avec des normes supplémentaires telles que IEC 61400-2 et ClassNK.",
+        "keyFeatures": "Caractéristiques principales",
+        "features":{
+            "feature1": "Calculs simples du modèle de charge selon la norme AWEA 9.1 (conforme également à IEC 61400-2 / ClassNK)",
+            "feature2": "Analyse de stress des composants (analytique & FEA)",
+            "feature3": "Calculs de la courbe de puissance & AEP",
+            "feature4": "Documentation de certification",
+            "feature5": "Coopération avec les autorités de certification (Intertek)"
+        }
+    },
+    "project5": {
+        "title": "VALIDATION ET OPTIMISATION DES COURBES DE PUISSANCE ET DES CHARGES",
+        "title1": "VALIDATION ET OPTIMISATION DES ",
+        "title2": " COURBES DE PUISSANCE ET DES CHARGES",
+        "readMore": "Lire la suite"
+    },
+    "project6": {
+        "title": "CONCEPTION DE PALES ET DE KITS DE MISE À NIVEAU",
+        "readMore": "Lire la suite"
+    },
+    "project7": {
+        "title": "TEST DE ROTOR EN SOUFFLERIE",
+        "readMore": "Lire la suite"
+    },
+    "project8": {
+        "title": "DÉVELOPPEMENT D'UN VOLET ACTIF POUR ÉOLIENNE",
+        "readMore": "Lire la suite"
+    },
+    "project9": {
+        "title": "SUPPORT À LA CONCEPTION D'UNE ÉOLIENNE DE 20KW",
+        "readMore": "Lire la suite"
+    },
+    "projectDetails": "DÉTAILS DU PROJET",
+    "projectOverview": "Aperçu du projet",
+    "backToProjects": "Retour aux projets"
+
+
+
+} 
+
+

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+             <!-- Load static files -->
+             {% load static %}   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Consent</title>
+    <style>
+        #cookie-consent-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            border-top: 1px solid #ccc;
+            text-align: center;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            display: none; /* Initially hidden */
+            background-color: rgba(0, 0, 0, 0.7) !important; /* Black color with 90% opacity */
+            border: 1px solid black ;
+        }
+        #cookie-consent-banner h2 {
+            margin: 0 0 10px;
+            color: rgb(63, 120, 39);
+            padding-top: 20px;
+        }
+        #cookie-consent-banner p {
+            margin: 0 0 20px;
+            color: white;
+
+        }
+        #cookie-consent-banner label {
+            margin-right: 15px;
+            color: white;
+
+        }
+        #cookie-consent-banner button {
+            margin-left: 15px;
+            padding: 5px 10px;
+            cursor: pointer;
+            background: rgb(63, 120, 39);
+            color: white;
+            border: none;
+            border-radius: 3px;
+            width:100px;
+            font-size: 18px;
+        }
+        #close-banner {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background: transparent;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            color:rgb(63, 120, 39);
+        }
+        .button-container {
+            display: flex;
+            margin-top: 3px;
+            margin-bottom: 3px;
+            padding-left: -5%;
+        }
+        #cookie-consent-banner p {
+            margin-left: 5%; /* Adjust as needed */
+            margin-right: 5%; /* Adjust as needed */
+        }
+        
+         /* CSS for privacy policy banner */
+         #privacy-policy-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            border-top: 1px solid #ccc;
+            text-align: center;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            display: none; /* Initially hidden */
+            background-color: rgba(0, 0, 0, 0.8); /* Black color with 80% opacity */
+            border: 1px solid black;
+        }
+        /* Container box styling */
+        .policy-container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6); 
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+            text-align: left; /* Align text inside the container */
+            height:auto;
+        }
+        .policy-container h2  {
+            margin-top: 0; /* Remove top margin for better spacing */
+            color: rgb(63, 120, 39);
+            padding-top: 8px;
+            font-size: 20px;
+            text-align: center; /* Center align text */
+           justify-content: center; /* Center align text horizontally */
+        }
+        .policy-container p {
+            color:white; 
+            font-size: 15;
+            text-align: center; /* Center align text */
+           justify-content: center; /* Center align text horizontally */
+           line-height: 1.6; /* Improve readability */
+           margin-bottom: 0; /* Space between paragraphs */
+        }
+        /* Align email link to green color */
+        #privacy-policy-banner a {
+            color: rgb(63, 120, 39); /* Green color for email link */
+            text-decoration: underline; /* Remove underline from link */
+        }
+       /* Button inside the container */
+        #privacy-policy-banner button {
+            margin-top: 18px;
+            margin-right: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            background: rgb(63, 120, 39);
+            color: white;
+            border: none;
+            border-radius: 3px;
+            width: 50px;
+            font-size: 18px;
+            position: absolute; /* Position absolutely inside the container */
+            top: 10px;
+            right:240px; /* Align button to the left side of the container */
+        }
+
+        /* Close button outside the container */
+        #close-privacy-policy {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background: transparent;
+            border: none; /* Ensure the border does not display */
+            font-size: 18px;
+            cursor: pointer;
+            color: rgb(63, 120, 39);
+        }
+
+        /* Media Queries for Responsiveness */
+
+/* For Tablets and Smaller Screens */
+@media (max-width: 768px) {
+    /* Adjust Container Styling */
+    .policy-container {
+        padding: 15px;
+    }
+
+    .policy-container h2 {
+        font-size: 18px;
+    }
+
+    .policy-container p {
+        font-size: 14px;
+    }
+
+    /* Adjust Button Inside Container */
+    #privacy-policy-banner button {
+        width: 40px; /* Smaller button width for mobile screens */
+        height:30px;
+        right:10px;
+        top:10px;
+    }
+}
+
+/* For Mobile Screens */
+@media (max-width: 480px) {
+    /* Adjust Container Styling */
+    .policy-container {
+        padding: 20px;
+    }
+
+    .policy-container h2 {
+        font-size: 16px;
+    }
+
+    .policy-container p {
+        font-size: 12px;
+    }
+
+    /* Adjust Button Inside Container */
+    #privacy-policy-banner button {
+        width: 40px; /* Smaller button width for mobile screens */
+        height:30px;
+        right:10px;
+        top:0;
+    }
+}
+
+/* For Samsung Galaxy S8+ and similar devices (approximately 360px viewport width) */
+@media (max-width: 360px) {
+    /* Adjust Container Styling */
+    .policy-container {
+        padding: 10px;
+    }
+
+    .policy-container h2 {
+        font-size: 16px; /* Adjust font size for better readability */
+    }
+
+    .policy-container p {
+        font-size: 12px; /* Adjust font size for better readability */
+    }
+
+    /* Adjust Button Inside Container */
+    #privacy-policy-banner button {
+        width: 50px; /* Adjust button size for mobile screens */
+        height: 30px;
+        font-size: 16px; /* Slightly smaller font size for the button */
+    }
+}
+/* Media Queries for Devices with Resolution of 695 x 781 pixels */
+
+/* For devices with a viewport width around 695px */
+@media (max-width: 695px) and (max-height: 781px) {
+    /* Adjust Container Styling */
+    .policy-container {
+        padding: 15px;
+        margin: 10px; /* Provide some margin around the container */
+    }
+
+    .policy-container h2 {
+        font-size: 18px; /* Adjust font size for better readability */
+    }
+
+    .policy-container p {
+        font-size: 14px; /* Adjust font size for better readability */
+    }
+
+    /* Adjust Button Inside Container */
+    #privacy-policy-banner button {
+        width: 80px; /* Adjust button size for larger screens */
+        font-size: 16px; /* Slightly smaller font size for the button */
+    }
+
+    /* Additional adjustments if needed */
+    #privacy-policy-banner {
+        padding: 20px; /* Maintain consistent padding */
+    }
+}
+
+    </style>
+</head>
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=G-WYPJNJCGXC"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        
+<div id="cookie-consent-banner">
+    <button id="close-banner" onclick="hideCookieConsentBanner()">×</button>
+    <h2>Privacy Preference</h2><br>
+    <p>We use cookies and other services so that our website works reliably. We collect statistical data to understand and improve our website. By clicking "Save", you consent to the storage of cookies on your device in accordance with our Privacy Policy. You can update your cookie settings at any time under preferences.</p>
+    
+    <div>
+        <label>
+            <input type="checkbox" id="essential-cookies" checked disabled>
+            Essential
+        </label>
+        <label>
+            <input type="checkbox" id="analytics-cookies" checked enabled>
+            Analytics
+        </label>
+    </div>
+    <br>
+    <div class="button-container">
+        <button onclick="saveCookiePreferences()">Save</button>
+    </div>
+    <p><a href="#" onclick="showPrivacyPolicyBanner(); return false;" style="color:rgb(63, 120, 39);">Our Privacy Policy</a></p>
+</div>
+    <!-- Privacy Policy Banner -->
+    <div id="privacy-policy-banner">
+        <div class="policy-container">
+            <button id="close-privacy-policy" onclick="hidePrivacyPolicyBanner()">×</button>
+            <h2> Welcome to Northwind Engineering Policy!</h2>
+            <p>We collect essential and analytics cookies which helps in understanding how users interact with the website.</p>
+            <h2>How We Use Your Information</h2>
+            <p>The information we collect is used for various purposes, such as improving our website and services. Sending periodic emails and updates to subscribers who have joined our newsletter or contacted us through the contact form. Analyzing user behavior to enhance user experience.</p>
+            <h2>How We Protect Your Information</h2>
+            <p>We implement various security measures to ensure the protection of your personal information, including HTTPS/TLS encryption for data transmission.</p>
+            <h2>Third-Party Services</h2>
+            <p>We may use third-party services that have their own privacy policies. We are not responsible for the content or practices of these third parties.</p>
+            <h2>Your Rights</h2>
+            <p>You have the right to access, correct, or delete your personal information. Please contact us if you wish to exercise these rights.</p>
+            <h2>Contact Us</h2>
+            <p>If you have any questions or concerns, please contact us at: <a href="tel:+37255650147"> +372 5565 0147</a></p>
+            <!-- You can add more content as needed -->
+        </div>     
+    </div>
+<script>
+    let privacyPolicyRead = false;
+
+    function setCookie(name, value, days) {
+        const d = new Date();
+        d.setTime(d.getTime() + (days * 24 * 60 * 60 * 1000));
+        const expires = "expires=" + d.toUTCString();
+        document.cookie = name + "=" + value + ";" + expires + ";path=/";
+    }
+
+    function getCookie(name) {
+        const cname = name + "=";
+        const decodedCookie = decodeURIComponent(document.cookie);
+        const ca = decodedCookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) === ' ') {
+                c = c.substring(1);
+            }
+            if (c.indexOf(cname) === 0) {
+                return c.substring(cname.length, c.length);
+            }
+        }
+        return "";
+    }
+
+
+
+    function saveCookiePreferences() {
+        setCookie('essential-cookies', 'true', 365);
+        const analyticsCookies = document.getElementById('analytics-cookies').checked;
+        setCookie('analytics-cookies', analyticsCookies, 365);
+        if (analyticsCookies) {
+            loadAnalyticsAndGTM(); // Load Google Analytics and GTM scripts if consented
+        }
+        hideCookieConsentBanner(); // Hide banner after saving preferences
+    }
+
+    function hideCookieConsentBanner() {
+        setCookie('cookie-consent-dismissed', 'true', 365); // Mark banner as dismissed
+        document.getElementById('cookie-consent-banner').style.display = 'none';
+    }
+
+    function loadAnalyticsAndGTM() {
+        if (!getCookie('analytics-cookies')) return; // Only load if consent given
+        
+        // Load Google Analytics
+        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+        ga('create', 'YOUR_GA_TRACKING_ID', 'auto');
+        ga('send', 'pageview');
+
+        // Load Google Tag Manager
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','YOUR_GTM_ID');
+    }
+
+    function showPrivacyPolicyBanner() {
+        document.getElementById('cookie-consent-banner').style.display = 'none'; // Hide cookie consent banner
+        document.getElementById('privacy-policy-banner').style.display = 'flex';
+        privacyPolicyRead = false; // Reset flag when showing privacy policy
+    }
+    
+    function hidePrivacyPolicyBanner() {
+        document.getElementById('privacy-policy-banner').style.display = 'none';
+        if (!privacyPolicyRead) {
+            // Show cookie consent banner if privacy policy read but settings not saved
+            document.getElementById('cookie-consent-banner').style.display = 'flex';
+        }
+    }
+
+    window.onload = function() {
+        const essentialCookiesAccepted = getCookie('essential-cookies');
+        if (essentialCookiesAccepted === '') {
+            document.getElementById('cookie-consent-banner').style.display = 'flex'; // Ensure banner is shown if essential cookies are not accepted
+        } else {
+            document.getElementById('cookie-consent-banner').style.display = 'none';
+        }
+    
+        const analyticsCookiesAccepted = getCookie('analytics-cookies');
+        if (analyticsCookiesAccepted === 'true') {
+            loadAnalyticsAndGTM(); // Load analytics and GTM scripts if consented
+        }
+    }
+</script>
+
+
+</body>
+</html>

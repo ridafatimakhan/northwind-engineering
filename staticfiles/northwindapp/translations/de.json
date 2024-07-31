@@ -1,0 +1,220 @@
+{
+    "home": "STARTSEITE",
+    "testimonials": "REFERENZEN",
+    "services": "DIENSTLEISTUNGEN",
+    "reports": "BERICHTE",
+    "projects": "PROJEKTE",
+    "team": "TEAM",
+    "clients": "KUNDEN",
+    "contact": "KONTAKT",
+    "login": "ANMELDEN",
+    "title": "WINDTURBINE ENGINEERING SERVICES",
+    "paragraph1": "Erfahrene Ingenieure in der Windturbinen-Entwicklung, Modellierung, Validierung und Zertifizierung.",
+    "paragraph2": "Spezialisiert auf aeroelastische Modellierung mit OpenFAST und HAWC2.",
+    "learnMore": "Mehr Erfahren",
+    "atYourService": "ZU DIENSTEN",
+    "testimonialsHeading": "REFERENZEN",
+    "testimonial1": "Drew hat einige FAST-Modellierung für uns durchgeführt und uns sehr schnell benötigte Daten geliefert. Die Kommunikation von ihm war sehr zeitnah, präzise und professionell. Er bestätigte, was er verstand, dass es getan werden sollte, und fuhr fort, genau das auf eine sehr zeitnahe und präzise Weise zu tun. Er ist äußerst kompetent und eine Freude, mit ihm zu arbeiten. Wir würden auf keinen Fall zögern, wieder mit ihm zusammenzuarbeiten.",
+    "testimonial2": "Wir wurden 2019 empfohlen, mit Northwind Engineering zusammenzuarbeiten. Wir haben diesen Rat befolgt und waren seitdem immer zufrieden mit der Arbeit, die von Northwind Engineering produziert wurde. Drew Gertz war sehr fleißig und immer kurzfristig verfügbar, um Fragen zu beantworten.",
+    "testimonial3": "EDGE Solutions hat armourEDGE entwickelt, ein überlegenes Produkt zum Schutz von Windturbinenblättern, das mehrere wertvolle Wettbewerbsvorteile gegenüber alternativen Optionen bietet. Northwind Engineering hat unser Geschäft seit 2019 kontinuierlich mit Analysen und Expertise in Bezug auf die Aerodynamik der Windturbinenblätter, Aeroelastizität und Tests versorgt. Wir haben ihren Input als unschätzbar für die Entwicklung und Testung unseres Produkts empfunden. Wir schätzen ihre Reaktionsfähigkeit und Professionalität und freuen uns auf eine weiterhin enge Zusammenarbeit.",
+    "testimonial4": "Drew Gertz (CEO, Principal Consultant) ist eine ambitionierte, energiegeladene Person, die geschickte Beziehungen in der Branche entwickelt. Er konnte ein Team zusammenstellen, das hochwertige Ergebnisse lieferte, die die Erwartungen übertrafen. Seine Motivation und sein Antrieb sorgen dafür, dass Northwind Engineering qualitativ hochwertige, fokussierte Ergebnisse liefert.",
+    "testimonial5": "Wir haben Northwind Engineering für eine Vielzahl von Aufgaben wie Lastenmodellierung, mechanisches Design, Strukturanalysen, Messungsanalysen und Zertifizierungsunterstützung engagiert. Sie liefern konsequent zu oder über den Erwartungen. Sie halten uns während der Projektdurchführung gut informiert, arbeiten gut mit unserem Team zusammen und liefern pünktlich. Wir würden sie sehr empfehlen.",
+    "testimonial6": "Northwind Engineering hat unserem Unternehmen durch technische Expertise und praktische Erfahrung, insbesondere in der aeroelastischen Modellierung und Blattgestaltung von Windturbinen, echten Wert gebracht. Ich würde sie sehr empfehlen.",
+    "testimonial7": "Wir haben Northwind Engineering engagiert, um uns ein aeroelastisches Modell zur Unterstützung einer laufenden Typenzertifizierung zu liefern. Drew hielt uns während des gesamten Projekts gut informiert, ohne dass es einer Erinnerung bedurfte, was es uns ermöglichte, dem Projekt zu vertrauen, dass es planmäßig voranschritt. Drew übertraf die Erwartungen und lieferte die Projektberichte vor dem vorgeschlagenen Datum. Die Professionalität und die hohen Motivationsniveaus bedeuten, dass wir nicht zögern würden, Northwind Engineering auch in Zukunft wieder einzusetzen.",
+    "testimonial8": "Northwind Engineering erstellte ein aeroelastisches Modell unserer aktiven Pitch-Variable-Speed-Turbine und führte eine vollständige Reihe von IEC-Zertifizierungssimulationen durch, um unsere vollständige Lastbasis zu generieren. Sie verstanden die einzigartigen Herausforderungen und technischen Unsicherheiten bei der Erzeugung von Lasten für eine neue Windturbine. Sie arbeiteten mit uns zusammen, um Probleme zu beheben, machten Verbesserungsvorschläge und leiteten uns mit bewährten Branchenpraktiken. Es fühlte sich an, als ob sie Teil unseres Teams und nicht nur ein externer Berater wären. Dies ist die Art von einzigartigem Service, die ich denke, dass wir nirgendwo anders bekommen könnten. Vielleicht am wichtigsten, fand ich sie ehrlich und angemessen preiswert. Wir werden weiterhin mit ihnen an zukünftigen Lasteniteration arbeiten.",
+    "weCanHelpYou": "WIR KÖNNEN IHNEN HELFEN",
+    "servicesHeading": "DIENSTLEISTUNGEN",
+    "service1": {
+        "title": "LEISTUNG & LASTENBERECHNUNGEN",
+        "description": "Modellierung und Analyse der gesamten Turbine von spezifischen Fällen bis hin zu vollständigen Zertifizierungsbelastungssets.",
+        "details": [
+            "AEROELASTISCHE MODELLIERUNG NACH IEC 61400-1 (OPENFAST, HAWC2)",
+            "VEREINFACHTE LASTENMODELLIERUNG NACH IEC 61400-2",
+            "AUTOMATISIERTE CLOUD-BASIERTE SIMULATIONSINFRASTRUKTUR",
+            "LEISTUNGSKURVE & AEP-BERECHNUNGEN"
+        ]
+    },
+    "service2": {
+        "title": "LEISTUNGSKURVE & LASTENVALIDIERUNG",
+        "description": "Designvalidierung durch Simulationen und Messungen",
+        "details": [
+            "MET MAST INSTALLATION UND ÜBERWACHUNG",
+            "LEISTUNGSFEHLERBEHEBUNG, DIAGNOSTIK UND LÖSUNGEN",
+            "REGELUNGSEINSTELLUNG",
+            "STANDORTSPEZIFISCHE SIMULATIONEN UND VALIDIERUNG"
+        ]
+    },
+    "service3": {
+        "title": "NEUE DESIGN",
+        "description": "Wir sorgen dafür, dass Sie das beste Angebot haben",
+        "details": [
+            "KONZEPTUELLE DESIGNERFORSCHUNG",
+            "SYSTEMEBENE DESIGN & OPTIMIERUNG",
+            "AERO-STRUKTURELLE BLATT DESIGN OPTIMIERUNG (NREL WISDEM)",
+            "2D & 3D ZEICHNUNG",
+            "KOMPONENTEN STRUKTURELLE ANALYSE (ANALYTISCH, FEA)",
+            "ZERTIFIZIERUNGSDOKUMENTATION"
+        ]
+    },
+    "service4": {
+        "title": "AUFRÜSTUNGEN UND NEUE TECHNOLOGIEN",
+        "description": "Neue Einnahmequellen durch Aufrüstungsangebote schaffen",
+        "details": [
+            "AERODYNAMISCHE ROTORAUFRÜSTUNGEN (BLATT-ERWEITERUNGEN) FÜR ERHÖHTE PRODUKTION",
+            "MODELLIERUNG NEUER FUNKTIONEN UND KONZEPTE",
+            "TECHNOLOGIEENTWICKLUNG UND -INTEGRATION"
+        ]
+    },
+    "haveALook": "SCHAUEN SIE HIN",
+    "sampleReports": "BEISPIELBERICHTE",
+    "report1": {
+        "title": "LEISTUNGSKURVEN",
+        "description": "Leistungskurven können aus aeroelastischen Simulationen mit gleichmäßigem oder turbulenten Zufluss oder aus Messungen erstellt werden. Vergleiche können mit Daten von anderen Standorten, Turbinen oder Konfigurationen angestellt werden.",
+        "linkText": "Mehr Erfahren"
+    },
+    "report2": {
+        "title": "EXTREME LASTEN",
+        "description": "Ultimative Lasten werden durch Extrahieren der Extremwerte aus aeroelastischen Simulationen der Designlastfälle, die durch den Zertifizierungsstandard definiert sind (IEC 61400-1 oder -2, ANSI/ACP 101, ClassNK usw.), erzeugt. Zeitnahe Lastentabellen werden bereitgestellt. Eine Zusammenfassungsseite wird für jeden Kanal erstellt, die grafische Übersichten der Extremwerte aus allen Simulationen, DLC-spezifische Extremwerte sowie die spezifischen Simulationen, die die Top-10 der höchsten Lasten erzeugen, bietet.",
+        "linkText": "Mehr Erfahren"
+    },
+    "report3": {
+        "title": "ERMÜDUNGSLASTEN",
+        "description": "Ermüdungslasten werden durch Nachbearbeitung von aeroelastischen Simulationen der Designlastfälle, die durch den Zertifizierungsstandard definiert sind (IEC 61400-1 oder -2, ANSI/ACP 101, ClassNK usw.), erzeugt. Lebensdauer-Schaden-äquivalente Lasten (LDELs) werden durch Regenflusszählung der Zeitreihendaten erzeugt und der Schaden aus jedem Zyklus gemäß Miners Regel akkumuliert.",
+        "linkText": "Mehr Erfahren"
+    },
+    "weveDoneIt": "WIR HABEN ES GETAN",
+    "projectExperience": "PROJEKTERFAHRUNG",
+    "weHaveThePeople": "WIR HABEN DIE LEUTE",
+    "network": "NETZWERK",
+    "weWantToHearFromYou": "WIR MÖCHTEN VON IHNEN HÖREN",
+    "getInTouch": "NIMM KONTAKT AUF",
+    "readyToStart": "Bereit, Ihr nächstes Projekt mit uns zu starten? ",
+    "sendUsMessage":"Senden Sie uns eine Nachricht und wir werden uns so schnell wie möglich bei Ihnen melden!",
+    "contactForm": {
+        "fullName": "Vollständiger Name:",
+        "emailAddress": "E-Mail-Adresse:",
+        "phoneNumber": "Telefonnummer:",
+        "message": "Nachricht:",
+        "namePlaceholder": "Geben Sie Ihren Namen ein...",
+        "emailPlaceholder": "name@beispiel.com",
+        "phonePlaceholder": "(123) 456-7890",
+        "messagePlaceholder": "Geben Sie hier Ihre Nachricht ein...",
+        "Send": "Absenden"
+    },
+    "footerText1": "Wir schätzen die Mittel, die wir von der Europäischen",
+    "footerText2": "Institut für Innovation und Technologie (EIT) erhalten haben.",
+    "teamMember1": {
+        "name": "Drew Gertz",
+        "role": "Gründer, CEO Maschinenbauingenieur, MASc.",
+        "bio": "Über 10 Jahre Erfahrung in der Aeroelastik von Windturbinen, im Rotordesign und in der Leistung."
+    },
+    "teamMember2": {
+        "name": "Ali Hassan Khan",
+        "role": "Design- & Simulationsingenieur, PhD.",
+        "bio": "Experte im Erstellen von 3D-CAD-Modellen. FEM/CFD-Simulationen zur Designoptimierung."
+    },
+    "teamMember3": {
+        "name": "Michael Shives",
+        "role": "Simulationsingenieur, PhD.",
+        "bio": "Spezialist für Strömungsdynamik von Turbinen. Industrieerfahrung in Simulations- und Analysemethoden."
+    },
+    "teamMember4": {
+        "name": "Giorgio Demurtas",
+        "role": "Design-Control-Ingenieur, PhD",
+        "bio": "Spezialist für elektrische Windturbinen, Design, Steuerungen und Messungen."
+    },
+    "teamMember5": {
+        "name": "Joseph M. Spossey",
+        "role": "Technischer Experte Manager, B.Sc.",
+        "bio": "10 Jahre Erfahrung bei Intertek als technischer Experte und Leiter des globalen Windteams."
+    },
+    "project1": {
+        "title": "AEROELASTISCHE SIMULATIONEN EINER 2,3MW WINDTURBINE FÜR DIE LEBENSDAUER-VERLÄNGERUNG",
+        "title1": "AEROELASTISCHE SIMULATIONEN EINER 2,3MW",
+        "title2": "WINDTURBINE FÜR DIE LEBENSDAUER-VERLÄNGERUNG",
+        "readMore": "Weiterlesen",
+        "projectDescription": "Beschreibung: Dieses Projekt umfasste die Erstellung eines OpenFAST-aeroelastischen Turbinenmodells, die Feinabstimmung der regelbaren Algorithmen für variable Geschwindigkeit und Neigungswinkel und das Durchführen von Simulationen gemäß den Ermüdungsanforderungen der IEC 61400-1. Ziel war die Verlängerung der Lebensdauer einer 2,3 MW Windturbine.",
+        "keyFeatures": "Hauptmerkmale:",
+        "features": {
+            "feature1": "Erstellung eines OpenFAST-aeroelastischen Turbinenmodells",
+            "feature2": "Feinabstimmung der Regelungsalgorithmen",
+            "feature3": "Simulation von Tausenden von Szenarien",
+            "feature4": "Methodik zur Lebensdauerverlängerungsanalyse",
+            "feature5": "Entwicklung benutzerdefinierter Python-Skripte für die Nachbearbeitung"
+        }
+    },
+    "project2": {
+        "title": "AEROELASTISCHE SIMULATIONEN EINER 75KW WINDTURBINE FÜR ENTWURFSLASTEN",
+        "title1": "AEROELASTISCHE SIMULATIONEN EINER 75KW",
+        "title2": "WINDTURBINE FÜR ENTWURFSLASTEN",
+        "readMore": "Weiterlesen",
+        "projectDescription": "Dieses Projekt umfasste den Aufbau und das Feintuning eines Modells mit fixer Pitch- und Fixgeschwindigkeit in OpenFAST sowie die Durchführung von Last- und Leistungssimulationen mit dem FAST aeroelastischen Code, um die Lasten für eine 75kW-Windturbine zu entwerfen.",
+        "keyFeatures": "Hauptmerkmale",
+        "features":{
+            "feature1": "Aufbau und Feintuning eines Modells mit fixer Pitch- und Fixgeschwindigkeit in OpenFAST",
+            "feature2": "Last- und Leistungssimulationen mit dem FAST aeroelastischen Code",
+            "feature3": "Durchführung von Tausenden von Simulationen gemäß den Anforderungen an Ermüdungs- und Extremlasten nach IEC 61400-1",
+            "feature4": "Vollständige Nachbearbeitung, Analyse und Berichterstattung"
+        }
+      
+    },
+    "project3": {
+        "title": "ENTWICKLUNG EINES PASSIVEN MECHANISCHEN BLATTWINKEL-STEUERUNGSSYSTEMS",
+        "title1": "ENTWICKLUNG EINES PASSIVEN MECHANISCHEN",
+        "title2": "BLATTWINKEL-STEUERUNGSSYSTEMS",
+        "readMore": "Weiterlesen",
+        "projectDescription": "Beschreibung: Dieses Projekt beinhaltete die Entwicklung eines analytischen Modells zur Designoptimierung, die Durchführung von Last- und Leistungssimulationen mit dem FAST aeroelastischen Code und die Erstellung von 3D-CAD-Zeichnungen, FEA-Analysen und 2D-Produktionszeichnungen für ein passives mechanisches Blattwinkelsteuerungssystem.",
+        "keyFeatures": "Hauptmerkmale",
+        "features.feature1": "Entwicklung eines analytischen Modells zur Designoptimierung",
+        "features.feature2": "Last- und Leistungssimulationen mit FAST aeroelastischem Code",
+        "features.feature3": "3D-CAD-Zeichnungen, FEA-Analysen und 2D-Produktionszeichnungen",
+        "features.feature4": "Integrierter Blattwinkel-Sensor",
+        "features.feature5": "Prototypenmontage",
+        "features.feature6": "Feldvalidierung am Testturm"
+
+    },
+    "project4": {
+        "title": "ZERTIFIZIERUNGSUNTERSTÜTZUNG FÜR 10KW WINDTURBINE (AWEA 9.1)",
+        "title1": "ZERTIFIZIERUNGSUNTERSTÜTZUNG FÜR",
+        "title2": "10KW WINDTURBINE (AWEA 9.1)",
+        "readMore": "Weiterlesen",
+        "projectDescription": " Beschreibung: Dieses Projekt umfasste die Bereitstellung von Zertifizierungsunterstützung für eine 10kW-Windturbine gemäß dem AWEA 9.1-Standard, um die Einhaltung zusätzlicher Standards wie IEC 61400-2 und ClassNK sicherzustellen.",
+        "keyFeatures": "Hauptmerkmale",
+        "features": {
+            "feature1": "Einfache Lastmodellberechnungen gemäß dem AWEA 9.1-Standard (besteht auch IEC 61400-2 / ClassNK)",
+            "feature2": "Komponenten-Stressanalyse (analytisch & FEA)",
+            "feature3": "Leistungskurve & AEP-Berechnungen",
+            "feature4": "Zertifizierungsdokumentation",
+            "feature5": "Zusammenarbeit mit Zertifizierungsbehörden (Intertek)"
+        }
+    },
+    "project5": {
+        "title": "LEISTUNGSKURVEN- UND LASTVALIDIERUNG & OPTIMIERUNG",
+        "title1": "LEISTUNGSKURVEN- UND",
+        "title2": "LASTVALIDIERUNG & OPTIMIERUNG",
+        "readMore": "Weiterlesen"
+    },
+    "project6": {
+        "title": "BLATT- UND UPGRADE-KIT-ENTWURF",
+        "readMore": "Weiterlesen"
+    },
+    "project7": {
+        "title": "WINDKANAL-ROTORTESTS",
+        "readMore": "Weiterlesen"
+    },
+    "project8": {
+        "title": "ENTWICKLUNG EINES AKTIVEN KLAPPENSYSTEMS FÜR WINDTURBINEN",
+        "readMore": "Weiterlesen"
+    },
+    "project9": {
+        "title": "20KW WINDTURBINEN-DESIGNUNTERSTÜTZUNG",
+        "readMore": "Weiterlesen"
+    },
+    "projectDetails": "PROJEKTDETAILS",
+    "projectOverview": "Projektübersicht",
+    "backToProjects": "Zurück zu Projekten"
+
+
+
+
+}

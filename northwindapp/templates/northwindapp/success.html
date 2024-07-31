@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            height: auto; /* Ensure body takes full height */
+        }
+        .container {
+            text-align: center;
+            background: #39613f; /* Updated background color */
+            padding: 40px;
+            border-radius: 10px;
+            padding-top: 80px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border: 2px solid #39613f; /* Updated border color */
+            margin: auto; /* Center the container */
+            margin-top: 50px; /* Margin from top */
+            max-width: 600px; /* Max width of the container */
+            height: 100px;
+        }
+        .container h2 {
+            margin: 0 0 20px 0;
+            color: #f0f0f0; /* Updated text color */
+        }
+        .container p a {
+            text-decoration: none;
+            color: white; /* Updated link color */
+            font-weight: bold;
+        }
+        .container p a:hover {
+            text-decoration: underline;
+            color: white; /* Updated hover color */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Your message has been sent successfully!</h2>
+        <p><a href="{% url 'index' %}">Back to Home</a></p>
+    </div>
+</body>
+</html>

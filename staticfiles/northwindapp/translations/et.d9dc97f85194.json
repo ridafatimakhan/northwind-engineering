@@ -1,0 +1,217 @@
+{
+    "home": "KODU",
+    "testimonials": "TUNNISTUSED",
+    "services": "TEENUSED",
+    "reports": "ARUANDED",
+    "projects": "PROJEKTID",
+    "team": "MEESKOND",
+    "clients": "KLIENDID",
+    "contact": "KONTAKT",
+    "login": "LOGI SISSE",
+    "title": "TUULEGENERAAATORI INSENEERIMISENED",
+    "paragraph1": "Kogenud insenerid tuulegeneraatorte disaini, modelleerimise, valideerimise ja sertifitseerimise valdkonnas.",
+    "paragraph2": "Spetsialiseerunud aeroelastilisele modelleerimisele OpenFASTi ja HAWC2-ga.",
+    "learnMore": "Loe Rohkem",
+    "atYourService": "TEIE KASUTUSES",
+    "testimonialsHeading": "TUNNISTUSED",
+    "testimonial1": "Drew tegi meie jaoks FAST-mudeldustööd ja edastas vajaliku teabe väga kiiresti. Tema kommunikatsioon oli väga õigeaegne, täpne ja professionaalne. Ta kinnitas, mida ta pidi tegema, ja jätkas täpselt seda väga õigeaegselt ja täpselt. Ta on äärmiselt kompetentne ja meeldiv inimene, kellega töötada. Me ei kõhkleks temaga uuesti töötamast.",
+    "testimonial2": "Meile soovitati alustada koostööd Northwind Engineering'iga 2019. aastal. Jõudsime sellele soovitusele ja oleme sellest ajast alates olnud alati rahul Northwind Engineering'i pakutava tööga. Drew Gertz on olnud väga töökas ja on alati lühikese etteteatamisega valmis küsimustele vastama.",
+    "testimonial3": "EDGE Solutions on arendanud välja armourEDGE'i, suurepärase toote, mis kaitseb tuulegeneraatorte lõõtse ja pakub mitmeid väärtuslikke konkurentsieeliseid alternatiivsete valikute suhtes. Northwind Engineering on meie äri pidevalt toetanud analüüsi ja teadmistega seoses tuulegeneraatorte lõõtsade aerodünaamika, aeroelasticity ja testimisega alates 2019. aastast. Oleme leidnud nende panuse meie toote arendamisele ja testimisele hindamatuks. Hindame nende reageerimisvõimet ja professionaalsust ning ootame jätkuvat koostööd.",
+    "testimonial4": "Drew Gertz (CEO, Principal Consultant) on ambitsioonikas, energiline inimene, kes on osav koostööalaste tööstussuhete arendamisel. Ta suutis kokku panna meeskonna, mis andis välja kvaliteetseid tulemusi, mis ületasid ootusi. Tema motivatsioon ja energia tagavad, et Northwind Engineering pakub kvaliteetseid, keskendunud tulemusi.",
+    "testimonial5": "Oleme palkanud Northwind Engineering'i mitmesuguste ülesannete jaoks, sealhulgas koormuste modelleerimise, mehaanilise disaini, struktuurianalüüsi, mõõtmiste analüüsi ja sertifitseerimise toetuse. Nad täidavad pidevalt oodatust paremini või vähemalt ootustele vastavalt. Nad hoidsid meid kogu projekti jooksul hästi informeeritud, töötasid hästi meie meeskonnaga ja täidavad tähtaegasid. Soovitame neid soojalt.",
+    "testimonial6": "Northwind Engineering andis meie ettevõttele tõelist väärtust tehnilise teadmise ja praktilise kogemuse vormis, eriti tuulegeneraatorte aeroelasticity ja lõõtsade kujundamise osas. Ma soovitan neid soojalt.",
+    "testimonial7": "Meie kaasasime Northwind Engineering'i, et pakkuda meile aeroelastilist mudelit, et toetada käimasolevat tüübi sertifitseerimist. Drew hoidis meid projekti ajal hästi informeeritud ilma mälestuseta, võimaldades meil usaldada, et projekt edeneb vastavalt ajakavale. Drew ületas ootusi ja esitas projektide aruanded ettepanekust varasema kuupäevaga. Professionaalsus ja kõrged motivatsioonitasemed tähendavad, et me ei kõhkleks Northwind Engineering'i taas kasutamast tulevikus.",
+    "testimonial8": "Northwind Engineering koostas meie aktiivse pitch-kiirusreguleerimise tuulegeneraatorte aeroelastilise mudeli ja viis läbi täieliku IEC sertifitseerimise simulatsioonide komplekti, et genereerida meie täielik koormuse baas. Nad mõistsid ainulaadseid väljakutseid ja tehnilisi ebakindlusi, mis on seotud uue tuulegeneraatorte koormuste genereerimisega. Nad töötasid koos meiega probleemide lahendamiseks, pakkusid parendussoovitusi ja juhendasid meid tööstuse parimate praktikate osas. Tundus, et nad olid osa meie meeskonnast, mitte lihtsalt väline nõustaja. See on ainulaadne teenus, mida ma ei usu, et suudaksime kusagil mujal saada. Võib-olla kõige olulisem, leidsin nad ausad ja mõistlikult hinnatud. Me jätkame nendega töötamist tulevaste koormuste iteratsioonide jaoks.",
+    "weCanHelpYou": "ME SAAME TEID AIDATA",
+    "servicesHeading": "TEENUSED",
+    "service1": {
+        "title": "TULEMUSED & KOORMUSKALKULATSIOONID",
+        "description": "Turbine kogu modelleerimine ja analüüs alates spetsiifilistest juhtudest kuni täielike sertifitseerimiskoormuste komplektideni.",
+        "details": [
+            "AEROELASTILINE MODELLIMINE IEC 61400-1 (OPENFAST, HAWC2) JÄRGI",
+            "LIHTSUSTATUD KOORMUSMODELLIMINE IEC 61400-2 JÄRGI",
+            "AUTOMAATNE PILVEBASTEN SIMULATSIOONI INFRASTRUKTUUR",
+            "ENERGIAGRAAFIK & AEP KALKULATSIOONID"
+        ]
+    },
+    "service2": {
+        "title": "ENERGIAGRAAFIK & KOORMUSE VALIDATSIOON",
+        "description": "Disaini valideerimine simulatsioonide ja mõõtmiste abil",
+        "details": [
+            "MET MASTI PAIGALDAMINE JA MONITOORIMINE",
+            "JÕUDLUSE RIKKED, DIAGNOSTIKA JA LAHENDUSED",
+            "KONTROLLERI HÄÄLMINE",
+            "KOHA SPetsiIFILISED SIMULATSIOONID JA VALIDATSIOON"
+        ]
+    },
+    "service3": {
+        "title": "UUED DISAINID",
+        "description": "Saame tagada, et teil on parim pakkumine",
+        "details": [
+            "KONCEPTUAALNE DISAINI UURIMINE",
+            "SÜSTEEMI TASE DISAIN & OPTIMEERIMINE",
+            "AERO-STRUKTUURILISE LABA DISAINI OPTIMEERIMINE (NREL WISDEM)",
+            "2D & 3D JÕTKIMINE",
+            "KOMPONENTIDE STRUKTUURILINE ANALÜÜS (ANALÜÜTILINE, FEA)",
+            "KÜSIMUSE DOKUMENTEERIMINE"
+        ]
+    },
+    "service4": {
+        "title": "UUENDAMISED JA UUDISED TEHNOLOOGIAD",
+        "description": "Loo uusi tuluvorme uuendamisvõimalustega",
+        "details": [
+            "AERODÜNAAMILISE ROTORI UUENDAMISED (LABA LISANDID) TOOTMISE KASVAMISEKS",
+            "UUTE FUNKTSIOONIDE JA KONCEPTIDE MODELLIMINE",
+            "TEHNOLOOGIA ARENDAMINE JA INTEGREERIMINE"
+        ]
+    },
+    "haveALook": "VAATA",
+    "sampleReports": "NÄIDISARUANDED",
+    "report1": {
+        "title": "TÕUSUKURVID",
+        "description": "Tõusukurve saab genereerida aeroelastiliste simulatsioonide abil, kasutades ühtlast või turbulentsset sissevoolu, või mõõtmiste põhjal. Võrreldavad andmed võivad pärineda muudelt kohtadelt, turbiinidelt või konfiguratsioonidelt.",
+        "linkText": "Loe Rohkem"
+    },
+    "report2": {
+        "title": "EKSTREEMSED KOORMUSED",
+        "description": "Lõplikud koormused genereeritakse, tõmmates äärmusi aeroelastiliste simulatsioonide abil, millel on disainikoormuse juhtumid, mida määratleb sertifitseerimisstandard (IEC 61400-1 või -2, ANSI/ACP 101, ClassNK jne). Aja jooksul koormuse tabelid esitatakse. Iga kanali jaoks luuakse kokkuvõtteleht, mis pakub graafilisi ülevaateid kõigi simulatsioonide äärmustest, DLC-spetsiifilistest äärmustest, samuti konkreetsetest simulatsioonidest, mis toodavad top-10 kõrgeimat koormust.",
+        "linkText": "Loe Rohkem"
+    },
+    "report3": {
+        "title": "VÄSIMUSE KOORMUSED",
+        "description": "Väsimuse koormused genereeritakse aeroelastiliste simulatsioonide pärast töötlemise kaudu, kasutades disainikoormuse juhtumeid, mida määratleb sertifitseerimisstandard (IEC 61400-1 või -2, ANSI/ACP 101, ClassNK jne). Eluiga kahju ekvivalentkoormused (LDEL-id) genereeritakse ajaseeria andmete vihmavoolu loendamise kaudu ja iga tsükli kahjustuse akumuleerimise kaudu Miner'i reegli järgi.",
+        "linkText": "Loe Rohkem"
+    },
+    "weveDoneIt": "OLEME SELLE TÖÖTANUD",
+    "projectExperience": "PROJEKTI KOGEMUS",
+    "weHaveThePeople": "MEIL ON INIMESED",
+    "network": "VÕRGUSTIK",
+    "weWantToHearFromYou": "ME SOOVIME TEILT KUULDA",
+    "getInTouch": "VÕTA ÜHENDUST",
+    "readyToStart": "Kas oled valmis oma järgmise projektiga meiega alustama? ",
+    "sendUsMessage":"Saada meile sõnum ja me võtame sinuga ühendust niipea kui võimalik!",
+    "contactForm": {
+        "fullName": "Täisnimi:",
+        "emailAddress": "E-posti aadress:",
+        "phoneNumber": "Telefoninumber:",
+        "message": "Sõnum:",
+        "namePlaceholder": "Sisestage oma nimi...",
+        "emailPlaceholder": "nimi@näide.com",
+        "phonePlaceholder": "(123) 456-7890",
+        "messagePlaceholder": "Sisestage oma sõnum siia...",
+        "Send": "Saada"
+    },
+    "footerText1": "Me hindame Euroopa",
+    "footerText2": "Innovatsiooni ja Tehnoloogia Instituudi (EIT) saadud rahastust.",
+    "teamMember1": {
+        "name": "Drew Gertz",
+        "role": "Asutaja, CEO Mehaanikainsener, MASc.",
+        "bio": "Üle 10-aastane kogemus tuuleturbiinide aeroelastika, rootori disaini ja jõudluse alal."
+    },
+    "teamMember2": {
+        "name": "Ali Hassan Khan",
+        "role": "Disaini- ja simuleerimisinsener, PhD.",
+        "bio": "Ekspert 3D CAD modelleerimises. FEM/CFD simulatsioonid disaini optimeerimiseks."
+    },
+    "teamMember3": {
+        "name": "Michael Shives",
+        "role": "Simulatsiooniinsener, PhD.",
+        "bio": "Turbine vooludünaamika spetsialist. Tööstuskogemus simulatsiooni- ja analüüsimeetodites."
+    },
+    "teamMember4": {
+        "name": "Giorgio Demurtas",
+        "role": "Disaini juhtimisinsener, PhD",
+        "bio": "Spetsialist tuuleturbiini elektri-, disaini-, juhtimis- ja mõõtmiste alal."
+    },
+    "teamMember5": {
+        "name": "Joseph M. Spossey",
+        "role": "Tehniline Ekspertjuht, B.Sc.",
+        "bio": "10 aastat kogemust Intertekis tehnilise eksperdi ja globaalse tuulemeeskonna juhina."
+    },
+    "project1": {
+        "title": "AEROELASTILISED SIMULATSIOONID 2,3MW TUULETURBIINI ELUEA PIKENDAMISEKS",
+        "title1": "AEROELASTILISED SIMULATSIOONID 2,3MW",
+        "title2": "TUULETURBIINI ELUEA PIKENDAMISEKS",
+        "readMore": "Loe Edasi",
+        "projectDescription": "Kirjeldus: Selle projekti raames loodi OpenFAST aeroelastne turbiinimudel, häälestati muutuva kiiruse ja püsivälja reguleeritud kontrolleri algoritme ning viidi läbi simulatsioone vastavalt IEC 61400-1 väsimusnõuetele. Eesmärgiks oli pikendada 2,3 MW tuuleturbiini kasutusiga.",
+        "keyFeatures": "Põhijooned:",
+        "features": {
+            "feature1": "OpenFAST aeroelastse turbiinimudeli loomine",
+            "feature2": "Kontrolleri algoritmide häälestamine",
+            "feature3": "Tuhandete stsenaariumide simulatsioon",
+            "feature4": "Kasutusea pikendamise analüüsi metoodika",
+            "feature5": "Kohandatud Pythoni skriptide arendamine järelprotsessimiseks"
+        }
+    },
+    "project2": {
+        "title": "AEROELASTILISED SIMULATSIOONID 75KW TUULETURBIINI DISAINIKOORMUSTEKS",
+        "title1": "AEROELASTILISED SIMULATSIOONID 75KW",
+        "title2": "TUULETURBIINI DISAINIKOORMUSTEKS",
+        "readMore": "Loe Edasi",
+        "projectDescription": "See projekt hõlmas fikseeritud nurga ja fikseeritud kiirusmooduli ülesehitamist ja häälestamist OpenFAST-is ning koormus- ja jõudlus-simulatsioonide läbiviimist FAST aeroelastilise koodi abil, et kavandada koormusi 75kW tuulegeneraatorki jaoks.",
+        "keyFeatures": "Põhijooned:",
+        "features":{
+            "feature1": "Fikseeritud nurga ja fikseeritud kiirusmooduli ülesehitamine ja häälestamine OpenFAST-is",
+            "feature2": "Koormus- ja jõudlus-simulatsioonid FAST aeroelastilise koodi abil",
+            "feature3": "Tuhanded simulatsioonid vastavalt IEC 61400-1 väsimuse ja äärmuslike koormuste nõuetele",
+            "feature4": "Täielik post-protsessimine, analüüs ja aruandlus"
+        }
+    },
+    
+    "project3": {
+        "title": "PASSIIVSE MEHAANILISE LABADE NURGAKONTROLLI SÜSTEEMI ARENDAMINE",
+        "title1": "PASSIIVSE MEHAANILISE LABADE",
+        "title2": "NURGAKONTROLLI SÜSTEEMI ARENDAMINE",
+        "readMore": "Loe Edasi",
+        "projectDescription": "Kirjeldus: See projekt hõlmas analüütilise mudeli arendamist disaini optimeerimiseks, koormuste ja jõudluse simulatsioonide läbiviimist FAST aeroelastilise koodi abil ning 3D CAD jooniste, FEA analüüsi ja 2D tootmisjooniste koostamist passiivse mehaanilise labade nurkade juhtimissüsteemi jaoks.",
+        "keyFeatures": "Peamised omadused",
+        "features.feature1": "Analüütilise mudeli arendamine disaini optimeerimiseks",
+        "features.feature2": "Koormuste ja jõudluse simulatsioonid FAST aeroelastilise koodi abil",
+        "features.feature3": "3D CAD joonised, FEA analüüs ja 2D tootmisjoonised",
+        "features.feature4": "Integreeritud labade nurga sensor",
+        "features.feature5": "Prototüübi kokkupanek",
+        "features.feature6": "Välitestide valideerimine katseturbiinil"
+        },
+    "project4": {
+        "title": "SERTIFITSEERIMISE TOETUS 10KW TUULEGENERAAORI (AWEA 9.1) JAAKS",
+        "title1": "SERTIFITSEERIMISE TOETUS 10KW",
+        "title2": "TUULEGENERAAORI (AWEA 9.1) JAAKS",
+        "readMore": "Loe Edasi",
+        "projectDescription": "Kirjeldus: See projekt hõlmas sertifitseerimise toetuse pakkumist 10kW tuulegeneraatoreile vastavalt AWEA 9.1 standardile, tagades täiendavate standardite nagu IEC 61400-2 ja ClassNK järgimise.",
+        "keyFeatures":"Peamised omadused",
+        "features": {
+            "feature1": "Lihtne koormusmudeli arvutamine vastavalt AWEA 9.1 standardile (läbib ka IEC 61400-2 / ClassNK)",
+            "feature2": "Komponendi pingete analüüs (analüütiline & FEA)",
+            "feature3": "Võimsuse kõver & AEP arvutused",
+            "feature4": "Sertifitseerimise dokumentatsioon",
+            "feature5": "Koostöö sertifitseerimisasutustega (Intertek)"
+          }
+    },
+    "project5": {
+        "title": "VÕIMSUSKÕVERA JA KOORMUSTE KINNITAMINE & OPTIMEERIMINE",
+        "title1": "VÕIMSUSKÕVERA JA KOORMUSTE ",
+        "title2": " KINNITAMINE & OPTIMEERIMINE",
+        "readMore": "Loe Edasi"
+    },
+    "project6": {
+        "title": "LABA JA UUENDUSKOMPLEKTI DISAIN",
+        "readMore": "Loe Edasi"
+    },
+    "project7": {
+        "title": "TUULEKANALI ROOTORI TESTIMINE",
+        "readMore": "Loe Edasi"
+    },
+    "project8": {
+        "title": "AKTIIVSE KLAPI ARENDAMINE TUULETURBIINILE",
+        "readMore": "Loe Edasi"
+    },
+    "project9": {
+        "title": "20KW TUULETURBIINI DISAINITUGI",
+        "readMore": "Loe Edasi"
+    },
+    "projectDetails": "PROJEKTI ÜKSIKASJAD",
+    "projectOverview": "Projekti ülevaade",
+    "backToProjects": "Tagasi projektide juurde"
+
+
+}

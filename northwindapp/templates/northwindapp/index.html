@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Northwind Engineering OÜ</title>
+         <!-- Load static files -->
+         {% load static %}       
+        <!-- Favicon -->
+        <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
+
+        <!-- Google Fonts -->
+      
+         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+         <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" type="text/css">
+
+        <!-- SimpleLightbox Plugin -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
+      
+        <!-- Slick Slider CSS -->
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css"/>
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css"/>
+      
+        <!-- jQuery (required by Slick Slider) -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+      
+        <!-- Slick Slider JS -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+      
+        <!-- Bootstrap JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.7.2/font/bootstrap-icons.min.css">
+        {% comment %} <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"> {% endcomment %}
+
+        <!-- leaflet javascript for maps -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+               
+        {% comment %} <script src="{% static 'northwindapp/js/main.js' %}"></script> {% endcomment %}
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+            <!-- Slick Carousel CSS -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+
+        <!-- Slick Carousel JS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+
+        <!-- Custom CSS -->
+        <link href="{% static 'northwindapp/css/styles.css' %}" rel="stylesheet" />
+    </head>
+    
+    <style>
+        .form-control {
+            background-size: 20px 15px; /* Adjust as needed */
+            background-repeat: no-repeat;
+            background-position: left center;
+            padding-left: 30px; /* Ensure space for flag icon */
+        }
+    </style>
+    <body id="page-top">
+
+        {% include 'northwindapp/cookie-banner.html' %}
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3" id="mainNav">
+            <div class="container d-flex justify-content-between align-items-center">
+                <a class="navbar-brand d-flex align-items-center" href="#page-top">
+                    <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Icon">
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav mx-auto" style="text-align: center; width: 100%;">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#page-top">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">SERVICES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#reports">REPORTS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">PROJECTS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#team">TEAM</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#clients">CLIENTS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">CONTACT</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#newsletterModal">JOIN NEWSLETTER</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'login' %}">LOGIN</a>
+                        </li>
+                     <!-- Custom Dropdown Container -->
+                     <li class="nav-item language-selector">
+                        <select id="language-select" class="form-control" onchange="translateNavBarAndHeader()">
+                            <option value="en">Eng</option>
+                            <option value="et">Est</option>
+                            <option value="de">De</option>
+                            <option value="fr">Fr</option>
+                            <option value="da">Da</option>
+                        </select>
+                    </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </nav>
+        
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                var navbar = document.getElementById('mainNav');
+        
+                window.addEventListener('scroll', function () {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('navbar-shrink');
+                    } else {
+                        navbar.classList.remove('navbar-shrink');
+                    }
+                }, { passive: true }); // Added passive: true
+        
+                var navbarToggler = document.querySelector('.navbar-toggler');
+                var navbarCollapse = document.querySelector('#navbarResponsive');
+                
+                // Add passive option to touchstart event for the navbar toggler
+                navbarToggler.addEventListener('touchstart', function (e) {
+                    if (navbarCollapse.classList.contains('show')) {
+                        navbarCollapse.classList.remove('show');
+                    } else {
+                        navbarCollapse.classList.add('show');
+                    }
+                }, { passive: true });
+            });
+        </script>
+            <!-- Masthead-->
+        <header class="masthead" style="background-image: url('{{ background_image_url }}')">
+            <div class="container px-4 px-lg-5 h-100">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="text-white">
+                            <h2 id="title">WIND TURBINE ENGINEERING SERVICES</h2>
+                            <br>
+                            <p id="paragraph1">Experienced engineers in wind turbine design, modeling, validation and certification.</p>
+                            <p id="paragraph2">Specializing in aeroelastic modeling with OpenFAST and HAWC2.</p>
+                            <div class="btn-group">
+                                <a id="button" class="btn btn-primary" href="#testimonials">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const textContent = document.querySelector('.text-white');
+                const h2 = document.getElementById('title');
+                const paragraph1 = document.getElementById('paragraph1');
+                const paragraph2 = document.getElementById('paragraph2');
+                const btn = document.querySelector('.btn');
+        
+                // Function to add .show class after a delay
+                function revealElements() {
+                    setTimeout(function() {
+                        h2.classList.add('show');
+                        paragraph1.classList.add('show');
+                        paragraph2.classList.add('show');
+                        btn.classList.add('show');
+                    }, 500); // Adjust timing as needed
+                }
+        
+                // Add .show class to reveal text and button after page is loaded
+                textContent.classList.add('show'); // Show text content immediately
+                btn.classList.add('show'); // Show button immediately
+        
+                // Call revealElements() after a delay for sliding animation
+                setTimeout(revealElements, 100); // Adjust timing as needed
+        
+                // Add passive option to any touchstart event if needed
+                textContent.addEventListener('touchstart', function (e) {
+                    // Custom interaction code for textContent
+                }, { passive: true });
+                
+                h2.addEventListener('touchstart', function (e) {
+                    // Custom interaction code for h2
+                }, { passive: true });
+        
+                paragraph1.addEventListener('touchstart', function (e) {
+                    // Custom interaction code for paragraph1
+                }, { passive: true });
+        
+                paragraph2.addEventListener('touchstart', function (e) {
+                    // Custom interaction code for paragraph2
+                }, { passive: true });
+        
+                btn.addEventListener('touchstart', function (e) {
+                    // Custom interaction code for btn
+                }, { passive: true });
+            });
+        </script>
+            <!-- Testimonials -->
+        <section class="page-section" id="testimonials">
+            <div class="container-fluid"> <!-- Use container-fluid for full width -->
+                <div class="row justify-content-center"> <!-- Center the content -->
+                    <div class="col-lg-10 text-center"> <!-- Adjust column width for centering and text alignment -->
+                        <div class="title-bar">
+                            <p >AT YOUR SERVICE</p>
+                            <h2 >TESTIMONIALS</h2>
+                            <div class="divider"></div> <!-- Line inside the title bar -->
+                        </div>
+                    </div>
+                </div>
+            </div><br><br>
+                <!-- Testimonials Slider -->
+            <div class="container px-4 px-lg-5"> <!-- Corrected container structure -->
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="testimonial-slider">
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"Drew did some FAST modeling for us and delivered some much needed data very quickly. Communications from him were very timely, precise and professional. He confirmed what he understood to be done and proceeded to do exactly that in a very timely and precise way. He is extremely competent and a pleasure to work with. We would not at all hesitate to work with him again."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person1-rocky.jpg' %}" alt="Person 1" class="person-image">
+                                <p class="person-name">Devon McIntosh, Ph.D. <br><span class="testimonial-author-line2">President - Sonsight Wind</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >We were recommended to work with Northwind Engineering back in 2019. We followed that advice and we have always been pleased with the work produced by Northwind Engineering since then. Drew Gertz has been very diligent and is always available on short notice to answer questions.</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person2-Lionel-Trottet.jpg' %}" alt="Person 2" class="person-image">
+                                <p class="person-name">Lionel Trottet <br><span class="testimonial-author-line2">Nexeol SAS</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >EDGE Solutions has developed armourEDGE, a superior product to protect wind turbine blades, which features several valuable competitive advantages over alternative options. Northwind Engineering has been providing our business with analysis and expertise relating to wind turbine blade aerodynamics, aeroelasticity, and testing on an ongoing basis since 2019. We have found their input to be invaluable to the development and testing of our product. We appreciate their responsiveness and professionalism and look forward to continued collaboration.</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person3-brianForbes.jpg' %}" alt="Person 3" class="person-image">
+                                <p class="person-name">Brian Forbes <br><span class="testimonial-author-line2">Technical Director - EDGE Solutions Ltd.</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"Drew Gertz (CEO, Principal Consultant) is an ambitious, high-energy individual skilled at developing collaborative industry relationships. He was able to assemble a team to produce high quality results that surpassed expectations. His motivation and drive ensure that Northwind Engineering delivers high quality, focused results."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person4-dajohns.jpg' %}" alt="Person 4" class="person-image">
+                                <p class="person-name">David Johnson, Ph.D. <br><span class="testimonial-author-line2">Professor and Head of Wind Energy Research Group, University of Waterloo, Canada</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"We have hired Northwind Engineering for a variety of tasks including loads modeling, mechanical design, structural analysis, measurements analysis, and certification support. They consistently deliver at or beyond expectations. They keep us well-informed throughout project execution, work well with our team, and deliver on time. We would highly recommend them."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person5-indrek.jpg' %}" alt="Person 5" class="person-image">
+                                <p class="person-name">Indrek Gregor <br><span class="testimonial-author-line2">CEO - Tuge Energia</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"Northwind Engineering provided real value to our firm in the form of technical expertise and practical experience, particularly in wind turbine aeroelastic modeling and blade design. I would highly recommend them."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person6-odilon.jpg' %}" alt="Person 6" class="person-image">
+                                <p class="person-name">Odilon Lemieux, M.A.Sc. MBA, P.Eng<br><span class="testimonial-author-line2">President - Borrum Energy Solutions</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text">“We engaged with Northwind Engineering to provide us with an aeroelastic model to support an ongoing Type Certification. Drew kept us well informed throughout the project without any need for prompting, enabling us to trust the project was progressing on schedule. Drew surpassed expectations, delivering the project reports in advance of the proposed date. The professionalism and high levels of motivation mean we would not hesitate to use Northwind Engineering again in the future.”</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person7-jonKem.jpg' %}" alt="Person 7" class="person-image">
+                                <p class="person-name">Jon Kemp<br><span class="testimonial-author-line2">Technical Director - Ryse Energy</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >“Northwind Engineering built an aeroelastic model of our active pitch, variable speed turbine and ran a full set of IEC certification simulations to generate our complete load basis. They understood the unique challenges and technical uncertainties of generating loads for a new wind turbine. They worked with us to troubleshoot issues, made suggestions for improvement, and guided us with industry best practices. It felt like they were part of our team rather than an external consultant. This is the kind of unique service that I don’t think we would be able to get anywhere else. Perhaps most importantly, I found them to be honest and reasonably priced. We will continue working with them for future loads iterations.”</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person8-josh.jpg' %}" alt="Person 8" class="person-image">
+                                <p class="person-name">Josh Groleau<br><span class="testimonial-author-line2">CEO - Pecos Wind Power</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>    
+        <script type="text/javascript">
+            $(document).ready(function(){
+            $('.testimonial-slider').slick({
+            dots: true,
+            infinite: true,
+            slidesToShow: 3,
+            slidesToScroll: 3,
+            arrows: false,
+            autoplay: true,  // Enable autoplay
+            autoplaySpeed: 2000,  // Set autoplay speed to 2 seconds
+            responsive: [
+                {
+                breakpoint: 1024,
+                settings: {
+                    slidesToShow: 2,
+                    slidesToScroll: 2,
+                    infinite: true,
+                    dots: true
+                }
+                },
+                {
+                breakpoint: 600,
+                settings: {
+                    slidesToShow: 1,
+                    slidesToScroll: 1
+                }
+                }
+                ]});
+                });
+        </script>
+        <!-- Services -->
+        <section class="page-section" id="services">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p >WE CAN HELP YOU</p>
+                    <h2 >SERVICES</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
+                </div> <br><br><br><br>
+                <div class="service-blocks">
+                    <div class="service-block">
+                        <div class="icon"><i class="bi-bar-chart-fill"></i></div>
+                        <h3 >PERFORMANCE & LOADS CALCULATIONS</h3>
+                        <p data-i18n="service1.description">Modeling and analysis of the entire turbine from specific cases to full certification load sets.</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider">AEROELASTIC MODELING ACCORDING TO IEC 61400-1 (OPENFAST, HAWC2)</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >SIMPLIFIED LOAD MODELING ACCORDING TO IEC 61400-2</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >AUTOMATED CLOUD-BASED SIMULATION INFRASTRUCTURE</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >POWER CURVE & AEP CALCULATIONS</div>
+                        <br>
+                    </div>
+                    <div class="service-block">
+                        <div class="icon"><i class="bi-graph-up"></i></div>
+                        <h3 >POWER CURVE & LOADS VALIDATION</h3>
+                        <p >Design validation using simulations and measurements</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider" >MET MAST INSTALLATION AND MONITORING</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >PERFORMANCE TROUBLESHOOTING, DIAGNOSTICS AND SOLUTIONS</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >CONTROLLER TUNING</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider"  >SITE SPECIFIC SIMULATIONS AND VALIDATION</div>
+                    </div>
+                    <div class="service-block">
+                        <div class="icon"><i class="bi bi-laptop"></i></div>
+                        <h3 >NEW DESIGNS</h3>
+                        <p >We can make sure you have the best offering</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider">CONCEPTUAL DESIGN EXPLORATION</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >SYSTEM LEVEL DESIGN & OPTIMIZATION</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >AERO-STRUCTURAL BLADE DESIGN OPTIMIZATION (NREL WISDEM)</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >2D & 3D DRAFTING</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >COMPONENT STRUCTURAL ANALYSIS (ANALYTICAL, FEA)</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider"  >CERTIFICATION DOCUMENTATION</div>
+                    </div>
+                    <div class="service-block">
+                        <div class="icon"><i class="bi-gear-fill"></i></div>
+                        <h3 >UPGRADES AND NEW TECHNOLOGIES</h3>
+                        <p >Create new revenue streams with upgrade offerings</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider" >AERODYNAMIC ROTOR UPGRADES (BLADE ADD-ONS) FOR INCREASED PRODUCTION</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider">MODELING NEW FEATURES AND CONCEPTS</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >TECHNOLOGY DEVELOPMENT AND INTEGRATION</div>
+                    </div>
+                </div>
+            </div> <br><br><br>
+        </section>
+        <!-- reports section -->
+        <section class="page-section" id="reports">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p data-i18n="haveALook">HAVE A LOOK</p>
+                    <h2 data-i18n= "sampleReports">SAMPLE REPORTS</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
+                </div> <br><br><br>
+            </div>
+            <div class="container reports-section">
+                <!-- Report 1 -->
+                <div class="report-card">
+                    <img src="{% static 'northwindapp/assets/reports/powerCurve.png' %}" alt="POWER CURVES">
+                    <div class="content">
+                        <h3 data-i18n="report1.title">POWER CURVES</h3>
+                        <div class="divider"></div>
+                        <p data-i18n="report1.description">Power curves can be generated from aeroelastic simulations with uniform or turbulent inflow, or from measurements. Comparisons can be made to data from other sites, turbines, or configurations.</p><br><br><br><br>
+                        <a href="https://workdrive.zohoexternal.com/external/fcc9f0532bfaaed8d03210cab5d86463a0727502c1880a508ee62f263f1c1d81" target="_blank" rel="noopener noreferrer" data-i18n="report1.linkText" >Read More</a>
+                    </div>
+                </div>
+                <!-- Report 2 -->
+                <div class="report-card">
+                    <img src="{% static 'northwindapp/assets/reports/extLoads.png' %}" alt="EXTREME LOADS"><br>
+                    <div class="content">
+                        <h3 data-i18n="report2.title">EXTREME LOADS</h3>
+                        <div class="divider"></div>
+                        <p data-i18n="report2.description">Ultimate loads are generated by extracting the extremes from aeroelastic simulations of the design load cases defined by the certification standard (IEC 61400-1 or -2, ANSI/ACP 101, ClassNK, etc.). Contemporaneous loads tables are provided. A summary page is created for each channel providing graphical overviews of the extremes from all simulations, DLC specific extremes, as well as the specific simulations producing the top-10 highest loads.</p>
+                        <a href="https://workdrive.zohoexternal.com/external/911be0fe7de9d743802cd1bff18a234f558b0bb5e25e24e5ecc5233fbda9c465" target="_blank" rel="noopener noreferrer"  data-i18n="report2.linkText">Read More</a>
+                    </div>
+                </div>
+                <!-- Report 3 -->
+                <div class="report-card">
+                    <img src="{% static 'northwindapp/assets/reports/fmatrix.png' %}" alt="FATIGUE LOADS">
+                    <div class="content">
+                        <h3 data-i18n="report3.title">FATIGUE LOADS</h3>
+                        <div class="divider"></div>
+                        <p data-i18n="report3.description">Fatigue loads are generated by post-processing aeroelastic simulations of the design load cases defined by the certification standard (IEC 61400-1 or -2, ANSI/ACP 101, ClassNK, etc.). Lifetime damage equivalent loads (LDELs) are generated by rainflow counting the timeseries data and accumulating the damage from each cycle according to Miner’s Rule.</p>
+                        <a href="https://workdrive.zohoexternal.com/external/44b647e4e2661d69eaeb9e5b505bbb0f110b1b7e53e635763c956f2883630bda" target="_blank" rel="noopener noreferrer"  data-i18n="report3.linkText">Read More</a>
+                    </div>
+                </div>
+            </div><br><br>
+        </section>
+        <!-- showcase projects -->
+        
+        
+    <section class="page-section" id="projects">
+        <div class="container px-4 px-lg-5">
+            <div class="title-bar">
+                <p>WE'VE DONE IT</p>
+                <h2>PROJECT EXPERIENCE</h2>
+                <div class="divider"></div> <!-- Line inside the title bar -->
+            </div><br><br>
+
+          <!-- Projects Grid -->
+            
+                <div class="projects-container mt-5">
+                    <!-- Project 1 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p1.png' %}" alt="Project 1">
+                                <h3>AEROELASTIC SIMULATIONS OF 2.3MW WIND TURBINE FOR LIFETIME EXTENSION</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Created OpenFAST aeroelastic turbine model matching client specifications</li>
+                                        <li>Tuned variable speed and pitch-regulated controller algorithms</li>
+                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue analysis</li>
+                                        <li>Conducted lifetime extension analysis following DNVGL-ST-0262</li>
+                                        <li>Performed certification, site-specific, and curtailed modes simulations</li>
+                                        <li>Developed custom Python post-processing scripts</li>
+                                        <li>Compared loads and annual energy production</li>
+                                    </ul>
+                                </p>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p2.png' %}" alt="Project 2">
+                                <h3>AEROELASTIC SIMULATIONS OF 75KW WIND TURBINE FOR DESIGN LOADS</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description"  style="text-align: justify;">
+                                    <ul>
+                                        <li>Built and tuned a fixed pitch, fixed speed model in OpenFAST</li>
+                                        <li>Performed loads and performance simulations using FAST aeroelastic code</li>
+                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue and extreme loads requirements</li>
+                                        <li>Conducted full post-processing, analysis, and reporting</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p3.png' %}" alt="Project 3">
+                                <h3>DEVELOPMENT OF PASSIVE MECHANICAL BLADE PITCH ANGLE CONTROL SYSTEM</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description" style="text-align: justify;">
+                                    <ul>
+                                        <li>Developed analytical model for design optimization</li>
+                                        <li>Conducted loads and performance simulations using FAST aeroelastic code</li>
+                                        <li>Created 3D CAD drawings, performed FEA analysis, and produced 2D production drawings</li>
+                                        <li>Integrated pitch angle sensor</li>
+                                        <li>Assembled prototype</li>
+                                        <li>Validated prototype in the field on a test turbine</li>
+                                    </ul> 
+                                </p>
+                            </div>
+                        </div>
+                    </div>   
+
+                    <!-- Project 4 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p4.jpg' %}" alt="Project 4">
+                                <h3>CERTIFICATION SUPPORT FOR 10KW WIND TURBINE (AWEA 9.1)</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Performed simple load model calculations according to AWEA 9.1 standard (also compliant with IEC 61400-2 / ClassNK)</li>
+                                        <li>Conducted component stress analysis (both analytical and FEA)</li>
+                                        <li>Calculated power curves and annual energy production (AEP)</li>
+                                        <li>Prepared certification documentation</li>
+                                        <li>Cooperated with certification authorities (e.g., Intertek)</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p5.png' %}" alt="Project 5">
+                                <h3>POWER CURVE AND LOADS VALIDATION & OPTIMIZATION</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Experience with MW and kW scale turbines</li>
+                                        <li>Performed in-depth performance analyses considering blade soiling, turbulence, shear, veer, and shadowing</li>
+                                        <li>Tuned controllers for optimum production</li>
+                                    </ul> 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p6.jpg' %}" alt="Project 6">
+                                <h3>BLADE AND UPGRADE KIT DESIGN</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Designed blade add-ons for power curve upgrades of MW scale turbines (trailing edge flaps, vortex generators, gurney flaps, winglets)</li>
+                                        <li>Selected appropriate airfoils for new blade designs</li>
+                                        <li>Designed blade outer geometry for optimal aerodynamics using PROPID code</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p7.jpg' %}" alt="Project 7">
+                                <h3>WIND TUNNEL ROTOR TESTING</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Conducted 2D airfoil tests at TU Delft and Deutsche WindGuard wind tunnels</li>
+                                        <li>Performed full rotor testing at UW Large Scale Wind facility</li>
+                                    </ul>  
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p8.jpg' %}" alt="Project 8">
+                                <h3>DEVELOPMENT OF ACTIVE FLAP FOR WIND TURBINE</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Simulated active flap operation on a 4MW turbine using HAWC2 code</li>
+                                        <li>Analyzed field tests of the active flap on an outdoor test rig</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 9 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p9.png' %}" alt="Project 9">
+                                <h3>20KW WIND TURBINE DESIGN SUPPORT</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description"> <ul>
+                                    <li>Provided the conceptual design support</li>
+                                    <li>Performed load calculations with SLM according to IEC 61400-2</li>
+                                </ul></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>      
+         </section>
+
+    
+        <!-- showcase teams -->
+        <section class="page-section" id="team">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p data-i18n="weHaveThePeople">WE HAVE THE PEOPLE</p>
+                    <h2 data-i18n= "team">TEAM</h2>
+                    <div class="divider"></div>
+                </div><br><br>
+                </div><br><br>
+                <div class="row">
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/drewGertz.jpg' %}" alt="Team Member 1">
+                                    <h4 data-i18n="teamMember1.name">Drew Gertz</h4>
+                                    <p class="text-muted" data-i18n="teamMember1.role">Founder, CEO<br> Mechanical Engineer,<br>MASc.</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h5 data-i18n="teamMember1.name">Drew Gertz</h5><br>
+                                    <p data-i18n="teamMember1.bio">Over 10 years experience in wind turbine aeroelastics, rotor design and performance. R&D experience in Danish wind industry (Siemens, DTU)</p>
+                                </div>
+                            </div>
+                        </div>                  
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/AliHassanKhan.jpg' %}" alt="Team Member 1">
+                                    <h4 data-i18n="teamMember2.name">Ali Hassan Khan</h4>
+                                    <p class="text-muted" data-i18n="teamMember2.role">Design & Simulation Engineer, PhD.</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h5 data-i18n="teamMember2.name">Ali Hassan Khan</h5><br>
+                                    <p data-i18n="teamMember2.bio">Experienced in 3D CAD modeling, FEM analysis, CFD simulations for wind turbine design optimization.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/Mike.jpg' %}" alt="Team Member 1">
+                                    <h4 data-i18n="teamMember3.name">Michael Shives</h4>
+                                    <p class="text-muted" data-i18n="teamMember3.role">Simulation Engineer, PhD.</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h5 data-i18n="teamMember3.name">Michael Shives</h5> <br>
+                                    <p  data-i18n="teamMember3.bio"> Specialist in fluid dynamics of turbines. Industry experience in simulation and analysis methods.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/ingdemurtas.jpg' %}" alt="Team Member 3">
+                                    <h4 data-i18n="teamMember4.name">Giorgio Demurtas</h4>
+                                    <p class="text-muted" data-i18n="teamMember4.role">Design Control Engineer, PhD</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h5 data-i18n="teamMember4.name">Giorgio Demurtas</h5><br>
+                                    <p data-i18n="teamMember4.bio"> Specialist in wind turbine electrical, design, controls and measurements.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/joespoh.jpg' %}" alt="Team Member 1">
+                                    <h4 data-i18n="teamMember5.name">Joseph M. Spossey</h4>
+                                    <p class="text-muted" data-i18n="teamMember5.role">Technical Expert Manager, B.Sc.</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h5 data-i18n="teamMember5.name">Joseph M. Spossey</h5><br>
+                                    <p data-i18n="teamMember5.bio">10 years experience at Intertek as a technical expert and manager of the global wind team.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Repeat for more team members -->
+                </div>
+            </div>
+        </section>
+        <!-- Showcase clients -->
+        <!-- Showcase clients -->
+<section class="page-section" id="clients">
+    <div class="container px-4 px-lg-5">
+        <div class="title-bar">
+            <p>NETWORK</p>
+            <h2>CLIENTS</h2>
+            <div class="divider"></div> <!-- Line inside the title bar -->
+        </div>
+        <br><br>
+        <div class="carousel-wrapper">
+            <button class="prev-btn" aria-label="Previous slide">&lt;</button>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    
+                        <a href="https://armouredge.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/armouredge.png' %}" alt="Client 1">
+                        </a>
+                    
+                        <a href="https://borrumenergysolutions.ca/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/bes_transparent_360x_2x.png' %}" alt="Client 2">
+                        </a>
+                    
+                 
+                        <a href="https://carterwind.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/carter_1x.png' %}" alt="Client 3">
+                        </a>
+                  
+                        <a href="https://eocycle.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/eocycle.png' %}" alt="Client 4">
+                        </a>
+                    
+                 
+                        <a href="https://www.espe.it/en/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/espe.png'%}" alt="Client 5">
+                        </a>
+                    
+                        <a href="http://www.noventec.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/noventech.png' %}" alt="Client 6">
+                        </a>
+                   
+                    
+                        <a href="https://olsenwings.dk/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/olsenwings.png' %}" alt="Client 7">
+                        </a>
+                   
+                 
+                        <a href="https://pecoswindpower.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/pecos.png' %}" alt="Client 8">
+                        </a>
+                   
+                   
+                        <a href="https://www.reinnovationsllc.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/RG.png' %}" alt="Client 9">
+                        </a>
+                    
+                    
+                        <a href="https://www.rwe.com/en/research-and-development/wind-power/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/rwe_2x.jpg' %}" alt="Client 10">
+                        </a>
+                    
+                 
+                        <a href="https://www.ryse.energy/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/RyseEnergy.webp' %}" alt="Client 11">
+                        </a>
+                   
+                   
+                        <a href="http://www.sonsightwind.com/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/sonsight.png' %}" alt="Client 12">
+                        </a>
+                    
+                    
+                        <a href="https://tuge.ee/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/tuge.png' %}" alt="Client 13">
+                        </a>
+                  
+                   
+                        <a href="https://www.viking-wind.energy/" target="_blank" rel="noopener noreferrer">
+                            <img src="{% static 'northwindapp/assets/clients/vikingwind.png' %}" alt="Client 14">
+                        </a>
+                   
+                </div>
+            </div>  
+            <button class="next-btn" aria-label="Next slide">&gt;</button>
+        </div>
+
+    </div>
+  
+</section>
+
+{% comment %} script for clients {% endcomment %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const carouselInner = document.querySelector('.carousel-inner');
+        const prevBtn = document.querySelector('.prev-btn');
+        const nextBtn = document.querySelector('.next-btn');
+        const carouselItems = document.querySelectorAll('.carousel-inner a');
+        const itemStyle = window.getComputedStyle(carouselItems[0]);
+        const itemWidth = carouselItems[0].offsetWidth + parseInt(itemStyle.marginRight); // Including margin
+        const itemsToShow = 6; // Number of items to show at once
+        const totalItems = carouselItems.length;
+        let index = 0;
+    
+        // Calculate the total width of the carousel-inner
+        carouselInner.style.width = `${itemWidth * totalItems}px`;
+    
+        function updateCarousel() {
+            carouselInner.style.transform = `translateX(${-index * itemWidth}px)`;
+        }
+    
+        function nextSlide() {
+            if (index < totalItems - itemsToShow) {
+                index++;
+            } else {
+                index = 0; // Loop back to the start
+            }
+            updateCarousel();
+        }
+    
+        function prevSlide() {
+            if (index > 0) {
+                index--;
+            } else {
+                index = totalItems - itemsToShow; // Loop back to the end
+            }
+            updateCarousel();
+        }
+    
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+    
+        // Optional: Automatic sliding
+        setInterval(nextSlide, 3000); // Adjust the time for automatic sliding
+    });
+    
+    
+</script>
+
+
+          
+           <!-- Contact US -->
+        <section class="page-section" id="contact">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p  data-i18n="weWantToHearFromYou">WE WANT TO HEAR FROM YOU</p>
+                    <h2 data-i18n="getInTouch" >GET IN TOUCH</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
+                </div><br><br>
+                
+                
+                
+              <!-- Centered Contact Form and Map -->
+             <div id="contact" class="container">
+                    <!-- Centered Introduction Text -->
+                    <div class="text-center mt-4">
+                        <p data-i18n="readyToStart">Ready to start your next project with us?</p>
+                        <p data-i18n="sendUsMessage">Send us a message and we will get back to you as soon as possible!</p>
+                    </div>
+                    <div class="row">
+                        <!-- Contact Form Column -->
+                        <div class="col-lg-6">
+                            <form method="POST" action="{% url 'contact' %}">
+                                {% csrf_token %}
+                                <div class="mb-3 row">
+                                    <label for="name" class="col-sm-4 col-form-label text-end label-black" data-i18n="contactForm.fullName">Full name:</label>
+                                    <div class="col-sm-8">
+                                        <input class="form-control" id="name" name="name" type="text"  placeholder="Enter your name..." required autocomplete="name" data-i18n="contactForm.namePlaceholder" />
+                                    </div>
+                                </div>
+                                <div class="mb-3 row">
+                                    <label for="email" class="col-sm-4 col-form-label text-end label-black" data-i18n="contactForm.emailAddress">Email address:</label>
+                                    <div class="col-sm-8">
+                                        <input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" required autocomplete="email" data-i18n="contactForm.emailPlaceholder" />
+                                    </div>
+                                </div>
+                                <div class="mb-3 row">
+                                    <label for="phone" class="col-sm-4 col-form-label text-end label-black" data-i18n="contactForm.phoneNumber">Phone number:</label>
+                                    <div class="col-sm-8">
+                                        <input class="form-control" id="phone" name="phone" type="tel" placeholder="(123) 456-7890" required autocomplete="tel"  data-i18n="contactForm.phonePlaceholder" />
+                                    </div>
+                                </div>
+                                <div class="mb-3 row">
+                                    <label for="message" class="col-sm-4 col-form-label text-end label-black" data-i18n="contactForm.message">Message:</label>
+                                    <div class="col-sm-8">
+                                        <textarea class="form-control" id="message" name="message" placeholder="Enter your message here..." required  data-i18n="contactForm.messagePlaceholder"></textarea>
+                                    </div>
+                                </div>
+                                <div class="d-grid text-end">
+                                    <button class="send" type="submit" data-i18n="contactForm.Send">Send</button>
+                                </div>
+                            </form>
+                        </div>
+            
+                        <!-- Map Column -->
+                        <div class="col-lg-6">
+                            <div id="map"></div>
+                        </div>
+                    </div>
+                
+        
+                <!-- Phone and Email Icons with Text -->
+                <div class="row justify-content-center mt-4">
+                    <!-- Icons and links here -->
+                    <div class="col-lg-3 text-center">
+                        <div>
+                            <p><i class="bi bi-phone bi-phone-custom"></i></p>
+                            <p><a href="tel:+37255650147" class="contact-link" target="_blank"> +372 5565 0147</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-1 d-flex align-items-center justify-content-center">
+                        <div class="row-divider"></div> <!-- Line inside the title bar -->
+                    </div>
+                    <div class="col-lg-3 text-center">
+                        <div>
+                            <p><i class="bi bi-envelope bi-envelope-custom"></i></p>
+                            <p><a href="mailto:drew@northwindengineering.com" class="contact-link" target="_blank"> drew@northwindengineering.com</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-1 d-flex align-items-center justify-content-center">
+                        <div class="row-divider"></div> <!-- Line inside the title bar -->
+                    </div>
+                    <div class="col-lg-3 text-center">
+                        <div>
+                            <p><i class="bi bi-newspaper bi-newspaper-custom"></i></p>
+                            <p id="subscribeText" data-toggle="modal" data-target="#newsletterModal">Subscribe to our Newsletter</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>    
+        </div>
+   
+    </section>
+        
+
+        <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> -->
+        <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+        <script>
+            // Initialize the map with your location coordinates
+            var map = L.map('map').setView([58.221220,  26.405000], 13); // Coordinates for your location
+        
+            // Set up the OpenStreetMap layer
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+        
+            // Add a marker to the map with your location coordinates
+            L.marker([58.221220,  26.405000]).addTo(map)
+                .bindPopup('Northwind Engineering')
+                .openPopup();
+        </script>
+            {% include 'northwindapp/footer_home.html' %}
+            <!-- Newsletter Modal -->
+        <div class="modal fade" id="newsletterModal" tabindex="-1" role="dialog" aria-labelledby="newsletterModalLabel" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="newsletterModalLabel" >Join Our Newsletter</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="newsletterForm" method="post" action="{% url 'newsletter_signup' %}">
+                        {% csrf_token %}
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group"><br>
+                            <label for="email">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                        </div><br>
+                        <div class="form-group">
+                            <label for="company">Company/Institution Name:</label><br>
+                            <br><input type="text" class="form-control" id="company" name="company" autocomplete="organization" required>
+                        </div><br>
+                        <button type="submit" class="btn btn-newsletter-submit">Submit</button>
+                    </form>
+                </div>
+                
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-newsletter" data-dismiss="modal" style="color: rgb(63, 120, 39) ;">Close</button>
+                </div>
+            </div>
+            </div>
+            </div>
+    
+    
+        <style>
+            #newsletterModal .modal-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Distribute space between elements */
+            height: 300px; /* Adjust height as needed */
+            position: relative; /* Make sure to set position to relative for the button positioning */
+            }
+            
+            
+            #newsletterModal .modal-header h5 {
+            color: rgb(63, 120, 39) !important; /* Change the modal title heading color */
+            
+            }
+            
+            #newsletterModal .modal-body label {
+            color: black; /* Make form labels black */
+            }
+            
+            #newsletterModal .modal-body input {
+            border: 1px solid #ced4da; /* Add a border to input fields */
+            border-radius: 4px; /* Add border radius to input fields */
+            }
+            
+            #newsletterModal .modal-body .btn-newsletter-submit {
+            background-color: rgb(63, 120, 39); /* Set button background color */
+            color: white; /* Set text color */
+            border: 1px solid black; /* Optional: Add border for visibility */
+            padding: 10px 20px; /* Add padding */
+            font-size: 16px; /* Font size */
+            border-radius: 4px; /* Rounded corners */
+            opacity: 1; /* Fully opaque */
+            transition: background-color 0.3s ease; /* Smooth transition */
+            cursor: pointer; /* Pointer cursor */
+            align-self: flex-end; /* Align button to the end of the flex container */
+            align: right;
+            }
+            
+            /* Ensure visibility on hover */
+            #newsletterModal .modal-body .btn-newsletter-submit:hover {
+            background-color: black; /* Darker color on hover for better visibility */
+            }
+            
+            /* Optional: Style the secondary button */
+            #newsletterModal .modal-footer .btn-newsletter {
+            background-color: rgb(63, 120, 39) !important; /* Customize the secondary button color */
+            border: none; /* Remove button border */
+            }
+        
+        </style>      
+            {% comment %} script for newsletter {% endcomment %}
+    
+        <script>
+            $(document).ready(function() {
+            // Function to get CSRF token from the HTML
+            function getCookie(name) {
+                let cookieValue = null;
+                if (document.cookie && document.cookie !== '') {
+                    const cookies = document.cookie.split(';');
+                    for (let i = 0; i < cookies.length; i++) {
+                        const cookie = cookies[i].trim();
+                        // Check if this cookie string begins with the name we want
+                        if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                            cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                            break;
+                        }
+                    }
+                }
+                return cookieValue;
+            }
+    
+            const csrfToken = getCookie('csrftoken');
+    
+            $('#newsletterForm').on('submit', function(event) {
+                event.preventDefault();
+    
+                $.ajax({
+                    type: 'POST',
+                    url: '{% url "newsletter_signup" %}',  // Use Django's URL template tag to get the URL
+                    data: $(this).serialize(),
+                    headers: {
+                        'X-CSRFToken': csrfToken  // Include CSRF token in the request header
+                    },
+                    success: function(response) {
+                        if (response.status === 'success') {
+                            alert(response.message);
+                            $('#newsletterModal').modal('hide');
+                        } else {
+                            alert(response.message);
+                        }
+                    },
+                    error: function() {
+                        alert('An error occurred. Please try again.');
+                    }
+                });
+            });
+            });
+        </script>    
+    </body>
+</html>

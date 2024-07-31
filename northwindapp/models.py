@@ -1,0 +1,44 @@
+# models.py
+
+from django.contrib.auth.models import AbstractUser
+from django.db import models
+from .managers import CustomUserManager
+from django.conf import settings
+
+class CustomUser(AbstractUser):
+    username = None
+    full_name = models.CharField('full name', max_length=255, blank=True)
+    email = models.EmailField('email address', unique=True)
+    phone_number = models.CharField('phone number', max_length=15, blank=True)
+    address = models.TextField('address', blank=True)
+
+    USER_TYPE_CHOICES = (
+        ('admin', 'Admin'),
+        ('client', 'Client'),
+    )
+    user_type = models.CharField('user type', max_length=10, choices=USER_TYPE_CHOICES, default='client')
+
+    USERNAME_FIELD = 'email'  # Use email as the unique identifier for authentication
+    REQUIRED_FIELDS = []  # No additional fields required for creating a user
+
+    objects = CustomUserManager()  # Set your CustomUserManager as the default manager
+
+    def __str__(self):
+        return self.email  # Customize the string representation to use email
+  #reports model  
+class Report(models.Model):
+    client = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    report_file = models.FileField(upload_to='reports/')
+    description = models.TextField(blank=True)
+    uploaded_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"{self.client.full_name} - {self.description}"
+    
+class NewsletterSignup(models.Model):
+    name = models.CharField(max_length=100)
+    email = models.EmailField()
+    company = models.CharField(max_length=100)
+
+    def __str__(self):
+        return self.email
