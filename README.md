@@ -38,18 +38,24 @@ Internship Django project for Northwind Engineering.
 
     python manage.py runserver
 
-**Usage**
+## Usage
+
 Once the server is running, you can register a new user or log in with the superuser account to start using the application features
 
-**Contributing**
+## Contributing
+
 If you would like to contribute, please follow these steps:
 
-1.Fork the repository.
-2.Create a new branch: git checkout -b feature-branch-name
-3.Make your changes and commit them: git commit -m 'Add some feature'
-4.Push to the branch: git push origin feature-branch-name
-5.Submit a pull request.
-**License**
+- Fork the repository.
+- Create a new branch: git checkout -b feature-branch-name
+- Make your changes and commit them: git commit -m 'Add some feature'
+- Push to the branch: git push origin feature-branch-name
+- Submit a pull request
+
+## License
+
 This project is licensed under the ISC License
-**Contact**
+
+## Contact
+
 Rida Fatima - <ridafatima0302@gmail.com>
