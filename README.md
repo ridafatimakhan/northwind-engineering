@@ -14,7 +14,7 @@ Internship- A django project for Northwind Engineering.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/yourusername/northwind-engineering.git
+   git clone https://github.com/ridafatimakhan/northwind-engineering.git
    cd northwind-engineering
 
 2. **Create a virtual environment:**
