@@ -19,9 +19,9 @@ Internship- A django project for Northwind Engineering.
 
 2. **Create a virtual environment:**
 
-    python -m venv venv
-    source venv/bin/activate
-    On Windows use `venv\Scripts\activate`
+    - python -m venv venv
+    - source venv/bin/activate
+    - On Windows use `venv\Scripts\activate`
 
 3. **Install the dependencies:**
 
