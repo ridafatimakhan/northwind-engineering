@@ -1,6 +1,6 @@
 # Northwind Engineering
 
-Internship Django project for Northwind Engineering.
+Internship- A django project for Northwind Engineering.
 
 ## Features
 
