@@ -4,7 +4,7 @@ Internship- A django project for Northwind Engineering.
 
 ## Features
 
-- Wind turbine design simulations
+- Website design and development
 - Clients management
 - Data visualization
 - Report generation
