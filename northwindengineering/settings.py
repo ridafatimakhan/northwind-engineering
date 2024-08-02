@@ -105,6 +105,7 @@ DATABASES = {
 }
 
 AUTHENTICATION_BACKENDS = [
+    'northwindapp.backends.CustomAuthBackend',  # Custom authentication backend
     'django.contrib.auth.backends.ModelBackend',  # Default backend supporting email
 ]
 
@@ -234,3 +235,24 @@ LOGGING = {
 }
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'handlers': {
+        'console': {
+            'class': 'logging.StreamHandler',
+            'level': 'DEBUG',
+        },
+    },
+    'loggers': {
+        'django': {
+            'handlers': ['console'],
+            'level': 'DEBUG',
+            'propagate': True,
+        },
+        'northwindapp': {
+            'handlers': ['console'],
+            'level': 'DEBUG',
+        },
+    },
+}

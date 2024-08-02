@@ -25,6 +25,9 @@ class CustomUser(AbstractUser):
 
     def __str__(self):
         return self.email  # Customize the string representation to use email
+
+    
+
   #reports model  
 class Report(models.Model):
     client = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)

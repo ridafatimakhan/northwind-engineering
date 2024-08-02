@@ -4,7 +4,8 @@ from django.http import HttpResponse
 import mimetypes
 from django.shortcuts import render, redirect
 from django.templatetags.static import static
-from django.contrib.auth import authenticate, login, logout
+from django.contrib.auth import authenticate, logout
+from django.contrib.auth import authenticate, login as auth_login
 from django.contrib.auth.decorators import login_required, user_passes_test
 from .forms import PasswordChangeForm, CustomUserCreationForm
 from django.contrib import messages
@@ -32,75 +33,52 @@ from django.template.loader import render_to_string
 from django.contrib.staticfiles import finders
 from django.templatetags.static import static
 from django.contrib.auth import get_user_model
+from django.contrib.auth import authenticate, login as auth_login
+
 # Create your views here.
 
 def index(request):
     background_image_url = static('northwindapp/assets/bg-img/landing.jpg')
     return render(request, 'northwindapp/index.html', {'background_image_url': background_image_url})
 
-def privacy_policy(request):
-    background_image_url = static('northwindapp/assets/bg-img/landing.jpg')
-    return render(request, 'northwindapp/privacy-policy.html', {'background_image_url': background_image_url})
-
-def aeroelastic_simulations(request):
-    return render(request, 'northwindapp/aeroelastic-simulations.html')
-
-def certification_support(request):
-    return render(request, 'northwindapp/certification-support.html')
-
-def control_system(request):
-    return render(request, 'northwindapp/control-system.html')
-
-def wind_turbine_design(request):
-    return render(request, 'northwindapp/wind-turbine-design.html')
-
-def design_loads(request):
-    return render(request, 'northwindapp/design-loads.html')
-
-def power_curve(request):
-    return render(request, 'northwindapp/power-curve.html')
-
-def upgrade_kit_design(request):
-    return render(request, 'northwindapp/upgrade-kit-design.html')
-
-def wind_tunnel_testing(request):
-    return render(request, 'northwindapp/wind-tunnel-testing.html')
-
-def flap_development(request):
-    return render(request, 'northwindapp/flap-development.html')
-
 
 def login_view(request):
-    background_image_url = static('northwindapp/assets/bg-img/landing.jpg')  # Get the URL for the background image
+    background_image_url = static('northwindapp/assets/bg-img/landing.jpg')
 
     if request.method == 'POST':
-        email = request.POST['email']
-        password = request.POST['password']
+        email = request.POST.get('email')
+        password = request.POST.get('password')
         user = authenticate(request, email=email, password=password)
+        
         if user is not None:
-            login(request, user)
-            if user.is_staff:
-                return redirect('admin-dashboard')
+            if user.is_active:
+                auth_login(request, user)
+                if user.is_staff:
+                    return redirect('admin-dashboard')
+                else:
+                    return redirect('user-dashboard')
             else:
-                return redirect('user-dashboard')
+                messages.error(request, 'Your account has been deactivated.')
         else:
-            messages.error(request, 'Invalid email or password')
+            messages.error(request, 'Invalid email or password.')
+
     return render(request, 'northwindapp/login.html', {'background_image_url': background_image_url})
-
-
 
 def logout_view(request):
     logout(request)
     return redirect('login')
 
+#admin dashboard 
 @login_required
 @user_passes_test(lambda u: u.is_staff)
 def admin_dashboard(request):
-    # Retrieve all clients, admin dashboard logic.
-    clients = CustomUser.objects.filter(user_type='client')
+    # Retrieve active and inactive clients
+    active_clients = CustomUser.objects.filter(user_type='client', is_active=True)
+    inactive_clients = CustomUser.objects.filter(user_type='client', is_active=False)
     
     context = {
-        'clients': clients,
+        'active_clients': active_clients,
+        'inactive_clients': inactive_clients,
     }
     
     return render(request, 'northwindapp/admin-dashboard.html', context)
@@ -172,10 +150,14 @@ def delete_report_view(request, report_id):
         return redirect('client-detail', client_id=client_id)
     return render(request, 'northwindapp/delete-report.html', {'report': report})
 
-
+#user-dashboard
 @login_required
 def user_dashboard(request):
     client = request.user  # Get the logged-in user (assuming it's CustomUser)
+    if not client.is_active:
+        messages.error(request, 'deactivated')
+        return redirect('login')
+    
     reports = Report.objects.filter(client=client)
     
     context = {
@@ -254,15 +236,27 @@ def client_password_reset(request):
         return password_reset_view(request)
 
 
-#delete client view
+#deactivate client view
 login_required
 @user_passes_test(lambda u: u.is_staff)
 def delete_client_view(request, client_id):
-    client = get_object_or_404(CustomUser, pk=client_id)
-    client.delete()
-    messages.success(request, 'Client deleted successfully.')
+    client = get_object_or_404(get_user_model(), pk=client_id)
+    client.is_active = False  # Deactivate the client
+    client.save()
+    messages.success(request, 'Client deactivated successfully.')
     return redirect('admin-dashboard')
 
+# Reactivate client view
+@login_required
+@user_passes_test(lambda u: u.is_staff)
+def reactivate_client_view(request, client_id):
+    client = get_object_or_404(get_user_model(), pk=client_id)
+    client.is_active = True  # Reactivate the client
+    client.save()
+    messages.success(request, 'Client reactivated successfully.')
+    return redirect('admin-dashboard')
+
+#contact form
 def contact_view(request):
     if request.method == 'POST':
         form = ContactForm(request.POST)
