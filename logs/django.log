@@ -30833,3 +30833,16 @@ INFO 2024-08-01 13:44:28,732 autoreload Watching for file changes with StatReloa
 INFO 2024-08-01 13:46:20,601 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
 INFO 2024-08-01 13:46:23,587 autoreload Watching for file changes with StatReloader
 INFO 2024-08-01 13:48:06,654 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindengineering\settings.py changed, reloading.
+INFO 2024-08-02 12:55:29,413 autoreload Watching for file changes with StatReloader
+INFO 2024-08-02 13:16:04,156 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36, Time: 2024-08-02 13:16:04.147813+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '9wFMSn3znFK0BWaBuPa5uuTs0yp85TTY', 'sessionid': 'mcei23bva7z08c8mw5g1vnf5w1nmxjfp'}
+INFO 2024-08-02 13:16:04,159 basehttp "GET / HTTP/1.1" 200 87175
+INFO 2024-08-02 13:23:38,008 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindengineering\settings.py changed, reloading.
+INFO 2024-08-02 13:23:39,222 autoreload Watching for file changes with StatReloader
+INFO 2024-08-02 13:35:48,101 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindengineering\settings.py changed, reloading.
+INFO 2024-08-02 13:35:49,659 autoreload Watching for file changes with StatReloader
+INFO 2024-08-02 13:36:45,175 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindengineering\settings.py changed, reloading.
+INFO 2024-08-02 13:36:53,825 autoreload Watching for file changes with StatReloader
+INFO 2024-08-02 13:36:57,447 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36, Time: 2024-08-02 13:36:57.442862+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '9wFMSn3znFK0BWaBuPa5uuTs0yp85TTY', 'sessionid': 'mcei23bva7z08c8mw5g1vnf5w1nmxjfp'}
+INFO 2024-08-02 13:36:57,451 basehttp "GET / HTTP/1.1" 200 87175
+INFO 2024-08-02 14:34:01,434 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36, Time: 2024-08-02 14:34:01.434276+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '9wFMSn3znFK0BWaBuPa5uuTs0yp85TTY', 'sessionid': 'mcei23bva7z08c8mw5g1vnf5w1nmxjfp'}
+INFO 2024-08-02 14:34:01,442 basehttp "GET / HTTP/1.1" 200 87175
