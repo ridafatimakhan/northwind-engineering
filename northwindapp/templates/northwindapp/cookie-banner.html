@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-             <!-- Load static files -->
-             {% load static %}   
+    <!-- Load static files -->
+    {% load static %}   
+    <script src="{% static 'northwindapp/js/main.js' %}"></script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cookie Consent</title>
@@ -389,6 +391,7 @@
         }
     }
 </script>
+{% comment %} script for translation {% endcomment %}
 
 
 </body>

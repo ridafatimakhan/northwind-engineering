@@ -34,10 +34,11 @@ body {
   transition: background-color 0.3s, border-color 0.3s, color 0.3s;
   text-align: center;
   text-decoration: none;
-  padding: 0px 15px;
+  padding: 12px 40px; /* Increase padding for a wider button */
   display: inline-block;
   line-height: 38px;
   border-color: #000000 !important;
+  width:50px;
 
 }
 
@@ -607,14 +608,20 @@ body {
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Reduce shadow intensity */
 }
 
-.report-card img {
-  width: 100%;
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 3%;
-  padding-top: 3%;
-  padding-left: 1%;
-  padding-right: 1%;
+.img-container {
+  height: 200px; /* Set your desired height */
+  width: 100%; /* Make sure it fills the width */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5; /* Optional: background color for the blank space */
+  overflow: hidden; /* Hide any overflow */
+}
 
+.report-card img {
+  max-height: 100%; /* Ensure the image does not exceed the container height */
+  max-width: 100%; /* Ensure the image scales down to fit within the container */
+  object-fit: contain; /* Ensures the image is contained within the box and keeps the aspect ratio */
 }
 
 .report-card .content {
@@ -646,7 +653,9 @@ body {
   font-weight: bold;
   font-size: 15px;
   display: inline-block; /* Ensures link behaves as a block element */
-  padding: 10px 70px; /* Adding padding on left and right */
+  text-align: center !important; /* Centers text within the link */
+  margin-left:55px;
+
 }
 
 .report-card a:hover {
@@ -720,6 +729,7 @@ body {
   height: 445px;
   transform-style: preserve-3d;
   transition: transform 0.6s;
+  cursor: pointer;
 }
 
 .project-item:hover .project-card {
@@ -742,8 +752,8 @@ body {
 
 .project-front img {
   margin-top: 5%;
-  width: 87%;
-  height:275px;
+  width: 90%;
+  height:300px;
 }
 
 .project-front h3 {
@@ -751,7 +761,7 @@ body {
   font-size: 17px;
   color: #2c3e50; /* Change this color as needed */
   margin-bottom: 5px; /* Add margin bottom to create space */
-  margin-top: 5px; /* Add margin bottom to create space */
+  margin-top: 2px; /* Add margin bottom to create space */
   margin: 10px 0 5px;
 }
 
@@ -859,121 +869,139 @@ body {
 
 /* team */
 
-/* Ensuring the container doesn't stretch too much */
-.container {
-  max-width: 100%;
-}
+
 /* Flip card container */
-.flip-card {
-  /* background-color: transparent; */
-  width: 100%;
-  height: 280px; /* Adjust height as needed */
-  perspective: 1000px;
-  text-align: center;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Example box shadow */
-  border-bottom: 4px solid rgb(63, 120, 39);
-
-
-}
-
-/* Inner container holding both sides of the card */
-.flip-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  text-align: center;
-  transition: transform 0.7s;
-  transform-style: preserve-3d;
-}
-.flip-card:hover{
-  border: 1px solid rgb(63, 120, 39);
-  
-  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3); /* Reduce shadow intensity */
-}
-/* Rotate the card when hovered */
-.flip-card:hover .flip-card-inner {
-  transform: rotateY(180deg);
-}
-
-/* Front and back faces of the card */
-.flip-card-front, .flip-card-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 10px;
-  box-sizing: border-box;
-}
-
-.flip-card-front {
-  background-color: rgb(231, 232, 227);
-  color: black;
-}
-
-.flip-card-back {
-  background: rgba(0, 0, 0, 0.8); 
-  color: rgb(243, 241, 241);
-  transform: rotateY(180deg);
-}
-
-/* Image styling */
-.flip-card img {
-  width: 100px;
-  height: 100px;
-  object-fit: cover;
-  border-radius: 50%;
-  margin-bottom: 10px;
-}
-
-/* Text styling */
-.flip-card h4 {
-  margin: 10px 0 5px;
-  font-size: 20px;
-  color: #2c3e50; /* Dark shade of blue */
-}
-.flip-card h5 {
-  margin: 10px 0 5px;
-  font-size: 20px;
-  color: #ffffff; /* Dark shade of blue */
-}
-.flip-card p {
-  margin: 0;
-  font-size: 15px;
-}
-/* Center flip cards in the row */
-.row {
+.teams-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
 }
 
-.col-lg-2, .col-md-4, .col-sm-6 {
+.flip-card {
+  background-color: transparent;
+  width: 250px;
+  height: 370px;
+  perspective: 1000px;
+  margin: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-bottom: 4px solid rgb(63, 120, 39);
+  cursor: pointer; /* Change cursor to pointer on hover */
+
+}
+/* Add flipped class */
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
+}
+/* LinkedIn Icon Cursor Style */
+.flip-card-front a {
+  cursor: pointer; /* Show pointer cursor on hover */
+  z-index: 2; /* Ensure the icon stays on top and clickable */
+  position: relative; /* Positioning to make sure it stays in place */
+}
+
+/* Adjusting the icon size */
+.flip-card-front .bi-linkedin {
+  font-size: 1.5rem;
+  color: #0077B5;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for the icon */
+.flip-card-front a:hover .bi-linkedin {
+  color: #005582; /* Darker shade on hover */
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* Flip only when hovering over the image */
+.flip-card-front:hover img {
+  cursor: pointer; /* Indicate hoverability on image */
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: rgb(231, 232, 227);
+  color: black;
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  margin-bottom: 20px; /* Add some space between rows */
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
-/* Example media query for responsiveness */
-@media (max-width: 991.98px) {
-  .col-lg-2,
-  .col-md-4,
-  .col-sm-6 {
-    flex-basis: 50%; /* Two cards per row on medium screens */
+
+.flip-card-front img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.flip-card-front h4 {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c3e50; /* Dark shade of blue */
+}
+
+.flip-card-front p {
+  font-size: 14px;
+  color: #777;
+  text-align: center;
+}
+
+.flip-card-back {
+  background: rgba(0, 0, 0, 0.8); 
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  transform: rotateY(180deg);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.flip-card-back h5 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff; 
+}
+
+.flip-card-back ul {
+  list-style: inherit;
+  padding: 0;
+}
+
+.flip-card-back ul li {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Ensure responsiveness */
+@media (max-width: 768px) {
+  .flip-card {
+      width: 200px;
+      height: 300px;
   }
 }
 
-@media (max-width: 767.98px) {
-  .col-lg-2,
-  .col-md-4,
-  .col-sm-6 {
-    flex-basis: 100%; /* One card per row on small screens */
-  }
-}
 
- 
 /* Clients Styles for carousel */
 #clients {
   background-color: rgb(231, 232, 227);
@@ -984,118 +1012,67 @@ body {
   padding: 50px 0;
 }
 .carousel-wrapper{
-overflow: hidden;
-margin-left: 20px; /* Adjust the value as needed */
-margin-right: 20px; /* Adjust the value as needed */
-}
-.carousel {
   overflow: hidden;
-  position: relative;
-  width: 100%; 
-
-}
-
-.carousel-inner {
-  display: flex;
-  transition: transform 0.5s ease;
-  white-space: nowrap; /* Prevent line breaks within items */
-  gap: 30px; /* Adjust this value for spacing between items */
-  align-items: center; /* Center images vertically */
-  width: auto; /* Ensure the width is automatically calculated */
-  height:auto;
-
-
-}
-
-.carousel-inner a {
-  display: inline-block;
-  min-width: 200px; /* Adjust as needed */
-  height: auto; 
-}
-.carousel-inner a img {
-  width: 100%;
-  height: 40%;
-  object-fit: cover; 
-  display: block; 
-}
-
-.prev-btn, .next-btn {
-  cursor: pointer;
-  color: rgb(63, 120, 39);
-  font-weight: bold;
-  font-size: 38px;
-  border: none;
-  background: none;
-  position: absolute;
-  top: 70%;
-  transform: translateY(-50%);
-  z-index: 1;
-  transition: color 0.3s ease;
-}
-
-.prev-btn {
-  left: 60px; /* Adjust as needed */
-}
-
-.next-btn {
-  right: 60px; /* Adjust as needed */
-}
-
-.prev-btn:hover, .next-btn:hover {
-  color: rgb(63, 120, 39);
-}
-
-
-/* Media Queries */
-
-/* Medium screens (tablets, 768px to 1199px) */
-@media (min-width: 768px) and (max-width: 1199px) {
-  .carousel-wrapper {
-    margin-left: 25px; /* Adjust as needed */
-    margin-right: 25px; /* Adjust as needed */
+  margin-left: 20px; /* Adjust the value as needed */
+  margin-right: 20px; /* Adjust the value as needed */
   }
-
+  .carousel {
+    overflow: hidden;
+    position: relative;
+    width: 100%; 
+  
+  }
+  
   .carousel-inner {
-    gap: 20px; /* Slightly reduce spacing between items */
+    display: flex;
+    transition: transform 0.5s ease;
+    white-space: nowrap; /* Prevent line breaks within items */
+    gap: 30px; /* Adjust this value for spacing between items */
+    align-items: center; /* Center images vertically */
+    width: auto; /* Ensure the width is automatically calculated */
+    height:auto;
   }
-
+  
   .carousel-inner a {
-    min-width: 120px; /* Adjust as needed */
+    display: inline-block;
+    min-width: 200px; /* Adjust as needed */
+    height: auto; 
   }
   .carousel-inner a img {
     width: 100%;
-    height: 20%;
+    height: 40%;
     object-fit: cover; 
+    display: block; 
   }
-
-}
-
-
-/* Small screens (phones, less than 768px) */
-@media (max-width: 767px) {
-  .carousel-inner {
-    gap: 10px; /* Reduce spacing between items */
-  }
-
-  .carousel-inner a {
-    min-width: 120px; /* Adjust as needed */
-  }
-
-  .carousel-inner a img {
-    height: 30%; /* Adjust image height */
-  }
-
+  
   .prev-btn, .next-btn {
-    font-size: 24px; /* Small button size */
-    margin-left: -13%; /* Adjust as needed */
-    margin-right: -13%; /* Adjust as needed */
-    top:74%;
+    cursor: pointer;
+    color: rgb(63, 120, 39);
+    font-weight: bold;
+    font-size: 38px;
+    border: none;
+    background: none;
+    position: absolute;
+    top: 70%;
+    transform: translateY(-50%);
+    z-index: 1;
+    transition: color 0.3s ease;
   }
-}
+  
+  .prev-btn {
+    left: 60px; /* Adjust as needed */
+  }
+  
+  .next-btn {
+    right: 60px; /* Adjust as needed */
+  }
+  
+  .prev-btn:hover, .next-btn:hover {
+    color: rgb(63, 120, 39);
+  }
+  
 
 
-
-/* Contact section */
 /* Contact section */
 #contact {
   background-color: rgb(231, 232, 227);
@@ -3273,25 +3250,7 @@ body {
   opacity: var(--bs-btn-disabled-opacity);
 }
 
- .btn-primary {
-  background-color: rgb(80, 107, 68);
-  color: white;
-  cursor: pointer;
-  border: 2px solid transparent; /* Transparent border initially */
-  border-radius: 3px;
-  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
-  text-align: center;
-  text-decoration: none;
-  padding: 0px 15px;
-  display: inline-block;
-  line-height: 38px;
-}
 
-.btn-primary:hover {
-  background-color: #ffffff; /* White background on hover */
-  border-color: #738969; /* Green border color on hover */
-  color: #738969; /* Green text color on hover */
-}
 
 .btn-primary:active,
 .btn-primary:focus {
@@ -10775,7 +10734,7 @@ body {
 
     background: #000000 !important;
     transition: background-color 0.2s ease;
-    height: 130px;
+    height: 140px;
     z-index: 1000;
     scroll-behavior: smooth;
     position: fixed; /* Ensure it's relative for absolute positioning inside */
@@ -10786,7 +10745,7 @@ body {
     height: 50px; /* Adjust logo height as needed */
     margin-right: 5px; /* Optional spacing between logo and text */
     margin-top: 12px; 
-    padding-left:-10px !important;
+    padding-left:-15px !important;
   }
   
   #mainNav .navbar-nav {
@@ -10806,7 +10765,7 @@ body {
     font-family: "Merriweather Sans", sans-serif;
     font-weight: 700;
     padding: 10px 5px; /* Adjust padding to reduce size */
-    font-size: 0.9rem; /* Reduce font size */
+    font-size: 0.85rem; /* Reduce font size */
     transition: color 0.2s ease; /* Smooth color transition on hover */
     color: #ffffff !important; /* Set nav link color to white on mobile */
 
@@ -10853,7 +10812,7 @@ body {
       box-shadow: none;
       background-color: #000000; /* Keep black background on desktop */
       scroll-behavior: smooth;
-      height: 130px;
+      height: 140px;
     }
     #mainNav .navbar-nav .nav-link {
   color: #ffffff !important; /* Set nav link color to white on mobile */
@@ -10915,7 +10874,7 @@ body {
     box-shadow: none;
     background-color: #000000; /* Keep black background on desktop */
     scroll-behavior: smooth;
-    height: 130px;
+    height: 140px;
   }
   #mainNav .navbar-nav .nav-link {
     font-size: 0.8rem; /* Reduced font size for tablets */
@@ -10992,14 +10951,12 @@ body {
   }
 }
 
-
 /* Masthead styles */
 .masthead {
   background-size: cover;
   background-position: center;
   height: 800px; /* Adjust height as needed */
   padding: 0;
-  text-align: left; /* Align text to the left */
   position: relative;
   width: 100%;
 }
@@ -11009,12 +10966,15 @@ body {
   font-weight: bolder;
   margin-bottom: 20px;
   color: #020415; /* Heading color */
-  margin-top: -12%;
+  margin-top: -8%;
+  text-align: left;
 }
 .masthead p {
   font-size: 18px;
   line-height: 1.6;
   color: #020415; /* Paragraph color */
+  text-align: left;
+
 }
 .slideshow {
   position: relative;
@@ -11043,7 +11003,7 @@ body {
   position: relative;
   z-index: 1;
   width:100%;
-  margin-left: -10%;
+  /* margin-left: -10%; */
 
 }
 
@@ -11060,19 +11020,22 @@ body {
   font-weight: bolder;
   margin-bottom: 20px;
   color: #020415; /* Heading color */
-  margin-top: -12%;
+  margin-top: -8%;
+  text-align: left;
 }
 
 .masthead p {
   font-size: 18px;
   line-height: 1.6;
   color: #020415; /* Paragraph color */
+  text-align: left;
+
 }
 
 .masthead a.btn {
   margin-top: 20px;
-  display: inline-block;
-  padding: 10px 30px;
+  display: inline-flex;
+  padding: 12px 30px; /* Increase padding for a wider button */
   background-color: #000000;
   color: #fff;
   text-decoration: none;
@@ -11080,6 +11043,13 @@ body {
   transition: transform 0.3s ease; /* Smooth transition for button */
   transform: translateY(20px); /* Initially move button down */
   opacity: 0; /* Initially hide button */
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: auto; /* Allow width to adjust based on content */
+  white-space: nowrap; /* Prevent text from wrapping to the next line */
+
+
 }
 .masthead a.btn.show {
   transform: translateY(0); /* Move button back to original position */
@@ -11141,6 +11111,3 @@ body {
     margin-top: 10px; /* Adjust margin for dropdown button */
   }
 }
-
-
-
