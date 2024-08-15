@@ -7,6 +7,10 @@ from .views import newsletter_signup
 from django.conf import settings
 from django.conf.urls.static import static
 from .views import reactivate_client_view
+from .views import delete_client_view
+from .views import newsletter_signup, latest_newsletter_signups, download_signups_pdf, signup_stats
+from .views import test_template
+
 
 urlpatterns = [
     path('', views.index, name='index'),  # Map root URL to index view
@@ -17,6 +21,9 @@ urlpatterns = [
     path('login/', views.login_view, name='login'),
     path('logout/', views.logout_view, name='logout'),
     path('admin-dashboard/', views.admin_dashboard, name='admin-dashboard'),
+    path('latest-signups/', latest_newsletter_signups, name='latest-newsletter-signups'),
+    path('download-signups-pdf/', download_signups_pdf, name='download_signups_pdf'),
+    path('api/newsletter_signups/', signup_stats, name='signup_stats'),
     path('user-dashboard/', views.user_dashboard, name='user-dashboard'),
     path('password/change/', auth_views.PasswordChangeView.as_view(template_name='northwindapp/password-change.html', success_url='/password/change/done/'), name='password-change'),
     path('password/change/done/', auth_views.PasswordChangeDoneView.as_view(template_name='northwindapp/password-change-done.html'), name='password-change-done'),
@@ -28,8 +35,10 @@ urlpatterns = [
     path('report/<int:report_id>/edit/', views.edit_report_view, name='edit-report'),
     path('report/<int:report_id>/download/', views.download_report_view, name='download-report'),
     path('report/<int:report_id>/delete/', views.delete_report_view, name='delete-report'),
-    path('client/<int:client_id>/delete/', views.delete_client_view, name='delete-client'),
+    path('client/<int:client_id>/deactivate/', views.deactivate_client_view, name='deactivate-client'),
     path('reactivate-client/<int:client_id>/', reactivate_client_view, name='reactivate-client'),
+    path('client/delete/<int:client_id>/', delete_client_view, name='delete-client'),
+     path('test-template/', test_template, name='test_template'),
     path('reset/<uidb64>/<token>/', auth_views.PasswordResetConfirmView.as_view(
         template_name='northwindapp/password-reset-confirm.html',
         success_url=reverse_lazy('password-reset-complete')

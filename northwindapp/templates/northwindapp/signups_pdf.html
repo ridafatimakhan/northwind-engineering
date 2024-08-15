@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Newsletter Signups</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 8px; border: 1px solid #000; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+<h2>Newsletter Signups</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Company</th>
+            <th>Signup Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for signup in signups %}
+        <tr>
+            <td>{{ signup.name }}</td>
+            <td>{{ signup.email }}</td>
+            <td>{{ signup.company }}</td>
+            <td>{{ signup.created_at }}</td>  <!-- Assuming you have a created_at field -->
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+</body>
+</html>

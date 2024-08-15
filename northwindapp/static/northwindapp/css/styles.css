@@ -455,6 +455,7 @@ body {
   overflow: hidden; /* Clear floats and ensure background color extends */
   position: relative; /* Ensure relative positioning */
   z-index: 0; /* Ensure normal stacking order */
+  margin-bottom: -3%;
 }
 
 /* Service blocks styles */
@@ -573,6 +574,7 @@ body {
   overflow: hidden; /* Clear floats and ensure background color extends */
   position: relative; /* Ensure relative positioning */
   z-index: 0; /* Ensure normal stacking order */
+  margin-bottom: -3%;
 }
 .reports-section {
   display: flex;
@@ -689,7 +691,10 @@ body {
 }
 
 
-
+/*newsletter join us section styles */
+#newsletter{
+  margin-bottom: -8%;
+}
 
 
 
@@ -701,6 +706,7 @@ body {
   position: relative; /* Ensure relative positioning */
   z-index: 0; /* Ensure normal stacking order */
   height: auto;
+  margin-bottom: -7%;
 }
 .projects-container {
   display: grid;
@@ -869,7 +875,9 @@ body {
 
 /* team */
 
-
+#team{
+  margin-bottom: -7%;
+}
 /* Flip card container */
 .teams-container {
   display: flex;

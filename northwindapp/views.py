@@ -34,6 +34,12 @@ from django.contrib.staticfiles import finders
 from django.templatetags.static import static
 from django.contrib.auth import get_user_model
 from django.contrib.auth import authenticate, login as auth_login
+from django.template.loader import get_template
+import xhtml2pdf.pisa as pisa
+import io
+from django.utils import timezone
+from datetime import timedelta
+import calendar
 
 # Create your views here.
 
@@ -73,8 +79,8 @@ def logout_view(request):
 @user_passes_test(lambda u: u.is_staff)
 def admin_dashboard(request):
     # Retrieve active and inactive clients
-    active_clients = CustomUser.objects.filter(user_type='client', is_active=True)
-    inactive_clients = CustomUser.objects.filter(user_type='client', is_active=False)
+    active_clients = CustomUser.objects.filter(user_type='client', is_active=True, is_superuser=False)
+    inactive_clients = CustomUser.objects.filter(user_type='client', is_active=False, is_superuser=False)
     
     context = {
         'active_clients': active_clients,
@@ -106,6 +112,7 @@ def client_detail_view(request, client_id):
         'report_form': report_form,
     }
     return render(request, 'northwindapp/client-detail.html', context)
+
 #edit report view
 @login_required
 @user_passes_test(lambda u: u.is_staff)
@@ -139,7 +146,7 @@ def download_report_view(request, report_id):
     else:
         return HttpResponse("You do not have permission to download this file", status=403)
 
-#delete view
+#delete report view
 @login_required
 @user_passes_test(lambda u: u.is_staff)
 def delete_report_view(request, report_id):
@@ -181,7 +188,7 @@ def create_client_view(request):
             
             # Send email notification
             send_mail(
-                'Welcome to Northwind Engineering!',
+                'Welcome to Northwind Engineering OÜ!',
                 f'Dear {user.full_name},\n\n'
                 f'Thank you for registering with us. Your account has been created successfully.\n\n'
                 f'Your credentials are as follows:\n'
@@ -218,6 +225,7 @@ def client_password_change(request):
         form = PasswordChangeForm(request.user)
     return render(request, 'northwindapp/password-change.html', {'form': form})
 
+#password reset, forgot password
 def client_password_reset(request):
     # Create an instance of PasswordResetView
     password_reset_view = PasswordResetView.as_view(
@@ -239,7 +247,7 @@ def client_password_reset(request):
 #deactivate client view
 login_required
 @user_passes_test(lambda u: u.is_staff)
-def delete_client_view(request, client_id):
+def deactivate_client_view(request, client_id):
     client = get_object_or_404(get_user_model(), pk=client_id)
     client.is_active = False  # Deactivate the client
     client.save()
@@ -254,6 +262,15 @@ def reactivate_client_view(request, client_id):
     client.is_active = True  # Reactivate the client
     client.save()
     messages.success(request, 'Client reactivated successfully.')
+    return redirect('admin-dashboard')
+
+# Delete client view
+@login_required
+@user_passes_test(lambda u: u.is_staff)
+def delete_client_view(request, client_id):
+    client = get_object_or_404(get_user_model(), pk=client_id)
+    client.delete()  # Permanently delete the client from the database
+    messages.success(request, 'Client deleted successfully.')
     return redirect('admin-dashboard')
 
 #contact form
@@ -340,3 +357,88 @@ def newsletter_signup(request):
 
     # Handle non-POST requests or redirects
     return redirect('home')  # Redirect to a specific page or return an error page
+
+def latest_newsletter_signups(request):
+    # Query to get the last 10 signups
+    signups = NewsletterSignup.objects.all().order_by('-id')[:10]
+
+    # Calculate statistics
+    now = timezone.now()
+    five_years_ago = now - timedelta(days=5*365)
+    one_year_ago = now - timedelta(days=365)
+    six_months_ago = now - timedelta(days=182)
+    three_months_ago = now - timedelta(days=91)
+    last_month_ago = now - timedelta(days=30)
+    today_start = now.replace(hour=0, minute=0, second=0, microsecond=0)  # Start of today
+    today_end = now.replace(hour=23, minute=59, second=59, microsecond=999999)  # End of today
+
+    stats = {
+        'five_years': NewsletterSignup.objects.filter(created_at__gte=five_years_ago).count(),
+        'one_year': NewsletterSignup.objects.filter(created_at__gte=one_year_ago).count(),
+        'six_months': NewsletterSignup.objects.filter(created_at__gte=six_months_ago).count(),
+        'three_months': NewsletterSignup.objects.filter(created_at__gte=three_months_ago).count(),
+        'last_month': NewsletterSignup.objects.filter(created_at__gte=last_month_ago).count(),
+        'today': NewsletterSignup.objects.filter(created_at__range=(today_start, today_end)).count(),
+    }
+
+    return render(request, 'northwindapp/latest_signups.html', {'signups': signups, 'stats': stats})
+
+def download_signups_pdf(request):
+    signups = NewsletterSignup.objects.all().order_by('-id')
+    template = get_template('northwindapp/signups_pdf.html')
+    html = template.render({'signups': signups})
+
+    # Create a PDF from the HTML
+    response = HttpResponse(content_type='application/pdf')
+    response['Content-Disposition'] = 'attachment; filename="newsletter_signups.pdf"'
+    
+    # Convert HTML to PDF using xhtml2pdf
+    pisa_status = pisa.CreatePDF(io.StringIO(html), dest=response)
+
+    if pisa_status.err:
+        return HttpResponse('We had some errors <pre>' + html + '</pre>')
+    return response
+
+def signup_stats(request):
+    filter = request.GET.get('filter', 'current_month')
+    now = timezone.now()
+
+    if filter == '5_years':
+        start_date = now - timedelta(days=5*365)
+        labels = [str(year) for year in range(start_date.year, now.year + 1)]
+        counts = [NewsletterSignup.objects.filter(created_at__year=year).count() for year in range(start_date.year, now.year + 1)]
+    elif filter == '1_year':
+        start_date = now - timedelta(days=365)
+        labels = [calendar.month_name[month] for month in range(1, 13)]
+        counts = [NewsletterSignup.objects.filter(created_at__month=month, created_at__year=now.year).count() for month in range(1, 13)]
+    elif filter == 'six_months':
+        start_date = now - timedelta(days=182)
+        labels = [calendar.month_name[(now.month - i) % 12] for i in range(6)]
+        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12, created_at__year=now.year).count() for i in range(6)]
+    elif filter == 'three_months':
+        start_date = now - timedelta(days=91)
+        labels = [calendar.month_name[(now.month - i) % 12] for i in range(3)]
+        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12, created_at__year=now.year).count() for i in range(3)]
+    elif filter == 'last_month':
+        start_date = now - timedelta(days=30)
+        labels = [calendar.month_name[now.month - 1]]
+        counts = [NewsletterSignup.objects.filter(created_at__month=now.month - 1, created_at__year=now.year).count()]
+    elif filter == 'today':
+        start_date = now.replace(hour=0, minute=0, second=0, microsecond=0)
+        labels = ['Today']
+        counts = [NewsletterSignup.objects.filter(created_at__date=start_date.date()).count()]
+    elif filter == 'current_month':
+        start_date = now.replace(day=1)
+        labels = [calendar.month_name[now.month]]
+        counts = [NewsletterSignup.objects.filter(created_at__month=now.month, created_at__year=now.year).count()]
+    else:
+        start_date = now - timedelta(days=30)
+        labels = ['Last 30 Days']
+        counts = [NewsletterSignup.objects.filter(created_at__gte=start_date).count()]
+
+    return JsonResponse({'labels': labels, 'counts': counts})
+
+
+
+def test_template(request):
+    return render(request, 'northwindapp/test_template.html')

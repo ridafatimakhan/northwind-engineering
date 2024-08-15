@@ -27,7 +27,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-ma3*5h6gz-s0=0!&_w%1=0-b8qo&o46xxoyg+@!+45+a$kb*^9'
 #SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['129.151.207.180','localhost', '127.0.0.1', '172.20.10.2']
 
@@ -75,7 +75,7 @@ import os
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [os.path.join(BASE_DIR, 'templates')],
+        'DIRS': [BASE_DIR / 'northwindapp' / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

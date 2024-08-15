@@ -4,6 +4,8 @@ from django.contrib.auth.models import AbstractUser
 from django.db import models
 from .managers import CustomUserManager
 from django.conf import settings
+from django.utils import timezone
+
 
 class CustomUser(AbstractUser):
     username = None
@@ -42,6 +44,8 @@ class NewsletterSignup(models.Model):
     name = models.CharField(max_length=100)
     email = models.EmailField()
     company = models.CharField(max_length=100)
+    created_at = models.DateTimeField(default=timezone.now, editable=False)
+
 
     def __str__(self):
         return self.email

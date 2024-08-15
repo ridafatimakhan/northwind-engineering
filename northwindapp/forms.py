@@ -6,6 +6,8 @@ from django.core.exceptions import ValidationError
 from django.conf import settings
 from django.core.validators import FileExtensionValidator
 from django.contrib.auth.forms import PasswordChangeForm
+from django.core.files.storage import default_storage
+
 
 
 CustomUser = get_user_model()
@@ -47,11 +49,13 @@ class ReportForm(forms.ModelForm):
     class Meta:
         model = Report
         fields = ['report_file', 'description']
-        validators = [
-            FileExtensionValidator(
-                allowed_extensions=['pdf', 'docx', 'xlsx', 'csv', 'pptx', 'zip', 'png', 'jpg']
-            )
-        ]
+        validators = {
+            'report_file': [
+                FileExtensionValidator(
+                    allowed_extensions=['pdf', 'docx', 'xlsx', 'csv', 'pptx', 'zip', 'png', 'jpg']
+                )
+            ]
+        }
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -60,18 +64,32 @@ class ReportForm(forms.ModelForm):
     def clean_report_file(self):
         report_file = self.cleaned_data.get('report_file')
         if report_file:
-            max_size = settings.FILE_UPLOAD_MAX_SIZE  # Use FILE_UPLOAD_MAX_SIZE for validation
+            # Only check for existence if the file is not a new upload
+            if hasattr(self.instance, 'report_file') and self.instance.report_file and report_file.name == self.instance.report_file.name:
+                file_path = self.instance.report_file.name
+                if not default_storage.exists(file_path):
+                    raise ValidationError("The file no longer exists.")
+            
+            # Check for file size
+            max_size = settings.FILE_UPLOAD_MAX_SIZE
             if report_file.size > max_size:
-                raise forms.ValidationError("File size exceeds limit.")
+                raise ValidationError("File size exceeds the allowed limit.")
+
         return report_file
 
     def save(self, commit=True):
         instance = super().save(commit=False)
-        if not self.cleaned_data['report_file']:
-            instance.report_file = instance.report_file  # Retain existing file if not updated
+
+        # Check if the report file should be cleared
+        if not self.cleaned_data.get('report_file'):
+            if instance.report_file and not default_storage.exists(instance.report_file.name):
+                instance.report_file = None
+
         if commit:
             instance.save()
+
         return instance
+
     
 class PasswordChangeForm(PasswordChangeForm):
     def __init__(self, user, *args, **kwargs):

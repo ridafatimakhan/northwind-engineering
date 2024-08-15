@@ -56,7 +56,7 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
 
         <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
+        <script src="https://d3js.org/d3.v7.min.js"></script>
 
         <!-- Custom CSS -->
         <link href="{% static 'northwindapp/css/styles.css' %}" rel="stylesheet" />
@@ -103,13 +103,13 @@
                             <a class="nav-link" href="#team">TEAM</a>
                         </li>
                         <li class="nav-item">
+                            <a class="nav-link" href="#metrics">STATISTICS</a>
+                        </li>
+                        <li class="nav-item">
                             <a class="nav-link" href="#clients">CLIENTS</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#contact">CONTACT</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#metrics">METRICS</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#newsletter">JOIN US</a>
@@ -890,6 +890,130 @@
             }
         </script>
 
+
+
+        
+            
+            <!--other option-->
+            <section class="page-section" id="metrics">
+                <div class="container px-4 px-lg-5">
+                    <div class="title-bar">
+                        <p>VISUALIZING OUR IMPACT</p>
+                        <h2>OUR STATISTICS</h2>
+                        <div class="divider"></div> <!-- Line inside the title bar -->
+                    </div>
+                    <div id="treemap"></div>
+                </div>
+            </section>  
+            
+            <style>
+                #treemap {
+                    position: relative;
+                    width: 100%;
+                    height: 500px; /* Set a fixed height for the treemap container */
+                    margin: 0 auto;
+                    margin-top: 8%;
+                    margin-bottom: -16%;
+                }
+                .node {
+                    border: solid 1px white;
+                    font: 14px sans-serif;
+                    line-height: 20px;
+                    overflow: hidden;
+                    position: absolute;
+                    text-align: center;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    color: black;
+                    font-weight: 500;
+                    padding: 5px;
+                    transition: background-color 0.3s, transform 0.3s, cursor 0.3s; /* Smooth transition for cursor as well */
+                    cursor: pointer; /* Default cursor style for interactive nodes */
+                }
+                
+                .node:hover {
+                    background-color: rgba(0, 0, 0, 0.2); /* Slightly darken background */
+                    transform: scale(1.05); /* Slightly enlarge the node */
+                    z-index: 1; /* Ensure the hovered node is above others */
+                }
+                
+            </style>
+            
+            <script src="https://d3js.org/d3.v7.min.js"></script>
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    // Set up dimensions based on the container size
+                    const container = document.getElementById('treemap');
+                    const width = container.offsetWidth;
+                    const height = container.offsetHeight;
+            
+                    // Sample data in a hierarchical format
+                    const data = {
+                        "name": "root",
+                        "children": [
+                            {"name": "Total Projects", "value": 42},
+                            {"name": "Clients", "value": 20},
+                            {"name": "OpenFAST Models", "value": 11},
+                            {"name": "Structural Evaluations", "value": 10},
+                            {"name": "FAST7 Models", "value": 8},
+                            {"name": "Years in business", "value": 7},
+                            {"name": "Component Designs", "value": 5},
+                            {"name": "HAWC2 Models", "value": 3},
+                            {"name": "Blade Designs", "value": 2},
+                            {"name": "Countries", "value": 9}
+                        ]
+                    };
+            
+                    // Create the treemap layout
+                    const treemap = d3.treemap()
+                        .size([width, height])
+                        .padding(2);
+            
+                    // Create a hierarchy from the data
+                    const root = d3.hierarchy(data)
+                        .sum(d => d.value)
+                        .sort((a, b) => b.value - a.value);
+            
+                    treemap(root);
+            
+                    // Append the treemap to the DOM
+                    const nodes = d3.select("#treemap")
+                        .append("div")
+                        .style("position", "relative")
+                        .style("width", width + "px")
+                        .style("height", height + "px")
+                        .selectAll(".node")
+                        .data(root.leaves())
+                        .enter().append("div")
+                        .attr("class", "node")
+                        .style("left", d => d.x0 + "px")
+                        .style("top", d => d.y0 + "px")
+                        .style("width", d => d.x1 - d.x0 + "px")
+                        .style("height", d => d.y1 - d.y0 + "px")
+                        .style("background", d => {
+                            // Custom color scheme - you can change these colors as you like
+                            if (d.data.name === "Total Projects") return "rgb(255, 173, 173)"; // Tomato
+                            if (d.data.name === "Clients") return "#79b379"; // SteelBlue
+                            if (d.data.name === "OpenFAST Models") return "rgb(255, 194, 235)"; // Gold
+                            if (d.data.name === "Structural Evaluations") return "rgb(145, 223, 207)"; // LimeGreen
+                            if (d.data.name === "FAST7 Models") return "rgb(206, 206, 243)"; // SlateBlue
+                            if (d.data.name === "Years in business") return "rgb(255, 173, 173)"; // OrangeRed
+                            if (d.data.name === "Component Designs") return "rgb(168, 187, 123)"; // LightSeaGreen
+                            if (d.data.name === "HAWC2 Models") return "rgb(255, 214, 173)"; // HotPink
+                            if (d.data.name === "Blade Designs") return "rgb(255, 132, 132)"; // BlueViolet
+                            if (d.data.name === "Countries") return "rgb(132, 194, 255)"; // DarkTurquoise
+                            return "#D3D3D3"; // Default light grey for other nodes
+                        });
+            
+                    // Add text labels, now centered
+                    nodes.append("text")
+                        .text(d => d.data.name + " (" + d.data.value + ")");
+                });
+            </script>
+            
+            <!--othe roption end-->
+
         <!-- Showcase clients -->
 <section class="page-section" id="clients">
     <div class="container px-4 px-lg-5">
@@ -1133,125 +1257,7 @@
                 .openPopup();
         </script>
 
-        <section class="page-section" id="metrics">
-            <div class="container px-4 px-lg-5">
-                <div class="title-bar">
-                    <p>VISUALIZING OUR IMPACT</p>
-                    <h2>COMPANY METRICS</h2>
-                    <div class="divider"></div> <!-- Line inside the title bar -->
-                </div><br><br><br>
-                <canvas id="myBubbleChart"></canvas>
-            </div>
-        </section>        
 
-        <script>
-            
-                document.addEventListener('DOMContentLoaded', function () {
-                    var ctx = document.getElementById('myBubbleChart').getContext('2d');
-        
-                    var myBubbleChart = new Chart(ctx, {
-                        type: 'bubble',
-                        data: {
-                            datasets: [
-                                {
-                                    label: 'Countries',
-                                    data: [
-                                        { x: 1, y: 9, r: 10 }
-                                    ],
-                                    backgroundColor: 'rgba(255, 99, 132, 0.6)',
-                                },
-                                {
-                                    label: 'Component Designs',
-                                    data: [
-                                        { x: 2, y: 5, r: 15 }
-                                    ],
-                                    backgroundColor: 'rgba(54, 162, 235, 0.6)',
-                                },
-                                {
-                                    label: 'Blade Designs',
-                                    data: [
-                                        { x: 3, y: 2, r: 10 }
-                                    ],
-                                    backgroundColor: 'rgba(255, 206, 86, 0.6)',
-                                },
-                                {
-                                    label: 'Years in Business',
-                                    data: [
-                                        { x: 4, y: 7, r: 12 }
-                                    ],
-                                    backgroundColor: 'rgba(75, 192, 192, 0.6)',
-                                },
-                                {
-                                    label: 'OpenFast Models',
-                                    data: [
-                                        { x: 5, y: 11, r: 18 }
-                                    ],
-                                    backgroundColor: 'rgba(153, 102, 255, 0.6)',
-                                },
-                                {
-                                    label: 'Structural Evaluations',
-                                    data: [
-                                        { x: 6, y: 10, r: 16 }
-                                    ],
-                                    backgroundColor: 'rgba(255, 159, 64, 0.6)',
-                                },
-                                {
-                                    label: 'FAST7 Models',
-                                    data: [
-                                        { x: 7, y: 8, r: 14 }
-                                    ],
-                                    backgroundColor: 'rgba(199, 199, 199, 0.6)',
-                                },
-                                {
-                                    label: 'Clients',
-                                    data: [
-                                        { x: 8, y: 20, r: 22 }
-                                    ],
-                                    backgroundColor: 'rgba(255, 99, 132, 0.6)',
-                                },
-                                {
-                                    label: 'Total Projects',
-                                    data: [
-                                        { x: 9, y: 42, r: 30 }
-                                    ],
-                                    backgroundColor: 'rgba(54, 162, 235, 0.6)',
-                                },
-                                {
-                                    label: 'HAWC2 Models',
-                                    data: [
-                                        { x: 10, y: 3, r: 12 }
-                                    ],
-                                    backgroundColor: 'rgba(255, 206, 86, 0.6)',
-                                }
-                            ]
-                        },
-                        options: {
-                            scales: {
-                                x: {
-                                    type: 'linear',
-                                    position: 'bottom',
-                                    title: {
-                                        display: true,
-                                        text: 'Category Index'
-                                    }
-                                },
-                                y: {
-                                    title: {
-                                        display: true,
-                                        text: 'Value'
-                                    }
-                                }
-                            },
-                            plugins: {
-                                legend: {
-                                    display: true,
-                                    position: 'top'
-                                }
-                            }
-                        }
-                    });
-                });
-            </script>
 
             <section class="page-section" id="newsletter">
                 <div class="container px-4 px-lg-5">
@@ -1343,6 +1349,7 @@
                 box-shadow: 0 0 0 2px rgba(63, 120, 39, 0.5); /* Custom focus ring */
             }
             #newsletterModal .modal-body {
+            margin-bottom: -10%;
             display: flex;
             flex-direction: column;
             justify-content: space-between; /* Distribute space between elements */
@@ -1353,6 +1360,7 @@
             
             #newsletterModal .modal-header h5 {
             color: rgb(63, 120, 39) !important; /* Change the modal title heading color */
+            text-decoration: underline;
             
             }
             

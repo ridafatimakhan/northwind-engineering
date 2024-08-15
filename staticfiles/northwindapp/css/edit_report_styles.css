@@ -1,0 +1,71 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    margin-top: 2%;
+}
+
+form {
+    background-color: #c9dfbb; /* Light green background for the form */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    max-width: 600px; /* Centering the form and limiting its width */
+}
+
+form button {
+    background-color: black; /* Green background */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: rgb(63, 120, 39); /* Darker green on hover */
+    color: white;
+}
+
+/* Custom Input Styles */
+form input[type="text"],
+form input[type="email"],
+form input[type="file"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Ensures padding is included in the width */
+}
+
+/* Custom Select Styles */
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Custom Label Styles */
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}

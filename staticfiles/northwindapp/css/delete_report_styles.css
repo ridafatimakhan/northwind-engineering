@@ -1,0 +1,79 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Container for form */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 8%;
+}
+
+/* Styles for the form 
+form {
+    background-color: #c9dfbb;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+*/
+/* Button styling */
+form button {
+    background-color: rgb(0, 0, 0); /* Black background */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: rgb(63, 120, 39); /* Darker green on hover */
+    color: white;
+}
+
+/* Additional styles for confirmation message */
+.confirmation-message {
+    background-color: #fff4f4; /* Light red background */
+    color: #d9534f; /* Red text color */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #d9534f; /* Red border */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    text-align: center;
+}
+
+/* Centering content within the confirmation-message */
+.confirmation-message p,
+.confirmation-message button {
+    margin: 0;
+    font-size: 18px;
+}
+
+.confirmation-message form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Center the delete button */
+.confirmation-message form button {
+    margin-top: 15px;
+}

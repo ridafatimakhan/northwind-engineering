@@ -1,5 +1,3 @@
-/* client_detail_styles.css */
-
 /* General Styles */
 body {
     font-family: Arial, sans-serif;
@@ -10,23 +8,24 @@ body {
 }
 
 h1 {
-    background-color: rgb(63, 120, 39);
-    color: white;
+    margin-top: 3%;
+    color: rgb(0, 0, 0);
     padding: 20px;
     text-align: center;
+    border-bottom: 2px solid rgb(63, 120, 39);
+    font-size: 28px;
 }
 
 h2 {
     border-bottom: 2px solid rgb(63, 120, 39);
     padding-bottom: 10px;
     margin-bottom: 20px;
-    color: rgb(63, 120, 39);
-    font-size: 30px;
-
+    color: rgb(0, 0, 0);
+    font-size: 26px;
 }
 
 a {
-    color: rgb(63, 120, 39);
+    color: black;
     text-decoration: none;
 }
 
@@ -37,21 +36,19 @@ a:hover {
 .button-link {
     display: inline-block;
     padding: 10px 20px;
-    margin: 10px;
     background-color: rgb(63, 120, 39);
     color: white;
     text-decoration: none;
     border-radius: 5px;
-    margin-left:1100px;
 }
 
 .button-link:hover {
-    background-color: black !important;
-    color:white;
+    background-color: black;
+    color: white;
 }
 
 form {
-    background: white;
+    background-color: #c9dfbb;
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -59,7 +56,7 @@ form {
 }
 
 form button {
-    background-color: rgb(63, 120, 39);
+    background-color: black;
     color: white;
     border: none;
     padding: 10px 20px;
@@ -69,11 +66,10 @@ form button {
 
 form button:hover {
     background-color: black;
-
 }
 
 ul {
-    list-style-type:none;
+    list-style-type: none;
     padding: 0;
 }
 
@@ -87,24 +83,42 @@ li {
 
 li a {
     font-weight: bold;
-
 }
 
 li span {
     color: #999;
 }
+
 /* Custom styles for specific links */
 .report-actions a {
     color: black;
-    font-weight: bold; /* Optional: to maintain the bold text style */
+    font-weight: bold;
 }
 
 .report-actions a:hover {
     text-decoration: underline;
 }
+/* Custom button styles */
+.btn-custom {
+    background-color: black; /* Green background */
+    color: white; /* White text */
+    border-color: black; /* Matching border color */
+}
+
+.btn-custom:hover {
+    color: white;
+    background-color: rgb(63, 120, 39); /* Darker green on hover */
+    border-color: rgb(63, 120, 39); /* Matching border color on hover */
+}
+
+/* Alignment */
+.btn-custom {
+    float: right; /* Align button to the right */
+}
+
 /* Styles for Client Details Section */
 .client-details {
-    background-color: #e0e0e0; /* Grey background */
+    background-color: #c9dfbb;
     padding: 20px;             /* Padding around the content */
     border-radius: 8px;        /* Rounded corners */
     margin-bottom: 20px;       /* Space below the section */
@@ -117,6 +131,83 @@ li span {
     font-size: 16px;           /* Adjust font size as needed */
 }
 
-.client-details p:first-of-type {
-    font-weight: bold;         /* Bold for the first item or heading */
+
+/* Styles for the Reports Section */
+.reports-list {
+    background-color: #c9dfbb; /* Background color */
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Optional: to add a subtle shadow */
+}
+
+.reports-list li {
+    background-color: white; /* Background color for individual report items */
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Optional: to add a subtle shadow */
+}
+
+/* Button Styles */
+.btn-upload-report {
+    background-color: #000000; /* Green for Upload Report */
+    color: white;
+    border: none;
+}
+
+.btn-upload-report:hover {
+    background-color: rgb(63, 120, 39); /* Darker green on hover */
+}
+
+.btn-edit {
+    background-color: #9bc0df; /* Blue for Edit */
+    color: white;
+    border: none;
+}
+
+.btn-edit:hover {
+    background-color: #8db2d1; /* Darker blue on hover */
+}
+
+.btn-download {
+    background-color: #decd98; /* Yellow for Download */
+    color: black;
+    border: none;
+}
+
+.btn-download:hover {
+    background-color: #c0b186; /* Darker yellow on hover */
+}
+
+.btn-delete {
+    background-color: #f7928b; /* Red for Delete */
+    color: white;
+    border: none;
+}
+
+.btn-delete:hover {
+    background-color: #f88a83; /* Darker red on hover */
+}
+
+.btn-deactivate {
+    background-color: #c05f63; /* Orange for Deactivate Client */
+    color: white;
+    border: none;
+}
+
+.btn-deactivate:hover {
+    background-color: #c8565a; /* Darker orange on hover */
+}
+
+/* Custom button styles */
+.btn-custom {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+.btn-custom:hover {
+    color: white;
+    background-color: rgb(63, 120, 39); /* Darker green on hover */
+    border-color: rgb(63, 120, 39);
 }
