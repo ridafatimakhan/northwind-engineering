@@ -8,15 +8,17 @@ from django.conf import settings
 from django.conf.urls.static import static
 from .views import reactivate_client_view
 from .views import delete_client_view
-from .views import newsletter_signup, latest_newsletter_signups, download_signups_pdf, signup_stats
-from .views import test_template
+from .views import newsletter_signup, unsubscribe, latest_newsletter_signups, download_signups_pdf, signup_stats
+from .views import generate_pdf
 
+from .views import test_template
 
 urlpatterns = [
     path('', views.index, name='index'),  # Map root URL to index view
     path('translate/', translate_text, name='translate_text'),
     path('contact/', views.contact_view, name='contact'),
     path('newsletter-signup/', newsletter_signup, name='newsletter_signup'),
+    path('unsubscribe/', unsubscribe, name='unsubscribe'),  # Unsubscribe URL
     path('success/', TemplateView.as_view(template_name="northwindapp/success.html"), name='success'),  
     path('login/', views.login_view, name='login'),
     path('logout/', views.logout_view, name='logout'),
@@ -24,6 +26,7 @@ urlpatterns = [
     path('latest-signups/', latest_newsletter_signups, name='latest-newsletter-signups'),
     path('download-signups-pdf/', download_signups_pdf, name='download_signups_pdf'),
     path('api/newsletter_signups/', signup_stats, name='signup_stats'),
+    path('generate-pdf/', generate_pdf, name='generate_pdf'),
     path('user-dashboard/', views.user_dashboard, name='user-dashboard'),
     path('password/change/', auth_views.PasswordChangeView.as_view(template_name='northwindapp/password-change.html', success_url='/password/change/done/'), name='password-change'),
     path('password/change/done/', auth_views.PasswordChangeDoneView.as_view(template_name='northwindapp/password-change-done.html'), name='password-change-done'),

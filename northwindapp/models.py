@@ -45,7 +45,15 @@ class NewsletterSignup(models.Model):
     email = models.EmailField()
     company = models.CharField(max_length=100)
     created_at = models.DateTimeField(default=timezone.now, editable=False)
+    
+    
+    def __str__(self):
+        return f"{self.name} ({self.email})"
 
+class UnsubscribeReason(models.Model):
+    email = models.EmailField()
+    reason = models.TextField(blank=True, null=True)
+    date = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
-        return self.email
+        return f"{self.email} - {self.date.strftime('%Y-%m-%d %H:%M:%S')}"    

@@ -20,22 +20,33 @@
             background-color: black;
             color: #ffffff;
             padding: 10px 20px;
-            height:100px;
+            height: 100px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
         .navbar-brand {
             display: flex;
             align-items: center;
+            text-decoration: none; /* Removes underline from the text link */
         }
         .navbar-brand img {
             height: 50px;
-            margin-right: 10px;
         }
         .navbar-title {
-            flex: 1;
-            text-align: center;
+            margin-left: 10px; /* Space between the logo and the text */
             font-size: 1.5rem;
             color: #ffffff;
-            margin-left: 90%;
+            margin-left: 30%;
+            text-decoration: none; /* Removes underline from the text link */
+        }
+        
+        @media (max-width: 767px) {
+            .navbar-title {
+                margin-left: 0;
+            }
         }
         .btn {
             margin: 5px;
@@ -74,12 +85,16 @@
 
 <!-- Navigation Header -->
 <nav class="navbar navbar-expand-lg navbar-dark">
-    <a class="navbar-brand"  href="{% url 'index' %}">
-        <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Company Logo"> 
-        <span class="navbar-title">Statistics Dashboard</span>
+    <a class="navbar-brand" href="{% url 'index' %}">
+        <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Company Logo">
     </a>
+    <span class="navbar-title">
+        Statistics Dashboard
+    </span>
     <a href="{% url 'admin-dashboard' %}" class="btn btn-secondary ms-auto">Back to Dashboard</a>
 </nav>
+
+
 <br><br>
 <div class="container">
     <div class="row">
@@ -107,21 +122,22 @@
     <div class="chart-container">
         <canvas id="signupChart"></canvas>
     </div>
-
     <!-- Buttons -->
     <div class="row">
         <div class="col-md-12">
-            <a href="{% url 'download_signups_pdf' %}" class="btn btn-primary">Download as PDF</a>
+            <a href="{% url 'download_signups_pdf' %}" class="btn btn-primary">Newsletter Signups</a>
         </div>
+        <div class="col-md-12">
+            <a href="{% url 'generate_pdf' %}" class="btn btn-primary">Unsubscribe Reasons</a>
+        </div>   
     </div>
-</div>
 
 <!-- Script to handle filter changes and update chart -->
 <script>
     // Initialize Chart.js line chart
 var ctx = document.getElementById('signupChart').getContext('2d');
 var signupChart = new Chart(ctx, {
-    type: 'line',  // Line chart type
+    type: 'bar',  // bar chart type
     data: {
         labels: [],  // This will be populated dynamically
         datasets: [{
@@ -130,7 +146,7 @@ var signupChart = new Chart(ctx, {
             backgroundColor: 'rgba(54, 162, 235, 0.2)',
             borderColor: 'rgba(54, 162, 235, 1)',
             borderWidth: 2,
-            fill: true, // Fill the area under the line
+            fill: false, // Fill the area under the line
             spanGaps: true // Allows line to break where there are gaps in data
         }]
     },

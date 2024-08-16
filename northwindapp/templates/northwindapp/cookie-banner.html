@@ -71,7 +71,11 @@
             margin-left: 5%; /* Adjust as needed */
             margin-right: 5%; /* Adjust as needed */
         }
-        
+        #cookie-consent-banner button:hover,
+        #privacy-policy-banner button:hover {
+            background-color: rgb(65, 125, 49); /* Slightly darker shade of green */
+        }
+
          /* CSS for privacy policy banner */
          #privacy-policy-banner {
             position: fixed;
@@ -371,11 +375,12 @@
     
     function hidePrivacyPolicyBanner() {
         document.getElementById('privacy-policy-banner').style.display = 'none';
+        privacyPolicyRead = false; // Update flag
         if (!privacyPolicyRead) {
-            // Show cookie consent banner if privacy policy read but settings not saved
             document.getElementById('cookie-consent-banner').style.display = 'flex';
         }
     }
+    
 
     window.onload = function() {
         const essentialCookiesAccepted = getCookie('essential-cookies');
@@ -391,7 +396,6 @@
         }
     }
 </script>
-{% comment %} script for translation {% endcomment %}
 
 
 </body>

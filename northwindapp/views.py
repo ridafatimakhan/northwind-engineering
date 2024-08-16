@@ -40,6 +40,10 @@ import io
 from django.utils import timezone
 from datetime import timedelta
 import calendar
+from django.core.mail import send_mail
+from django.conf import settings
+from django.templatetags.static import static  # Import the static function
+from .models import UnsubscribeReason
 
 # Create your views here.
 
@@ -325,29 +329,38 @@ def newsletter_signup(request):
     if request.method == 'POST':
         form = NewsletterForm(request.POST)
         if form.is_valid():
-            # Process form data and save to the database
-            form.save()
+            signup = form.save()
 
-            # Get form data
-            name = form.cleaned_data['name']
-            email = form.cleaned_data['email']
-            company = form.cleaned_data['company']
+            name = signup.name
+            email = signup.email
 
-            # Prepare email content
-            subject = 'New Newsletter Signup'
-            message = f'New newsletter signup:\n\nName: {name}\nEmail: {email}\nCompany: {company}'
+            subject = 'Welcome to Northwind Engineering'
+            unsubscribe_url = request.build_absolute_uri(reverse('unsubscribe'))
+            logo_url = request.build_absolute_uri(static('northwindapp/assets/logos/northwindEngineeringLogo.jpg'))  # Correctly build the logo URL
+            message = f"""
+                <html>
+                <body>
+                    <p>Dear {name},</p>
+                    <p>Thank you for joining the Northwind Engineering newsletter! We are excited to have you on board.</p>
+                    <p>If you ever wish to unsubscribe, please click the button below:</p>
+                    <p><a href="{unsubscribe_url}" style="display:inline-block; padding:10px 20px; background-color:#f44336; color:#ffffff; text-decoration:none; border-radius:5px;">Unsubscribe</a></p>
+                    <p>Best regards,<br>The Northwind Engineering OÜ</p>
+                    <br>
+                    <img src="{logo_url}" alt="Northwind Engineering Logo" style="width:200px; height:auto;">
+                </body>
+                </html>
+            """
+
             from_email = settings.EMAIL_HOST_USER
-            to_email = 'ridafatima0302@gmail.com'  # Change to the recipient's email
+            to_email = email
 
             try:
-                # Send email
-                send_mail(subject, message, from_email, [to_email])
+                send_mail(subject, "", from_email, [to_email], html_message=message)
                 email_sent = True
             except Exception as e:
                 email_sent = False
                 error_message = str(e)
 
-            # Return a JSON response for AJAX
             if email_sent:
                 return JsonResponse({'status': 'success', 'message': 'Thank you for subscribing!'})
             else:
@@ -355,8 +368,7 @@ def newsletter_signup(request):
         else:
             return JsonResponse({'status': 'error', 'message': 'Invalid form submission.'})
 
-    # Handle non-POST requests or redirects
-    return redirect('home')  # Redirect to a specific page or return an error page
+    return redirect('home')
 
 def latest_newsletter_signups(request):
     # Query to get the last 10 signups
@@ -438,7 +450,40 @@ def signup_stats(request):
 
     return JsonResponse({'labels': labels, 'counts': counts})
 
+def unsubscribe(request):
+    if request.method == 'POST':
+        email = request.POST.get('email')
+        reason = request.POST.get('reason', '')
 
+        # Logic to remove the email from the NewsletterSignup model
+        NewsletterSignup.objects.filter(email=email).delete()
+
+        # Save the reason for unsubscribing
+        UnsubscribeReason.objects.create(email=email, reason=reason)
+
+        return HttpResponse('You have been unsubscribed successfully.')
+
+    return render(request, 'northwindapp/unsubscribe.html')
+
+def generate_pdf(request):
+    # Retrieve all unsubscribe reasons from the database
+    unsubscribe_reasons = UnsubscribeReason.objects.all()
+    
+    # Render the HTML content using a template
+    html_string = render_to_string('northwindapp/unsubscribe_reasons_pdf.html', {'unsubscribe_reasons': unsubscribe_reasons})
+    
+    # Create a response object to hold the PDF
+    response = HttpResponse(content_type='application/pdf')
+    response['Content-Disposition'] = 'attachment; filename="unsubscribe_reasons.pdf"'
+    
+    # Convert HTML to PDF
+    pisa_status = pisa.CreatePDF(html_string, dest=response)
+    
+    # Check if the PDF was created successfully
+    if pisa_status.err:
+        return HttpResponse('We encountered an error while generating the PDF.')
+    
+    return response
 
 def test_template(request):
     return render(request, 'northwindapp/test_template.html')
