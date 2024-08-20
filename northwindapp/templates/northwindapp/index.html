@@ -4,64 +4,53 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Northwind Engineering OÜ</title>
-         <!-- Load static files -->
-         {% load static %}       
+        <!-- Load static files -->
+        {% load static %}       
         <!-- Favicon -->
         <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
 
         <!-- Google Fonts -->
-      
-         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-         <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" type="text/css">
 
         <!-- SimpleLightbox Plugin -->
         <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
-      
+        
         <!-- Slick Slider CSS -->
         <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css"/>
         <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css"/>
-      
-        <!-- jQuery (required by Slick Slider) -->
-        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-      
-        <!-- Slick Slider JS -->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
-      
-        <!-- Bootstrap JavaScript -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-        
-        <!-- Bootstrap Icons -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.7.2/font/bootstrap-icons.min.css">
-        {% comment %} <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"> {% endcomment %}
-
-        <!-- leaflet javascript for maps -->
-        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 
         <!-- Bootstrap CSS -->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-               
-        <script src="{% static 'northwindapp/js/main.js' %}"></script>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css">
 
-        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.7.2/font/bootstrap-icons.min.css">
 
-
-            <!-- Slick Carousel CSS -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
-
-        <!-- Slick Carousel JS -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-
-        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-        <script src="https://d3js.org/d3.v7.min.js"></script>
+        <!-- Leaflet CSS for maps -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 
         <!-- Custom CSS -->
         <link href="{% static 'northwindapp/css/styles.css' %}" rel="stylesheet" />
+
+        <!-- jQuery (for Slick Slider and other plugins) -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+        <!-- Slick Slider JS -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+
+        <!-- Bootstrap JavaScript (Make sure only one version is included) -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Other JS Libraries -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+
+        <!-- Custom JS -->
+        {% comment %} <script src="{% static 'northwindapp/js/main.js' %}"></script> {% endcomment %}
+
+        <!-- Additional Styles and Scripts -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css">
     </head>
-    
     <style>
         .form-control {
             background-size: 20px 15px; /* Adjust as needed */
@@ -71,7 +60,283 @@
         }
     </style>
     <body id="page-top">
+        <!-- Newsletter Section -->
+        <section id="newsletter-banner" class="newsletter-banner">
+            <div class="container d-flex justify-content-between align-items-center">
+                <h4 class="newsletter-description">“Sign up for our quarterly newsletter and become eligible for our monthly prize drawing!”</h4>
+                <button type="button" class="signup" data-bs-toggle="modal" data-bs-target="#newsletterModal">Sign Up</button>
+                <button type="button" class="close-button" onclick="closeNewsletterBanner()">×</button>
+            </div>
+        </section>
+        <script>
+            function closeNewsletterBanner() {
+                document.getElementById('newsletter-banner').style.display = 'none';
+            }
+            
+        </script>
+        <!-- Newsletter Modal -->
+        <div class="modal fade" id="newsletterModal" tabindex="-1" aria-labelledby="newsletterModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="newsletterModalLabel">Join Our Newsletter</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="newsletterForm" method="post" action="{% url 'newsletter_signup' %}">
+                            {% csrf_token %}
+                            <div class="form-group">
+                                <label for="name">Name:</label>
+                                <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company/Institution Name:</label>
+                                <input type="text" class="form-control" id="company" name="company" autocomplete="organization" required>
+                            </div>
+                            <button type="submit" class="btn btn-newsletter-submit">Submit</button>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-newsletter" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <style>
+        /* Style for the newsletter description heading */
+            .newsletter-banner {
+                background-color: #f8f9fa; /* Light background for the banner */
+                border: 1px solid #000; /* Black border */
+                padding: 15px 0; /* Padding for the banner */
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100vw; /* Full viewport width */
+                max-width: 100%; /* Prevent exceeding viewport width */
+                z-index: 1050; /* Ensure it's above the navbar */
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                height: 50px;
+                overflow-y: hidden;
+                overflow-x: hidden; /* Prevent horizontal overflow */
+                box-sizing: border-box; /* Include padding and border in the element's width and height */
+            }
+            .newsletter-description {
+                font-size: 1.1rem; /* Font size */
+                margin-left: 12%;
+                color: #333; /* Dark color for better readability */
+                text-align: center; /* Center-align text */
+                margin-bottom: 1.5rem; /* Space below the heading */
+                font-family: 'Arial', sans-serif; /* Font family */
+                font-weight: 300; /* Lighter font weight */
+                margin-top: 2%;
+            }
+            /* Style for the Sign Up button */
+            .signup {
+                background-color: black; /* Darker background on hover */
+                color: white; /* Text color */
+                padding: 10x 5px; /* Padding around text */
+                font-size: 10px; /* Font size */
+                border-radius: 4px; /* Rounded corners */
+                cursor: pointer; /* Pointer cursor */
+                display: inline-block; /* Inline-block for proper spacing */
+                width:100px;
+                height: 30px;
+                justify-content: center; /* Center horizontally */
+                align-items: center; /* Center vertically if the container has a defined height */
+                transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+            }
+            .close-button{
+                height: 25px;
+                width: 50px;
+                margin-right:10%;
+                padding: 10x 5px; /* Padding around text */
+                color:white;
+                background-color: #000;
 
+            }
+            .close-button:hover{
+                color:red;
+                transform: scale(1.05); /* Slightly enlarge button */
+            }
+            /* Hover state for the Sign Up button */
+            .signup:hover {
+                background-color: rgb(63, 120, 39); /* Background color */
+                transform: scale(1.05); /* Slightly enlarge button */
+            }
+
+            /* Optional: Focus state for accessibility */
+            .btn-newsletter-signup:focus {
+                outline: none; /* Remove default outline */
+                box-shadow: 0 0 0 2px rgba(63, 120, 39, 0.5); /* Custom focus ring */
+            }
+            #newsletterModal .modal-body {
+            margin-bottom: -10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Distribute space between elements */
+            height: 300px; /* Adjust height as needed */
+            position: relative; /* Make sure to set position to relative for the button positioning */
+            }
+            
+            
+            #newsletterModal .modal-header h5 {
+            color: rgb(63, 120, 39) !important; /* Change the modal title heading color */
+            text-decoration: underline;
+            
+            }
+            
+            #newsletterModal .modal-body label {
+            color: black; /* Make form labels black */
+            }
+            
+            #newsletterModal .modal-body input {
+            border: 1px solid #ced4da; /* Add a border to input fields */
+            border-radius: 4px; /* Add border radius to input fields */
+            }
+            
+            #newsletterModal .modal-body .btn-newsletter-submit {
+            background-color: black; /* Set button background color */
+            color: white; /* Set text color */
+            border: 1px solid black; /* Optional: Add border for visibility */
+            padding: 10px 20px; /* Add padding */
+            font-size: 16px; /* Font size */
+            border-radius: 4px; /* Rounded corners */
+            opacity: 1; /* Fully opaque */
+            transition: background-color 0.3s ease; /* Smooth transition */
+            cursor: pointer; /* Pointer cursor */
+            align-self: flex-end; /* Align button to the end of the flex container */
+            align: right;
+            }
+            
+            /* Ensure visibility on hover */
+            #newsletterModal .modal-body .btn-newsletter-submit:hover {
+            background-color: rgb(63, 120, 39); /* Darker color on hover for better visibility */
+            }
+             /* Base styles for small screens */
+            @media (max-width: 768px) {
+                .newsletter-banner {
+                    padding: 8px 0; /* Reduce padding */
+                    height: 40px; /* Allow height to adjust */
+                    flex-direction: column; /* Stack items vertically */
+                    text-align: center; /* Center-align text */
+                    width: 100vw; /* Full viewport width */
+                    max-width: 100%; /* Prevent exceeding viewport width */
+                    box-sizing: border-box; /* Include padding and border in the element's width and height */
+                }
+                
+                .newsletter-description {
+                    font-size: 0.675rem; /* Smaller font size for very small screens */
+                    margin-bottom: 0; /* Reduce space below the heading */
+                    margin-top: 0; /* Adjust top margin */
+                }
+
+                .signup {
+                    width: auto; /* Allow width to adjust based on content */
+                    height: auto; /* Allow height to adjust */
+                    padding: 5px 8px; /* Adjust padding for better fit */
+                    font-size: 7px; /* Adjust font size */
+                }
+                .close-button{
+                height: 25px;
+                width: 50px;
+                margin-right:8%;
+                padding: 10x 5px; /* Padding around text */
+                color:white;
+                background-color: #000;
+
+                }
+            }
+            /* Additional styles for extra small screens (e.g., mobile phones) */
+            @media (max-width: 480px) {
+                .newsletter-banner {
+                    padding: 8px 0; /* Further reduce padding */
+                    height: 40px;  /* Allow height to adjust */
+                    width: 100vw; /* Full viewport width */
+                    max-width: 100%; /* Prevent exceeding viewport width */
+                    box-sizing: border-box; /* Include padding and border in the element's width and height */
+                }
+                
+                .newsletter-description {
+                    font-size: 0.675rem; /* Smaller font size for very small screens */
+                    margin-bottom: 0; /* Further reduce space below the heading */
+                    margin-top: 0; /* Adjust top margin */
+                }
+
+                .signup {
+                    width: auto; /* Allow width to adjust based on content */
+                    height: auto; /* Allow height to adjust */
+                    padding: 5px 8px;/* Adjust padding for better fit */
+                    font-size: 7px; /* Adjust font size */
+                }
+                .close-button{
+                    height: 25px;
+                    width: 50px;
+                    margin-right:8%;
+                    padding: 10x 5px; /* Padding around text */
+                    color:white;
+                    background-color: #000;
+
+                }
+            }
+        </style>      
+        {% comment %} script for newsletter {% endcomment %}           
+        <script>
+            $(document).ready(function() {
+                // Function to get CSRF token from the HTML
+                function getCookie(name) {
+                    let cookieValue = null;
+                    if (document.cookie && document.cookie !== '') {
+                        const cookies = document.cookie.split(';');
+                        for (let i = 0; i < cookies.length; i++) {
+                            const cookie = cookies[i].trim();
+                            // Check if this cookie string begins with the name we want
+                            if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                                break;
+                            }
+                        }
+                    }
+                    return cookieValue;
+                }
+            
+                const csrfToken = getCookie('csrftoken');
+            
+                $('#newsletterForm').on('submit', function(event) {
+                    event.preventDefault();
+            
+                    $.ajax({
+                        type: 'POST',
+                        url: '{% url "newsletter_signup" %}',  // Use Django's URL template tag to get the URL
+                        data: $(this).serialize(),
+                        headers: {
+                            'X-CSRFToken': csrfToken  // Include CSRF token in the request header
+                        },
+                        success: function(response) {
+                            if (response.status === 'success') {
+                                alert(response.message);
+                                $('#newsletterModal').modal('hide'); // Ensure Bootstrap's modal functionality is called
+                            } else {
+                                alert(response.message);
+                            }
+                        },
+                        error: function() {
+                            alert('An error occurred. Please try again.');
+                        }
+                    });
+                });
+        
+                // Ensure that the modal close button works
+                $('#newsletterModal').on('hidden.bs.modal', function () {
+                    // Optional: Additional code to run after the modal is hidden
+                });
+            });
+        </script>          
         {% include 'northwindapp/cookie-banner.html' %}
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3" id="mainNav">
@@ -110,10 +375,7 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#contact">CONTACT</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#newsletter">JOIN US</a>
-                        </li>                        
+                        </li>                      
                         <li class="nav-item">
                             <a class="nav-link" href="{% url 'login' %}">LOGIN</a>
                         </li>
@@ -132,7 +394,6 @@
                 </div>
             </div>
         </nav>
-        
         <script>
             document.addEventListener('DOMContentLoaded', function () {
                 var navbar = document.getElementById('mainNav');
@@ -169,15 +430,13 @@
                             <p id="paragraph1">Experienced engineers in wind turbine design, modeling, validation and certification.</p>
                             <p id="paragraph2">Specializing in aeroelastic modeling with OpenFAST and HAWC2.</p>
                             <div class="btn-group">
-                                <a id="button" class="btn btn-primary" href="#testimonials">Learn More</a>
+                                <a id="button" class="add" href="#testimonials">Learn More</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </header>
-
-
         <script>
             document.addEventListener('DOMContentLoaded', function() {
                 const textContent = document.querySelector('.text-white');
@@ -416,8 +675,6 @@
                 </div>
             </div> <br><br><br>
         </section>
-
-
         <!-- reports section -->
         <section class="page-section" id="reports">
             <div class="container px-4 px-lg-5">
@@ -467,17 +724,14 @@
             </div><br><br>
         </section>
         <!-- showcase projects -->
-        
-        
-    <section class="page-section" id="projects">
-        <div class="container px-4 px-lg-5">
-            <div class="title-bar">
-                <p>WE'VE DONE IT</p>
-                <h2>PROJECT EXPERIENCE</h2>
-                <div class="divider"></div> <!-- Line inside the title bar -->
-            </div><br><br>
-          <!-- Projects Grid -->
-            
+        <section class="page-section" id="projects">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p>WE'VE DONE IT</p>
+                    <h2>PROJECT EXPERIENCE</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
+                </div><br><br>
+             <!-- Projects Grid -->
                 <div class="projects-container mt-5">
                     <!-- Project 1 -->
                     <div class="project-item">
@@ -502,8 +756,8 @@
                             </div>
                         </div>
                     </div>
-                      <!-- Project 10 -->
-                      <div class="project-item">
+                    <!-- Project 10 -->
+                    <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
                                 <img src="{% static 'northwindapp/assets/projects/Picture10.jpg' %}" alt="Project 10">
@@ -542,7 +796,6 @@
                             </div>
                         </div>
                     </div>   
-
                     <!-- Project 4 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -563,7 +816,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- Project 5 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -582,7 +834,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- Project 6 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -601,7 +852,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- Project 7 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -619,7 +869,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- Project 8 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -637,7 +886,6 @@
                             </div>
                         </div>
                     </div>
-
                     <!-- Project 9 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -653,7 +901,6 @@
                             </div>
                         </div>
                     </div>
-                  
                     <!-- Project 2 -->
                     <div class="project-item">
                         <div class="project-card">
@@ -706,11 +953,9 @@
                         </div>
                     </div>
                 </div>
-        </div>      
-    </section>
-
-    
-        <!-- showcase teams -->
+            </div>      
+        </section>
+          <!-- showcase teams -->
         <section class="page-section" id="team">
             <div class="container">
                 <div class="title-bar">
@@ -718,7 +963,6 @@
                     <h2 >TEAM</h2>
                     <div class="divider"></div>
                 </div><br><br>
-                
                 <div class="teams-container mt-5">
                     <div class="flip-card"  onclick="flipCard(this)">
                         <div class="flip-card-inner">
@@ -735,7 +979,7 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Drew Gertz, MASc.</h5>
+                                {% comment %} <h5>Drew Gertz, MASc.</h5> {% endcomment %}
                                 <ul>
                                     <li>13+ years experience in wind turbine modeling and design</li>
                                     <li>Several years R&D experience in Danish wind industry (Siemens, DTU)</li>
@@ -745,7 +989,6 @@
                             </div>
                         </div>
                     </div>                  
-                    
                     <div class="flip-card"  onclick="flipCard(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
@@ -761,7 +1004,7 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Michael Shives, PhD.</h5> <br>
+                                {% comment %} <h5>Michael Shives, PhD.</h5> <br> {% endcomment %}
                                 <ul>
                                     <li>7+ years industry experience in CFD and modeling rigid body dynamics</li>
                                     <li>Experience designing novel turbine CFD methods, creating methods for predicting tidal/wind farm energy yield with many interacting wakes, designing novel CFD/Blade-Element based routine to optimize turbine blades</li>
@@ -784,7 +1027,7 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Giorgio Demurtas, PhD.</h5><br>
+                                {% comment %} <h5>Giorgio Demurtas, PhD.</h5><br> {% endcomment %}
                                 <ul>
                                     <li>10+ years industry experience in wind and solar industries as electrical and conrols engineer</li>  
                                     <li>In depth knowledge of control theory and implementation</li>
@@ -793,7 +1036,6 @@
                             </div>
                         </div>
                     </div>
-       
                     <div class="flip-card"  onclick="flipCard(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
@@ -809,7 +1051,7 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Joseph Spossey, B.Eng.</h5><br>
+                                {% comment %} <h5>Joseph Spossey, B.Eng.</h5><br> {% endcomment %}
                                     <ul>
                                     <li>15+ years wind industry experience</li>
                                     <li>Former technical expert and manager of the global wind team at Intertek</li>
@@ -818,8 +1060,6 @@
                             </div>
                         </div>
                     </div>
-                  
-               
                     <div class="flip-card"  onclick="flipCard(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
@@ -835,7 +1075,7 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Ali Hassan Khan, PhD.</h5><br>
+                                {% comment %} <h5>Ali Hassan Khan, PhD.</h5><br> {% endcomment %}
                                 <ul>
                                     <li>Industry experience simulating Vertical (VAWTs) and Horizontal (HAWTs) axis wind turbines in CFD</li>
                                     <li>Experience in mechanical design (CAD, FEA)</li>
@@ -843,8 +1083,6 @@
                             </div>
                         </div>
                     </div>
-         
-            
                     <div class="flip-card"  onclick="flipCard(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
@@ -860,14 +1098,13 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                <h5>Strong Network</h5><br>
+                                {% comment %} <h5>Strong Network</h5><br> {% endcomment %}
                                 <ul>
                                     <li>Our years of experience in industry and academia have resulted in an excellent network of contacts and advisors that we leverage strategically to enhance our capabilities.</li>
                                 </ul>    
                             </div>
                         </div>
                     </div>
-        
                     <!-- Repeat for more team members -->
                  </div>
             </div>
@@ -889,272 +1126,357 @@
                 currentlyFlippedCard = innerCard.classList.contains('flipped') ? card : null;
             }
         </script>
-
-
-
-        
-            
-            <!--other option-->
-            <section class="page-section" id="metrics">
-                <div class="container px-4 px-lg-5">
-                    <div class="title-bar">
-                        <p>VISUALIZING OUR IMPACT</p>
-                        <h2>OUR STATISTICS</h2>
-                        <div class="divider"></div> <!-- Line inside the title bar -->
-                    </div>
-                    <div id="treemap"></div>
+            <!--Staistics section-->
+        <section class="page-section" id="metrics">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p>VISUALIZING OUR IMPACT</p>
+                    <h2>OUR STATISTICS</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
                 </div>
-            </section>  
+                <div id="treemap"></div>
+            </div>
+        </section>  
+        <style>
+            #treemap {
+                position: relative;
+                width: 100%;
+                height: 500px; /* Set a fixed height for the treemap container */
+                margin: 0 auto;
+                margin-top: 8%;
+                margin-bottom: -16%;
+                overflow: hidden; /* Prevent overflow */
+            }
+            .node {
+                border: solid 1px white;
+                font: 14px sans-serif;
+                line-height: 20px;
+                overflow: hidden;
+                position: absolute;
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: black;
+                font-weight: 500;
+                padding: 5px;
+                transition: background-color 0.3s, transform 0.3s, cursor 0.3s; /* Smooth transition for cursor as well */
+                cursor: pointer; /* Default cursor style for interactive nodes */
+                box-sizing: border-box; /* Ensure padding and borders are included in width/height */
+
+            }
             
-            <style>
-                #treemap {
-                    position: relative;
-                    width: 100%;
-                    height: 500px; /* Set a fixed height for the treemap container */
-                    margin: 0 auto;
-                    margin-top: 8%;
-                    margin-bottom: -16%;
-                }
+            .node:hover {
+                background-color: rgba(0, 0, 0, 0.2); /* Slightly darken background */
+                transform: scale(1.05); /* Slightly enlarge the node */
+                z-index: 1; /* Ensure the hovered node is above others */
+            }
+            /* Media Queries */
+
+            /* For tablets (768px and below) */
+            @media screen and (max-width: 768px) {
                 .node {
-                    border: solid 1px white;
-                    font: 14px sans-serif;
-                    line-height: 20px;
-                    overflow: hidden;
-                    position: absolute;
-                    text-align: center;
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    color: black;
-                    font-weight: 500;
-                    padding: 5px;
-                    transition: background-color 0.3s, transform 0.3s, cursor 0.3s; /* Smooth transition for cursor as well */
-                    cursor: pointer; /* Default cursor style for interactive nodes */
+                    font-size: 12px; /* Reduce font size */
+                    padding: 4px; /* Adjust padding to maintain proportions */
                 }
-                
-                .node:hover {
-                    background-color: rgba(0, 0, 0, 0.2); /* Slightly darken background */
-                    transform: scale(1.05); /* Slightly enlarge the node */
-                    z-index: 1; /* Ensure the hovered node is above others */
-                }
-                
-            </style>
-            
-            <script src="https://d3js.org/d3.v7.min.js"></script>
-            <script>
-                document.addEventListener('DOMContentLoaded', function() {
-                    // Set up dimensions based on the container size
-                    const container = document.getElementById('treemap');
-                    const width = container.offsetWidth;
-                    const height = container.offsetHeight;
-            
-                    // Sample data in a hierarchical format
-                    const data = {
-                        "name": "root",
-                        "children": [
-                            {"name": "Total Projects", "value": 42},
-                            {"name": "Clients", "value": 20},
-                            {"name": "OpenFAST Models", "value": 11},
-                            {"name": "Structural Evaluations", "value": 10},
-                            {"name": "FAST7 Models", "value": 8},
-                            {"name": "Years in business", "value": 7},
-                            {"name": "Component Designs", "value": 5},
-                            {"name": "HAWC2 Models", "value": 3},
-                            {"name": "Blade Designs", "value": 2},
-                            {"name": "Countries", "value": 9}
-                        ]
-                    };
-            
-                    // Create the treemap layout
-                    const treemap = d3.treemap()
-                        .size([width, height])
-                        .padding(2);
-            
-                    // Create a hierarchy from the data
-                    const root = d3.hierarchy(data)
-                        .sum(d => d.value)
-                        .sort((a, b) => b.value - a.value);
-            
-                    treemap(root);
-            
-                    // Append the treemap to the DOM
-                    const nodes = d3.select("#treemap")
-                        .append("div")
-                        .style("position", "relative")
-                        .style("width", width + "px")
-                        .style("height", height + "px")
-                        .selectAll(".node")
-                        .data(root.leaves())
-                        .enter().append("div")
-                        .attr("class", "node")
-                        .style("left", d => d.x0 + "px")
-                        .style("top", d => d.y0 + "px")
-                        .style("width", d => d.x1 - d.x0 + "px")
-                        .style("height", d => d.y1 - d.y0 + "px")
-                        .style("background", d => {
-                            // Custom color scheme - you can change these colors as you like
-                            if (d.data.name === "Total Projects") return "rgb(255, 173, 173)"; // Tomato
-                            if (d.data.name === "Clients") return "#79b379"; // SteelBlue
-                            if (d.data.name === "OpenFAST Models") return "rgb(255, 194, 235)"; // Gold
-                            if (d.data.name === "Structural Evaluations") return "rgb(145, 223, 207)"; // LimeGreen
-                            if (d.data.name === "FAST7 Models") return "rgb(206, 206, 243)"; // SlateBlue
-                            if (d.data.name === "Years in business") return "rgb(255, 173, 173)"; // OrangeRed
-                            if (d.data.name === "Component Designs") return "rgb(168, 187, 123)"; // LightSeaGreen
-                            if (d.data.name === "HAWC2 Models") return "rgb(255, 214, 173)"; // HotPink
-                            if (d.data.name === "Blade Designs") return "rgb(255, 132, 132)"; // BlueViolet
-                            if (d.data.name === "Countries") return "rgb(132, 194, 255)"; // DarkTurquoise
-                            return "#D3D3D3"; // Default light grey for other nodes
-                        });
-            
-                    // Add text labels, now centered
-                    nodes.append("text")
-                        .text(d => d.data.name + " (" + d.data.value + ")");
-                });
-            </script>
-            
-            <!--othe roption end-->
+            }
 
-        <!-- Showcase clients -->
-<section class="page-section" id="clients">
-    <div class="container px-4 px-lg-5">
-        <div class="title-bar">
-            <p>NETWORK</p>
-            <h2>CLIENTS</h2>
-            <div class="divider"></div> <!-- Line inside the title bar -->
-        </div>
-        <br><br>
-        <div class="carousel-wrapper">
-            <button class="prev-btn" aria-label="Previous slide">&lt;</button>
-            <div class="carousel">
-                <div class="carousel-inner">
-                    <a href="https://cbcwindenergy.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/CBC.png' %}" alt="Client 17">
-                    </a>
-                    <a href="https://armouredge.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/armouredge.png' %}" alt="Client 1">
-                    </a>
-                    <a href="https://borrumenergysolutions.ca/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/bes_transparent_360x_2x.png' %}" alt="Client 2">
-                    </a>
-                    <a href="https://www.kodairwind.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/kodair.png' %}" alt="Client 18">
-                    </a>
-                    <a href="https://carterwind.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/carter_1x.png' %}" alt="Client 3">
-                    </a>
-                    <a href="https://eocycle.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/eocycle.png' %}" alt="Client 4">
-                    </a>
-                    <a href="https://www.espe.it/en/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/espe.png'%}" alt="Client 5">
-                    </a>
-                    <a href="https://www.ductedwind.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/headlogo.png' %}" alt="Client 16">
-                    </a>
-                    <a href="http://www.noventec.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/noventech.png' %}" alt="Client 6">
-                    </a>
-                    <a href="https://olsenwings.dk/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/olsenwings.png' %}" alt="Client 7">
-                    </a>
-                    <a href="https://pecoswindpower.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/pecos.png' %}" alt="Client 8">
-                    </a>
-                    <a href="https://www.reinnovationsllc.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/RG.png' %}" alt="Client 9">
-                    </a>
-                    <a href="https://www.rwe.com/en/research-and-development/wind-power/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/rwe_2x.jpg' %}" alt="Client 10">
-                    </a>
-                    <a href="https://tuge.ee/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/tuge.png' %}" alt="Client 13">
-                    </a>
-                    <a href="https://www.ryse.energy/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/RyseEnergy.webp' %}" alt="Client 11">
-                    </a>
-                    <a href="http://www.sonsightwind.com/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/sonsight.png' %}" alt="Client 12">
-                    </a>
-                   
-                    <a href="https://www.viking-wind.energy/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/vikingwind.png' %}" alt="Client 14">
-                    </a>
-                    <a href="https://kitex.tech/" target="_blank" rel="noopener noreferrer">
-                        <img src="{% static 'northwindapp/assets/clients/kite.png' %}" alt="Client 15">
-                    </a>
+            /* For large phones (600px and below) */
+            @media screen and (max-width: 600px) {
+                .node {
+                    font-size: 11px; /* Further reduce font size */
+                    padding: 3px; /* Adjust padding to maintain proportions */
+                }
+            }
+
+            /* For small phones (480px and below) */
+            @media screen and (max-width: 480px) {
+                .node {
+                    font-size: 9px; /* Further reduce font size */
+                    padding: 2px; /* Adjust padding to maintain proportions */
+                }
+            }
+
+            /* For very small phones (320px and below) */
+            @media screen and (max-width: 320px) {
+                .node {
+                    font-size: 7px; /* Further reduce font size */
+                    padding: 1px; /* Adjust padding to maintain proportions */
+                }
+            }
+            /* For larger screens like tablets (1024px and below) */
+            @media screen and (max-width: 1024px) {
+                .node {
+                    font-size: 13px; /* Slightly reduce font size */
+                    padding: 4px; /* Adjust padding to maintain proportions */
+                }
+            }
+
+            /* For Samsung Galaxy Note or similar devices (1440px and below) */
+            @media screen and (max-width: 1440px) {
+                .node {
+                    font-size: 13px;
+                    padding: 4px;
+                }
+            }
+
+            /* For mid-sized screens like the Samsung Galaxy S series (1080px and below) */
+            @media screen and (max-width: 1080px) {
+                .node {
+                    font-size: 12px; /* Further reduce font size */
+                    padding: 3px;
+                }
+            }
+
+            /* For smaller screens like Samsung Galaxy A series (720px and below) */
+            @media screen and (max-width: 720px) {
+                .node {
+                    font-size: 11px; /* Reduce font size */
+                    padding: 2px;
+                }
+            }
+
+            /* For very small screens (480px and below) */
+            @media screen and (max-width: 480px) {
+                .node {
+                    font-size: 9px; /* Further reduce font size */
+                    padding: 2px;
+                }
+            }
+
+            /* For ultra-small screens like Samsung's smallest phones (320px and below) */
+            @media screen and (max-width: 320px) {
+                .node {
+                    font-size: 7px; /* Further reduce font size */
+                    padding: 1px; /* Adjust padding to maintain proportions */
+                }
+            }
+            @media screen and (max-width: 360px) {
+                .node {
+                    font-size: 8px; /* Smaller font size for narrow screen */
+                    padding: 1px; /* Minimize padding to fit content */
+                }
+                /* For 4K screens (3840px and above) */
+            }
+            @media screen and (min-width: 3840px) {
+                #treemap {
+                    height: 700px; /* Increase height for better visibility */
+                }
+
+                .node {
+                    font-size: 16px; /* Larger font size for high-resolution screens */
+                    padding: 10px; /* Increase padding for better appearance */
+                }
+            }
+
+        </style>
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                // Set up dimensions based on the container size
+                const container = document.getElementById('treemap');
+                const width = container.offsetWidth;
+                const height = container.offsetHeight;
+        
+                // Sample data in a hierarchical format
+                const data = {
+                    "name": "root",
+                    "children": [
+                        {"name": "Total Projects", "value": 42},
+                        {"name": "Clients", "value": 20},
+                        {"name": "OpenFAST Models", "value": 11},
+                        {"name": "Structural Evaluations", "value": 10},
+                        {"name": "FAST7 Models", "value": 8},
+                        {"name": "Years in business", "value": 7},
+                        {"name": "Component Designs", "value": 5},
+                        {"name": "HAWC2 Models", "value": 3},
+                        {"name": "Blade Designs", "value": 2},
+                        {"name": "Countries", "value": 9}
+                    ]
+                };
+        
+                // Create the treemap layout
+                const treemap = d3.treemap()
+                    .size([width, height])
+                    .padding(2);
+        
+                // Create a hierarchy from the data
+                const root = d3.hierarchy(data)
+                    .sum(d => d.value)
+                    .sort((a, b) => b.value - a.value);
+        
+                treemap(root);
+        
+                // Append the treemap to the DOM
+                const nodes = d3.select("#treemap")
+                    .append("div")
+                    .style("position", "relative")
+                    .style("width", width + "px")
+                    .style("height", height + "px")
+                    .selectAll(".node")
+                    .data(root.leaves())
+                    .enter().append("div")
+                    .attr("class", "node")
+                    .style("left", d => d.x0 + "px")
+                    .style("top", d => d.y0 + "px")
+                    .style("width", d => d.x1 - d.x0 + "px")
+                    .style("height", d => d.y1 - d.y0 + "px")
+                    .style("background", d => {
+                        // Custom color scheme - you can change these colors as you like
+                        if (d.data.name === "Total Projects") return "rgb(255, 173, 173)"; // Tomato
+                        if (d.data.name === "Clients") return "#79b379"; // SteelBlue
+                        if (d.data.name === "OpenFAST Models") return "rgb(255, 194, 235)"; // Gold
+                        if (d.data.name === "Structural Evaluations") return "rgb(145, 223, 207)"; // LimeGreen
+                        if (d.data.name === "FAST7 Models") return "rgb(206, 206, 243)"; // SlateBlue
+                        if (d.data.name === "Years in business") return "rgb(255, 173, 173)"; // OrangeRed
+                        if (d.data.name === "Component Designs") return "rgb(168, 187, 123)"; // LightSeaGreen
+                        if (d.data.name === "HAWC2 Models") return "rgb(255, 214, 173)"; // HotPink
+                        if (d.data.name === "Blade Designs") return "rgb(255, 132, 132)"; // BlueViolet
+                        if (d.data.name === "Countries") return "rgb(132, 194, 255)"; // DarkTurquoise
+                        return "#D3D3D3"; // Default light grey for other nodes
+                    });
+        
+                // Add text labels, now centered
+                nodes.append("text")
+                    .text(d => d.data.name + " (" + d.data.value + ")");
+            });
+        </script>
+            <!-- Showcase clients -->
+        <section class="page-section" id="clients">
+            <div class="container px-4 px-lg-5">
+                <div class="title-bar">
+                    <p>NETWORK</p>
+                    <h2>CLIENTS</h2>
+                    <div class="divider"></div> <!-- Line inside the title bar -->
                 </div>
-            </div>  
-            <button class="next-btn" aria-label="Next slide">&gt;</button>
-        </div>
+                <br><br>
+                <div class="carousel-wrapper">
+                    <button class="prev-btn" aria-label="Previous slide">&lt;</button>
+                    <div class="carousel">
+                        <div class="carousel-inner">
+                            <a href="https://cbcwindenergy.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/CBC.png' %}" alt="Client 17">
+                            </a>
+                            <a href="https://armouredge.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/armouredge.png' %}" alt="Client 1">
+                            </a>
+                            <a href="https://borrumenergysolutions.ca/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/bes_transparent_360x_2x.png' %}" alt="Client 2">
+                            </a>
+                            <a href="https://www.kodairwind.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/kodair.png' %}" alt="Client 18">
+                            </a>
+                            <a href="https://carterwind.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/carter_1x.png' %}" alt="Client 3">
+                            </a>
+                            <a href="https://eocycle.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/eocycle.png' %}" alt="Client 4">
+                            </a>
+                            <a href="https://www.espe.it/en/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/espe.png'%}" alt="Client 5">
+                            </a>
+                            <a href="https://www.ductedwind.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/headlogo.png' %}" alt="Client 16">
+                            </a>
+                            <a href="http://www.noventec.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/noventech.png' %}" alt="Client 6">
+                            </a>
+                            <a href="https://olsenwings.dk/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/olsenwings.png' %}" alt="Client 7">
+                            </a>
+                            <a href="https://pecoswindpower.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/pecos.png' %}" alt="Client 8">
+                            </a>
+                            <a href="https://www.reinnovationsllc.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/RG.png' %}" alt="Client 9">
+                            </a>
+                            <a href="https://www.rwe.com/en/research-and-development/wind-power/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/rwe_2x.jpg' %}" alt="Client 10">
+                            </a>
+                            <a href="https://tuge.ee/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/tuge.png' %}" alt="Client 13">
+                            </a>
+                            <a href="https://www.ryse.energy/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/RyseEnergy.webp' %}" alt="Client 11">
+                            </a>
+                            <a href="http://www.sonsightwind.com/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/sonsight.png' %}" alt="Client 12">
+                            </a>
+                        
+                            <a href="https://www.viking-wind.energy/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/vikingwind.png' %}" alt="Client 14">
+                            </a>
+                            <a href="https://kitex.tech/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/kite.png' %}" alt="Client 15">
+                            </a>
+                        </div>
+                    </div>  
+                    <button class="next-btn" aria-label="Next slide">&gt;</button>
+                </div>
 
-    </div>
-  
-</section>
-
-{% comment %} script for clients {% endcomment %}
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const carouselInner = document.querySelector('.carousel-inner');
-        const prevBtn = document.querySelector('.prev-btn');
-        const nextBtn = document.querySelector('.next-btn');
-        const carouselItems = document.querySelectorAll('.carousel-inner a');
-        const itemStyle = window.getComputedStyle(carouselItems[0]);
-        const itemWidth = carouselItems[0].offsetWidth + parseInt(itemStyle.marginRight); // Include margin
-        const itemsToShow = 6; // Number of items to show at once
-        const totalItems = carouselItems.length;
-        let index = 0;
-    
-        // Ensure the total width of the carousel-inner is correctly calculated
-        const totalWidth = itemWidth * totalItems;
-        carouselInner.style.width = `${totalWidth}px`;
-    
-        function updateCarousel() {
-            const maxIndex = totalItems - itemsToShow;
-            index = Math.max(0, Math.min(index, maxIndex));
-            carouselInner.style.transform = `translateX(${-index * itemWidth}px)`;
-        }
-    
-        function nextSlide() {
-            if (index < totalItems - itemsToShow) {
-                index++;
-            } else {
-                index = 0; // Loop back to the start
-            }
-            updateCarousel();
-        }
-    
-        function prevSlide() {
-            if (index > 0) {
-                index--;
-            } else {
-                index = totalItems - itemsToShow; // Loop back to the end
-            }
-            updateCarousel();
-        }
-    
-        nextBtn.addEventListener('click', nextSlide);
-        prevBtn.addEventListener('click', prevSlide);
-    
-        // Optional: Automatic sliding
-        let autoSlide = setInterval(nextSlide, 3000); // Adjust the time for automatic sliding
-    
-        // Optional: Pause on hover
-        const carouselWrapper = document.querySelector('.carousel-wrapper');
-        carouselWrapper.addEventListener('mouseover', function() {
-            clearInterval(autoSlide);
-        });
-    
-        carouselWrapper.addEventListener('mouseout', function() {
-            autoSlide = setInterval(nextSlide, 3000);
-        });
-    });
-    
-</script>
-
-
-
-          
-           <!-- Contact US -->
+            </div>
+        
+        </section>
+            <!--script for clients-->
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const carouselInner = document.querySelector('.carousel-inner');
+                const prevBtn = document.querySelector('.prev-btn');
+                const nextBtn = document.querySelector('.next-btn');
+                const carouselItems = document.querySelectorAll('.carousel-inner a');
+                const itemStyle = window.getComputedStyle(carouselItems[0]);
+                const itemWidth = carouselItems[0].offsetWidth + parseInt(itemStyle.marginRight); // Include margin
+                const itemsToShow = 6; // Number of items to show at once
+                const totalItems = carouselItems.length;
+                let index = 0;
+            
+                // Ensure the total width of the carousel-inner is correctly calculated
+                const totalWidth = itemWidth * totalItems;
+                carouselInner.style.width = `${totalWidth}px`;
+            
+                function updateCarousel() {
+                    const maxIndex = totalItems - itemsToShow;
+                    index = Math.max(0, Math.min(index, maxIndex));
+                    carouselInner.style.transform = `translateX(${-index * itemWidth}px)`;
+                }
+            
+                function nextSlide() {
+                    if (index < totalItems - itemsToShow) {
+                        index++;
+                    } else {
+                        index = 0; // Loop back to the start
+                    }
+                    updateCarousel();
+                }
+            
+                function prevSlide() {
+                    if (index > 0) {
+                        index--;
+                    } else {
+                        index = totalItems - itemsToShow; // Loop back to the end
+                    }
+                    updateCarousel();
+                }
+            
+                nextBtn.addEventListener('click', nextSlide);
+                prevBtn.addEventListener('click', prevSlide);
+            
+                // Optional: Automatic sliding
+                let autoSlide = setInterval(nextSlide, 3000); // Adjust the time for automatic sliding
+            
+                // Optional: Pause on hover
+                const carouselWrapper = document.querySelector('.carousel-wrapper');
+                carouselWrapper.addEventListener('mouseover', function() {
+                    clearInterval(autoSlide);
+                });
+            
+                carouselWrapper.addEventListener('mouseout', function() {
+                    autoSlide = setInterval(nextSlide, 3000);
+                });
+            });
+            
+        </script>
+            <!-- Contact US -->
         <section class="page-section" id="contact">
             <div class="container px-4 px-lg-5">
                 <div class="title-bar">
@@ -1162,15 +1484,12 @@
                     <h2  >GET IN TOUCH</h2>
                     <div class="divider"></div> <!-- Line inside the title bar -->
                 </div><br><br>
-                
-                
-                
-              <!-- Centered Contact Form and Map -->
-             <div id="contact" class="container">
+                <!-- Centered Contact Form and Map -->
+                <div id="contact" class="container">
                     <!-- Centered Introduction Text -->
                     <div class="text-center mt-4">
                         <p >Ready to start your next project with us?</p>
-                        <p >Send us a message and we will get back to you as soon as possible!</p>
+                        <p >Send us a message and we will get back to you as soon as possible!</p><br>
                     </div>
                     <div class="row">
                         <!-- Contact Form Column -->
@@ -1196,13 +1515,13 @@
                                     </div>
                                 </div>
                                 <div class="mb-3 row">
-                                    <label for="message" class="col-sm-4 col-form-label text-end label-black" >Message:</label>
+                                    <label for="message" class="col-sm-4 col-form-label text-end label-black" >Your message:</label>
                                     <div class="col-sm-8">
                                         <textarea class="form-control" id="message" name="message" placeholder="Enter your message here..." required ></textarea>
                                     </div>
                                 </div>
                                 <div class="d-grid text-end">
-                                    <button class="send" type="submit" >Send</button>
+                                    <button class="add" type="submit">Send</button>
                                 </div>
                             </form>
                         </div>
@@ -1212,35 +1531,29 @@
                             <div id="map"></div>
                         </div>
                     </div>
-                
-        
-                <!-- Phone and Email Icons with Text -->
-                <div class="row justify-content-center mt-4">
-                    <!-- Icons and links here -->
-                    <div class="col-lg-3 text-center">
-                        <div>
-                            <p><i class="bi bi-phone bi-phone-custom"></i></p>
-                            <p><a href="tel:+37255650147" class="contact-link" target="_blank"> +372 5565 0147</a></p>
+                    <!-- Phone and Email Icons with Text -->
+                    <div class="row justify-content-center mt-4">
+                        <!-- Icons and links here -->
+                        <div class="col-lg-3 text-center">
+                            <div>
+                                <p><i class="bi bi-phone bi-phone-custom"></i></p>
+                                <p><a href="tel:+37255650147" class="contact-link" target="_blank"> +372 5565 0147</a></p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-lg-1 d-flex align-items-center justify-content-center">
-                        <div class="row-divider"></div> <!-- Line inside the title bar -->
-                    </div>
-                    <div class="col-lg-3 text-center">
-                        <div>
-                            <p><i class="bi bi-envelope bi-envelope-custom"></i></p>
-                            <p><a href="mailto:drew@northwindengineering.com" class="contact-link" target="_blank"> drew@northwindengineering.com</a></p>
+                        <div class="col-lg-1 d-flex align-items-center justify-content-center">
+                            <div class="row-divider"></div> <!-- Line inside the title bar -->
                         </div>
+                        <div class="col-lg-3 text-center">
+                            <div>
+                                <p><i class="bi bi-envelope bi-envelope-custom"></i></p>
+                                <p><a href="mailto:drew@northwindengineering.com" class="contact-link" target="_blank"> drew@northwindengineering.com</a></p>
+                            </div>
+                        </div>  
                     </div>
-                    
-                </div>
-            </div>    
-        </div>
-        <br><br>
-    </section>
-        
-
-        <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> -->
+                </div>    
+            </div><br><br>
+        </section>
+            <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> -->
         <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
         <script>
             // Initialize the map with your location coordinates
@@ -1256,198 +1569,6 @@
                 .bindPopup('Northwind Engineering')
                 .openPopup();
         </script>
-
-
-
-            <section class="page-section" id="newsletter">
-                <div class="container px-4 px-lg-5">
-                    <div class="title-bar">
-                        <p>JOIN US</p>
-                        <h2>NEWSLETTER</h2>
-                        <div class="divider"></div>
-                    </div>
-                    <br><br>
-                    <br>
-                    <h4 class="newsletter-description">“Sign up for our quarterly newsletter and become eligible for our monthly prize drawing!”</h4>
-                    <!-- Sign Up Button -->
-                    <br><br>
-                    <button type="button" class="signup" data-toggle="modal" data-target="#newsletterModal">Sign Up</button>
-                </div>
-            </section>
-           <!-- Newsletter Modal -->
-    <div class="modal fade" id="newsletterModal" tabindex="-1" role="dialog" aria-labelledby="newsletterModalLabel" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="newsletterModalLabel">Join Our Newsletter</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <form id="newsletterForm" method="post" action="{% url 'newsletter_signup' %}">
-                        {% csrf_token %}
-                        <div class="form-group">
-                            <label for="name">Name:</label>
-                            <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email:</label>
-                            <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Company/Institution Name:</label>
-                            <input type="text" class="form-control" id="company" name="company" autocomplete="organization" required>
-                        </div>
-                        <button type="submit" class="btn btn-newsletter-submit">Submit</button>
-                    </form>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-newsletter" data-dismiss="modal">Close</button>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-        <style>
-                    /* Style for the newsletter description heading */
-            .newsletter-description {
-                font-size: 1.25rem; /* Font size */
-                color: #333; /* Dark color for better readability */
-                text-align: center; /* Center-align text */
-                margin-bottom: 1.5rem; /* Space below the heading */
-                font-family: 'Arial', sans-serif; /* Font family */
-                font-weight: 300; /* Lighter font weight */
-            }
-
-            /* Style for the Sign Up button */
-            .signup {
-                background-color: black; /* Darker background on hover */
-                color: white; /* Text color */
-                border: none; /* Remove border */
-                padding: 12px 24px; /* Padding around text */
-                font-size: 16px; /* Font size */
-                border-radius: 4px; /* Rounded corners */
-                cursor: pointer; /* Pointer cursor */
-                display: inline-block; /* Inline-block for proper spacing */
-                width:200px;
-                justify-content: center; /* Center horizontally */
-                margin-left: 400px !important;
-                align-items: center; /* Center vertically if the container has a defined height */
-                transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
-            }
-
-            /* Hover state for the Sign Up button */
-            .signup:hover {
-                background-color: rgb(63, 120, 39); /* Background color */
-                transform: scale(1.05); /* Slightly enlarge button */
-            }
-
-            /* Optional: Focus state for accessibility */
-            .btn-newsletter-signup:focus {
-                outline: none; /* Remove default outline */
-                box-shadow: 0 0 0 2px rgba(63, 120, 39, 0.5); /* Custom focus ring */
-            }
-            #newsletterModal .modal-body {
-            margin-bottom: -10%;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between; /* Distribute space between elements */
-            height: 300px; /* Adjust height as needed */
-            position: relative; /* Make sure to set position to relative for the button positioning */
-            }
-            
-            
-            #newsletterModal .modal-header h5 {
-            color: rgb(63, 120, 39) !important; /* Change the modal title heading color */
-            text-decoration: underline;
-            
-            }
-            
-            #newsletterModal .modal-body label {
-            color: black; /* Make form labels black */
-            }
-            
-            #newsletterModal .modal-body input {
-            border: 1px solid #ced4da; /* Add a border to input fields */
-            border-radius: 4px; /* Add border radius to input fields */
-            }
-            
-            #newsletterModal .modal-body .btn-newsletter-submit {
-            background-color: rgb(63, 120, 39); /* Set button background color */
-            color: white; /* Set text color */
-            border: 1px solid black; /* Optional: Add border for visibility */
-            padding: 10px 20px; /* Add padding */
-            font-size: 16px; /* Font size */
-            border-radius: 4px; /* Rounded corners */
-            opacity: 1; /* Fully opaque */
-            transition: background-color 0.3s ease; /* Smooth transition */
-            cursor: pointer; /* Pointer cursor */
-            align-self: flex-end; /* Align button to the end of the flex container */
-            align: right;
-            }
-            
-            /* Ensure visibility on hover */
-            #newsletterModal .modal-body .btn-newsletter-submit:hover {
-            background-color: black; /* Darker color on hover for better visibility */
-            }
-            
-            /* Optional: Style the secondary button */
-            #newsletterModal .modal-footer .btn-newsletter {
-            background-color: rgb(63, 120, 39) !important; /* Customize the secondary button color */
-            border: none; /* Remove button border */
-            }
-        
-        </style>      
-            {% comment %} script for newsletter {% endcomment %}
-            <script>
-                $(document).ready(function() {
-                // Function to get CSRF token from the HTML
-                function getCookie(name) {
-                    let cookieValue = null;
-                    if (document.cookie && document.cookie !== '') {
-                        const cookies = document.cookie.split(';');
-                        for (let i = 0; i < cookies.length; i++) {
-                            const cookie = cookies[i].trim();
-                            // Check if this cookie string begins with the name we want
-                            if (cookie.substring(0, name.length + 1) === (name + '=')) {
-                                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
-                                break;
-                            }
-                        }
-                    }
-                    return cookieValue;
-                }
-        
-                const csrfToken = getCookie('csrftoken');
-        
-                $('#newsletterForm').on('submit', function(event) {
-                    event.preventDefault();
-        
-                    $.ajax({
-                        type: 'POST',
-                        url: '{% url "newsletter_signup" %}',  // Use Django's URL template tag to get the URL
-                        data: $(this).serialize(),
-                        headers: {
-                            'X-CSRFToken': csrfToken  // Include CSRF token in the request header
-                        },
-                        success: function(response) {
-                            if (response.status === 'success') {
-                                alert(response.message);
-                                $('#newsletterModal').modal('hide');
-                            } else {
-                                alert(response.message);
-                            }
-                        },
-                        error: function() {
-                            alert('An error occurred. Please try again.');
-                        }
-                    });
-                });
-                });
-                </script>
-                
-                {% include 'northwindapp/footer_home.html' %}
- 
+        {% include 'northwindapp/footer_home.html' %}
     </body>
 </html>

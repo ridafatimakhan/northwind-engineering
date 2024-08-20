@@ -1,6 +1,6 @@
 import os
 from django.shortcuts import render, get_object_or_404
-from django.http import HttpResponse
+from django.http import HttpResponse, HttpResponseBadRequest
 import mimetypes
 from django.shortcuts import render, redirect
 from django.templatetags.static import static
@@ -44,6 +44,7 @@ from django.core.mail import send_mail
 from django.conf import settings
 from django.templatetags.static import static  # Import the static function
 from .models import UnsubscribeReason
+from django.views.decorators.http import require_POST
 
 # Create your views here.
 
@@ -199,7 +200,7 @@ def create_client_view(request):
                 f'Email: {user.email}\n'
                 f'Password: {form.cleaned_data.get("password1")}\n\n'
                 f'Best regards,\nNorthwind Engineering OÜ',
-                'ridafatima0302@gmail.com',  # Replace with your 'from' email
+                'drew@northwindengineering.com',  # Replace with your 'from' email
                 [user.email],
                 fail_silently=False,
             )
@@ -292,7 +293,7 @@ def contact_view(request):
             email_message = f"Name: {name}\nEmail: {email}\nPhone: {phone}\nMessage:\n{message}"
             
             # Send the email
-            send_mail(subject, email_message, email, ['ridafatima0302@gmail.com'])
+            send_mail(subject, email_message, email, ['drew@northwindengineering.com'])
             
             return redirect('success')  # Redirect to a success page or render a success template
     else:
@@ -450,20 +451,38 @@ def signup_stats(request):
 
     return JsonResponse({'labels': labels, 'counts': counts})
 
+@require_POST
 def unsubscribe(request):
-    if request.method == 'POST':
-        email = request.POST.get('email')
-        reason = request.POST.get('reason', '')
+    email = request.POST.get('email')
+    reason = request.POST.get('reason', '')
 
-        # Logic to remove the email from the NewsletterSignup model
-        NewsletterSignup.objects.filter(email=email).delete()
+    if not email:
+        return HttpResponseBadRequest('Email is required.')
+
+    try:
+        # Remove the email from the NewsletterSignup model
+        deleted_count, _ = NewsletterSignup.objects.filter(email=email).delete()
+
+        if deleted_count == 0:
+            return HttpResponseBadRequest('Email not found.')
 
         # Save the reason for unsubscribing
         UnsubscribeReason.objects.create(email=email, reason=reason)
 
-        return HttpResponse('You have been unsubscribed successfully.')
+        # Redirect to a success page or show a success message
+        return redirect('unsubscribe_success')
 
+    except Exception as e:
+        return HttpResponseBadRequest(f'An error occurred: {str(e)}')
+
+def unsubscribe_page(request):
+    # Render the unsubscribe form page
     return render(request, 'northwindapp/unsubscribe.html')
+
+def unsubscribe_success(request):
+    return render(request, 'northwindapp/unsubscribe_success.html')
+
+
 
 def generate_pdf(request):
     # Retrieve all unsubscribe reasons from the database

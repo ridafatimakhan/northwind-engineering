@@ -1,19 +1,81 @@
 <!DOCTYPE html>
-<html>
+ <!-- Load static files -->
+ {% load static %} 
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unsubscribe Reasons</title>
+    <!-- Favicon -->
+    <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
+            margin-top: 20px;
         }
+
         th, td {
             border: 1px solid #ddd;
-            padding: 8px;
+            padding: 12px;
             text-align: left;
         }
+
         th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
             background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+
+        @media (max-width: 768px) {
+            table, th, td {
+                display: block;
+                width: 100%;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tr {
+                margin-bottom: 15px;
+            }
+
+            td {
+                display: block;
+                text-align: right;
+                font-size: 14px;
+                position: relative;
+                padding-left: 50%;
+            }
+
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 0;
+                width: 45%;
+                padding-left: 10px;
+                font-weight: bold;
+                text-align: left;
+            }
         }
     </style>
 </head>
@@ -30,9 +92,9 @@
         <tbody>
             {% for reason in unsubscribe_reasons %}
             <tr>
-                <td>{{ reason.email }}</td>
-                <td>{{ reason.reason }}</td>
-                <td>{{ reason.date }}</td>
+                <td data-label="Email">{{ reason.email }}</td>
+                <td data-label="Reason">{{ reason.reason }}</td>
+                <td data-label="Date">{{ reason.date }}</td>
             </tr>
             {% endfor %}
         </tbody>

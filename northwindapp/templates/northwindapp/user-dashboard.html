@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Client Dashboard - Northwind Engineering OÜ</title>
+    <title>Northwind Engineering OÜ</title>
    
     <!-- Favicon -->
     <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />    
@@ -16,17 +16,18 @@
 <body>
     <div class="container mt-5"><br>
         <!-- Navbar with Profile Dropdown -->
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <nav class="navbar navbar-expand-lg">
             <div class="container-fluid">
                 <a class="navbar-brand" href="{% url 'index' %}">
-                    <img src="{% static 'northwindapp/assets/logos/N2.png' %}" alt="Northwind Engineering OÜ Logo" style="height: 60px;">
-                </a>                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Northwind Engineering OÜ Logo" style="height: 50px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul class="navbar-nav">
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <a class="nav-link dropdown-toggle navbarDropdown" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 {{ user.email }}
                             </a>
                             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
@@ -38,9 +39,11 @@
                 </div>
             </div>
         </nav>
+        
 
-        <h1 class="text-center ">Client Dashboard</h1>
 
+        {% comment %} <h1 class="text-center ">Client Dashboard</h1> {% endcomment %}
+        <br><br>
         <!-- Display personalized greeting -->
         <h2>Hello, {{ client_name }}</h2>
         <br>
@@ -57,9 +60,9 @@
             <li>No files found.</li>
             {% endfor %}
         </ul>
-
+        <br><br><br><br>
         <!-- Button to go back to home page -->
-        <a href="{% url 'index' %}" class="btn btn-primary">Back to Home</a>
+        {% comment %} <a href="{% url 'index' %}" class="btn btn-primary">Back to Home</a> {% endcomment %}
     </div>
 
     <!-- Bootstrap JavaScript Bundle (including Popper) -->

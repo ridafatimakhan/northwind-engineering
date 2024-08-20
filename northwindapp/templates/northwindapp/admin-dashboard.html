@@ -104,7 +104,59 @@
         body {
             padding-top: 90px; /* Ensure content is below fixed navbar */
         }
-    </style>
+        /* Mobile devices */
+@media (max-width: 768px) {
+    .navbar {
+        height: 120px; /* Reduce navbar height */
+        padding: 0 10px; /* Adjust padding */
+    }
+
+    .navbar-brand img {
+        height: 30px; /* Reduce logo size */
+        margin-left: 2%; /* Decrease left margin */
+    }
+
+    .navbar-title {
+        font-size: 1.0rem; /* Reduce font size */
+        line-height: 70px; /* Adjust line height to center title */
+        margin-right:20%; /* Reduce left margin */
+    }
+
+    .profile-btn {
+        padding: 8px 16px; /* Reduce padding */
+        font-size: 13px; /* Reduce font size */
+        top: -8%;
+    }
+
+    .profile-btn::after {
+        font-size: 10px; /* Reduce arrow size */
+        right: 8px; /* Adjust positioning */
+    }
+
+    .profile-content {
+        right: 10px; /* Adjust dropdown positioning */
+        min-width: 140px; /* Reduce minimum width */
+    }
+    .btn-primary {
+        margin-left: 1%; /* Space between buttons */
+        background-color: black;
+        font-size: 12px;
+        border: none;
+        padding: 2px 8px; /* Add some padding to increase button width */
+        width: auto; /* Allow the button to adjust its width based on content */
+        height: auto; /* Let the height adjust automatically */
+        white-space: nowrap; /* Prevent text from wrapping */
+        display: inline-block; /* Ensure the button is inline and doesn't expand */
+        text-align: center; /* Center the text within the button */
+        color: white; /* Ensure text color is visible */
+        cursor: pointer; /* Change cursor to pointer on hover */
+    }
+
+    body {
+        padding-top: 70px; /* Adjust padding for content below navbar */
+    }
+}
+</style>
 </head>
 {% if messages %}
     <div class="messages">
@@ -115,10 +167,7 @@
         {% endfor %}
     </div>
 {% endif %}
-
 <body>
-   
-    
 <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark">
     <a class="navbar-brand"  href="{% url 'index' %}">
@@ -158,9 +207,7 @@
         <li>No active clients found.</li>
     {% endfor %}
 </ul>
-
-
-      <!-- Display inactive clients -->
+<!-- Display inactive clients -->
       <h2>Inactive Clients</h2>
       <ul>
         {% for client in inactive_clients %}

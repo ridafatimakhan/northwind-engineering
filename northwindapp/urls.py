@@ -8,7 +8,7 @@ from django.conf import settings
 from django.conf.urls.static import static
 from .views import reactivate_client_view
 from .views import delete_client_view
-from .views import newsletter_signup, unsubscribe, latest_newsletter_signups, download_signups_pdf, signup_stats
+from .views import newsletter_signup, unsubscribe, latest_newsletter_signups, download_signups_pdf, signup_stats, unsubscribe_success, unsubscribe_page
 from .views import generate_pdf
 
 from .views import test_template
@@ -18,7 +18,9 @@ urlpatterns = [
     path('translate/', translate_text, name='translate_text'),
     path('contact/', views.contact_view, name='contact'),
     path('newsletter-signup/', newsletter_signup, name='newsletter_signup'),
-    path('unsubscribe/', unsubscribe, name='unsubscribe'),  # Unsubscribe URL
+    path('unsubscribe/submit', unsubscribe, name='unsubscribe'),  # Unsubscribe URL
+    path('unsubscribe/success/', unsubscribe_success, name='unsubscribe_success'),
+    path('unsubscribe/', unsubscribe_page, name='unsubscribe_page'),
     path('success/', TemplateView.as_view(template_name="northwindapp/success.html"), name='success'),  
     path('login/', views.login_view, name='login'),
     path('logout/', views.logout_view, name='logout'),

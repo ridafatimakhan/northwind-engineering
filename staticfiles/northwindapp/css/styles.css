@@ -25,6 +25,30 @@ body {
   background-color: var(--bs-body-bg);
   -webkit-text-size-adjust: 100%;
 }
+.btn-next {
+  color: white;
+  margin-left: 10%;
+  background-color: #000;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 3px;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px 20px; /* Adjust padding for better fit */
+  display: inline-block;
+  line-height: 26px; /* Adjust line-height to fit text properly */
+  border-color: #000000 !important;
+  width: auto; /* Allow width to adjust to content */
+  height: auto; /* Allow height to adjust to content */
+  white-space: nowrap; /* Prevent text from wrapping */
+}
+
+.btn-next:hover {
+  background-color: rgb(63, 120, 39) !important;
+  color: #ffffff;
+  border-color: rgb(63, 120, 39) !important;
+}
 
 .btn-primary {
   color: white;
@@ -62,6 +86,9 @@ body {
   display: inline-block;
   line-height: 38px;
   border-color: #000000 !important;
+  width:200px;
+  margin-left: 15%;
+
 }
 
 /* Hover styles for the "Back to Projects" link */
@@ -158,6 +185,7 @@ body {
 /* Container full width */
 .container-fluid {
   width: 100%;
+  max-width: 100%;
   padding: 0; /* Remove all padding to ensure full width */
   margin: 0; /* Remove all margins to ensure full width */
 }
@@ -875,9 +903,10 @@ body {
 
 /* team */
 
-#team{
+#team {
   margin-bottom: -7%;
 }
+
 /* Flip card container */
 .teams-container {
   display: flex;
@@ -895,29 +924,6 @@ body {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
   border-bottom: 4px solid rgb(63, 120, 39);
   cursor: pointer; /* Change cursor to pointer on hover */
-
-}
-/* Add flipped class */
-.flip-card-inner.flipped {
-  transform: rotateY(180deg);
-}
-/* LinkedIn Icon Cursor Style */
-.flip-card-front a {
-  cursor: pointer; /* Show pointer cursor on hover */
-  z-index: 2; /* Ensure the icon stays on top and clickable */
-  position: relative; /* Positioning to make sure it stays in place */
-}
-
-/* Adjusting the icon size */
-.flip-card-front .bi-linkedin {
-  font-size: 1.5rem;
-  color: #0077B5;
-  transition: color 0.3s ease;
-}
-
-/* Hover effect for the icon */
-.flip-card-front a:hover .bi-linkedin {
-  color: #005582; /* Darker shade on hover */
 }
 
 .flip-card-inner {
@@ -928,12 +934,13 @@ body {
   transform-style: preserve-3d;
 }
 
-/* Flip only when hovering over the image */
-.flip-card-front:hover img {
-  cursor: pointer; /* Indicate hoverability on image */
+/* Add flipped class */
+.flip-card-inner.flipped {
+  transform: rotateY(180deg);
 }
 
-.flip-card-front, .flip-card-back {
+.flip-card-front,
+.flip-card-back {
   position: absolute;
   width: 100%;
   height: 100%;
@@ -970,6 +977,33 @@ body {
   color: #777;
   text-align: center;
 }
+/* Hide LinkedIn icon on the flip card back */
+.flip-card-back a {
+  display: none; /* Hide LinkedIn button on the back side */
+}
+
+/* Make sure LinkedIn icon is visible on the front side */
+.flip-card-front a {
+  display: block;
+}
+
+/* LinkedIn Icon */
+.flip-card-front a {
+  cursor: pointer; /* Show pointer cursor on hover */
+  z-index: 2; /* Ensure the icon stays on top and clickable */
+  position: relative; /* Positioning to make sure it stays in place */
+}
+
+.flip-card-front .bi-linkedin {
+  font-size: 1.5rem;
+  color: #0077B5;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for the icon */
+.flip-card-front a:hover .bi-linkedin {
+  color: #005582; /* Darker shade on hover */
+}
 
 .flip-card-back {
   background: rgba(0, 0, 0, 0.8); 
@@ -982,13 +1016,21 @@ body {
   text-align: center;
   transform: rotateY(180deg);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  word-wrap: break-word; /* Break long words */
+  overflow: hidden; /* Hide overflowing text */
+  text-overflow: ellipsis; /* Add ellipsis for overflow */
 }
 
 .flip-card-back h5 {
   margin-bottom: 15px;
   font-size: 20px;
   font-weight: bold;
-  color: #ffffff; 
+  color: #ffffff;
+}
+
+.flip-card-back p {
+  margin: 0;
+  padding: 0 10px; /* Add some padding for better readability */
 }
 
 .flip-card-back ul {
@@ -1000,12 +1042,72 @@ body {
   font-size: 14px;
   margin: 5px 0;
 }
+.flip-card-back a {
+  -webkit-display: none; /* Safari */
+  -moz-display: none;    /* Firefox */
+  -ms-display: none;     /* Internet Explorer */
+  display: none;         /* Standard */
+}
+/* Simple CSS reset for display property */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+  
+  .flip-card-back a {
+    visibility: hidden !important; /* Hide LinkedIn button on the back side */
+  }
+@media (orientation: portrait) {
+  .flip-card-back a {
+    visibility: hidden !important; /* Hide LinkedIn button on the back side */
+  }
+}
+
+@media (orientation: landscape) {
+  .flip-card-back a {
+    visibility: hidden !important; /* Hide LinkedIn button on the back side */
+  }
+}
 
 /* Ensure responsiveness */
 @media (max-width: 768px) {
   .flip-card {
-      width: 200px;
-      height: 300px;
+    width: 200px;
+    height: 320px;
+  }
+
+  .flip-card-front h4, .flip-card-back h5 {
+    font-size: 16px;
+  }
+
+  .flip-card-front img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .flip-card-front p, .flip-card-back ul li {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .flip-card {
+    width: 180px;
+    height: 270px;
+  }
+
+  .flip-card-front h4, .flip-card-back h5 {
+    font-size: 14px;
+  }
+
+  .flip-card-front img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .flip-card-front p, .flip-card-back ul li {
+    font-size: 10px;
   }
 }
 
@@ -1078,7 +1180,30 @@ body {
   .prev-btn:hover, .next-btn:hover {
     color: rgb(63, 120, 39);
   }
-  
+/* Ensure responsiveness */  
+/* Media Query for smaller screens */
+@media screen and (max-width: 768px) {
+  .carousel-inner a {
+    min-width: 90px; /* Reduce the image size */
+  }
+
+  .carousel-inner a img {
+    height: 30%; /* Reduce the image height */
+  }
+
+  .prev-btn, .next-btn {
+    top: 75%; /* Center the buttons vertically */
+    font-size: 28px; /* Adjust the size of the buttons */
+  }
+
+  .prev-btn {
+    left: 10px; /* Align button closer to the left */
+  }
+
+  .next-btn {
+    right: 10px; /* Align button closer to the right */
+  }
+}
 
 
 /* Contact section */
@@ -1091,6 +1216,8 @@ body {
 }
 /* Box shadow for contact container */
 #contact.container {
+  width: 100%;
+  max-width: 100%;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Example box shadow */
   padding: 20px; /* Optional: Adjust padding to ensure content doesn't touch the edges */
   border-radius: 8px; /* Optional: Add border-radius for rounded corners */
@@ -1126,28 +1253,26 @@ body {
 }
 
 #contact .input-group textarea {
-  width: 50%;
+  width: 30%;
 }
 
 /* Button customization */
 .d-grid {
   display: flex !important;
   justify-content: center; /* Center align items horizontally */
-  padding-left: 35%; 
   }
 
 .d-grid button.send {
-  background-color: rgb(63, 120, 39);
+  background-color: rgb(0, 0, 0);
   color: white;
   border: none;
   border-radius: 5px;
-  padding: 8px 2px; 
+  padding: 8px 8px; 
   cursor: pointer;
   transition: background-color 0.3s;
-  width: 300px; 
   text-align: center;
-  margin-left: -10%;
-  width: 1200px;
+  width: 500px;
+ 
 }
 
 .d-grid button.send:hover {
@@ -1171,17 +1296,6 @@ body {
   font-size: 2.5rem; /* Adjust size as needed */
 
 }
-#subscribeText:hover,
-#subscribeText:focus {
-    text-decoration: underline;
-    cursor: pointer;
-}
-.bi-newspaper-custom {
-  font-size: 2.5rem; /* Adjust the size */
-  color: rgb(63, 120, 39); /* Green color */
-  margin-bottom: 10px; /* Space between icon and text */
-}
-
 /* Underline effect and cursor pointer on hover for contact links */
 #contact .contact-link {
   text-decoration: none; /* Remove default underline */
@@ -1202,6 +1316,9 @@ body {
 
   .d-grid button.send {
       max-width: 200px; /* Adjust button width for better readability */
+      margin: 0 auto;
+      align-items: center;
+      margin-left:-10%;
   }
 }
 /* Ensure the form and map columns stack correctly on smaller screens */
@@ -1210,6 +1327,7 @@ body {
       width: 100%; /* Full width on smaller screens */
       margin-bottom: 30px; /* Space between stacked columns */
   }
+
 }
 
 #map {
@@ -1841,6 +1959,7 @@ progress {
 /* Reset body margin */
 body {
   margin: 0;
+  overflow-x: hidden !important;
 }
 
 .container,
@@ -5320,9 +5439,6 @@ body {
   margin: 0;
   padding: 0;
   box-sizing: border-box; /* Include padding and borders in the element's total width and height */
-}
-body {
-  overflow-x: hidden !important; /* Prevent horizontal scrolling on the body */
 }
 
 
@@ -10720,10 +10836,6 @@ html {
   scroll-padding-top: calc(4.5rem - 1px);
 }
 
-body {
-  width: 100%;
-  height: 100%;
-}
 
 .text-white-75 {
   color: rgba(0, 0, 0, 0.75) !important;
@@ -10747,7 +10859,14 @@ body {
     scroll-behavior: smooth;
     position: fixed; /* Ensure it's relative for absolute positioning inside */
     width:100vw;
+    top: 0; /* Default top position */
+    padding-top: 70px; /* Adjust this value based on the height of your newsletter banner */
+    transition: padding-top 0.3s ease-in-out;
 
+}
+/* Optional: Add styles for when the navbar shrinks */
+.navbar-shrink {
+  padding-top: 50px; /* Adjust based on the reduced height */
 }
   #mainNav .navbar-brand img {
     height: 50px; /* Adjust logo height as needed */
@@ -10821,6 +10940,8 @@ body {
       background-color: #000000; /* Keep black background on desktop */
       scroll-behavior: smooth;
       height: 140px;
+      padding-top: 70px; /* Adjust this value based on the height of your newsletter banner */
+      transition: padding-top 0.3s ease-in-out;
     }
     #mainNav .navbar-nav .nav-link {
   color: #ffffff !important; /* Set nav link color to white on mobile */
@@ -10835,7 +10956,7 @@ body {
     box-shadow: none;
     background-color: #000000; /* Keep black background on desktop */
     scroll-behavior: smooth;
-    height: 130px;
+    height: 150px;
   }
   #mainNav .navbar-nav {
     text-align: center; /* Center-align items in navbar */
@@ -10875,6 +10996,16 @@ body {
     width: 100%; /* Full width on small screens */
     text-align-last: center; /* Center the selected option text */
   } 
+  .navbar-shrink {
+    padding-top: 50px; /* Adjust based on the reduced height */
+  }
+    #mainNav .navbar-brand img {
+      height: 35px; /* Adjust logo height as needed */
+      margin-right: 5px; /* Optional spacing between logo and text */
+      margin-top: 18px; 
+      padding-left:-15px !important;
+      margin-bottom: 0; 
+    }
 }
 /* Media query for tablets and iPad Pro */
 @media (min-width: 768px) and (max-width: 991px) {
@@ -10896,6 +11027,16 @@ body {
     width: 100%; /* Full width on small screens */
     text-align-last: center; /* Center the selected option text */
   } 
+  .navbar-shrink {
+    padding-top: 50px; /* Adjust based on the reduced height */
+  }
+    #mainNav .navbar-brand img {
+      height: 35px; /* Adjust logo height as needed */
+      margin-right: 5px; /* Optional spacing between logo and text */
+      margin-top: 18px; 
+      padding-left:-15px !important;
+      margin-bottom: 0; 
+    }
   
 }
 /* Adjust for small screens */
@@ -10957,6 +11098,17 @@ body {
     width: 20%; /* Full width on small screens */
     text-align-last: center; /* Center the selected option text */
   }
+  .navbar-shrink {
+    padding-top: 50px; /* Adjust based on the reduced height */
+  }
+    #mainNav .navbar-brand img {
+      height: 35px; /* Adjust logo height as needed */
+      margin-right: 5px; /* Optional spacing between logo and text */
+      margin-top: 18px; 
+      padding-left:-15px !important;
+      margin-bottom: 0; 
+
+    }
 }
 
 /* Masthead styles */
@@ -10970,18 +11122,21 @@ body {
 }
 
 .masthead h2 {
-  font-size: 40px;
+  font-size: 38px;
   font-weight: bolder;
   margin-bottom: 20px;
   color: #020415; /* Heading color */
   margin-top: -8%;
   text-align: left;
+  margin-left: 5%;
 }
 .masthead p {
   font-size: 18px;
   line-height: 1.6;
   color: #020415; /* Paragraph color */
   text-align: left;
+  margin-left: 5%;
+
 
 }
 .slideshow {
@@ -10999,19 +11154,11 @@ body {
 .slide.show {
   transform: translateX(0);
 }
-
-
-
-
-
-
-
-
 .masthead .container {
   position: relative;
   z-index: 1;
   width:100%;
-  /* margin-left: -10%; */
+  max-width: 100%;
 
 }
 
@@ -11024,12 +11171,14 @@ body {
 }
 
 .masthead h2 {
-  font-size: 40px;
+  font-size: 38px;
   font-weight: bolder;
   margin-bottom: 20px;
   color: #020415; /* Heading color */
   margin-top: -8%;
   text-align: left;
+  margin-left: 5%;
+
 }
 
 .masthead p {
@@ -11037,11 +11186,14 @@ body {
   line-height: 1.6;
   color: #020415; /* Paragraph color */
   text-align: left;
+  margin-left: 5%;
+
 
 }
 
 .masthead a.btn {
   margin-top: 20px;
+  margin-left: 5%;
   display: inline-flex;
   padding: 12px 30px; /* Increase padding for a wider button */
   background-color: #000000;

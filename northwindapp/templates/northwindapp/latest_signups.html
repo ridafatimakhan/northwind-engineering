@@ -16,6 +16,7 @@
             margin: 0;
             padding: 0;
         }
+        
         .navbar {
             background-color: black;
             color: #ffffff;
@@ -25,59 +26,120 @@
             top: 0;
             z-index: 1000;
             width: 100%;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
+        
         .navbar-brand {
             display: flex;
             align-items: center;
             text-decoration: none; /* Removes underline from the text link */
         }
+        
         .navbar-brand img {
             height: 50px;
         }
+        
         .navbar-title {
-            margin-left: 10px; /* Space between the logo and the text */
             font-size: 1.5rem;
             color: #ffffff;
-            margin-left: 30%;
             text-decoration: none; /* Removes underline from the text link */
+            flex-grow: 1;
+            text-align: center;
         }
         
-        @media (max-width: 767px) {
-            .navbar-title {
-                margin-left: 0;
-            }
-        }
         .btn {
             margin: 5px;
         }
+        
         .btn-primary {
             background-color: black;
             border: none;
+            padding: 5px 15px;
+            font-size: 14px;
         }
+        
         .btn-primary:hover {
             background-color: rgb(63, 120, 39);
         }
+        
         .btn-secondary {
             background-color: black;
             border: none;
+            padding: 5px 15px;
+            font-size: 14px;
         }
+        
         .btn-secondary:hover {
             background-color: rgb(63, 120, 39);
         }
+        
         #signupChart {
             width: 80% !important;
             height: 500px !important;
         }
+        
         .chart-container {
             display: flex;
             justify-content: center;
             align-items: center;
             margin-top: 20px;
         }
-        h2{
+        
+        h2 {
             font-size: 22px;
+            text-align: center;
         }
+        
+        /* Media Queries for Smaller Screens */
+        
+        /* Media Queries for Smaller Screens */
+@media (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        height: 150px; /* Increased height of navbar */
+        padding: 20px 10px;
+    }
+
+    .navbar-brand img {
+        height: 70px; /* Increased logo size */
+    }
+
+    .navbar-title {
+        margin-left: 0;
+        font-size: 1.5rem; /* Increased font size of the title */
+        margin-top: 15px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        font-size: 14px; /* Increased font size of the buttons */
+        padding: 12px; /* Increased padding for buttons */
+        margin: 10px 0; /* Increased margin between buttons */
+    }
+
+    #signupChart {
+        width: 100% !important;
+        height: 600px !important; /* Increased height of the chart */
+    }
+
+    .chart-container {
+        width: 100%;
+        flex-direction: column;
+        padding: 15px; /* Increased padding for the chart container */
+    }
+
+    h2 {
+        font-size: 20px; /* Slightly increased font size for headers */
+        margin-top: 25px;
+    }
+}
+
+        
        
     </style>
 </head>
