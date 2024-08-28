@@ -20,30 +20,39 @@ class CustomUserCreationForm(UserCreationForm):
     password1 = forms.CharField(
         label="Password",
         strip=False,
-        widget=forms.PasswordInput,
-        help_text="Your password must contain at least 8 characters."
+        widget=forms.PasswordInput(attrs={'placeholder': 'Enter the password'}),
+        help_text="Password must contain at least 8 characters, including a number and special character."
     )
 
     password2 = forms.CharField(
         label="Password confirmation",
-        widget=forms.PasswordInput,
+        widget=forms.PasswordInput(attrs={'placeholder': 'Confirm the password'}),
         strip=False,
         help_text="Enter the same password as before, for verification."
     )
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        # Set placeholders for other fields if needed
+        self.fields['email'].widget.attrs.update({'placeholder': 'Enter the email'})
+        self.fields['full_name'].widget.attrs.update({'placeholder': 'Enter the full name'})
+        self.fields['phone_number'].widget.attrs.update({'placeholder': 'Enter the phone number'})
+        self.fields['address'].widget.attrs.update({'placeholder': 'Enter the address'})
+        # Set an empty label for the ChoiceField to act as a placeholder
+        self.fields['user_type'].empty_label = 'Select user type'
 
     def clean_email(self):
         email = self.cleaned_data.get('email')
         if CustomUser.objects.filter(email=email).exists():
             raise forms.ValidationError("This email address is already taken.")
         return email
-    
+
     def save(self, commit=True):
         user = super().save(commit=False)
         user.set_password(self.cleaned_data["password1"])  # Set the hashed password
         if commit:
             user.save()
         return user
-    
     #reports form
 class ReportForm(forms.ModelForm):
     class Meta:

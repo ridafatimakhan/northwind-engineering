@@ -29,18 +29,22 @@ SECRET_KEY = 'django-insecure-ma3*5h6gz-s0=0!&_w%1=0-b8qo&o46xxoyg+@!+45+a$kb*^9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['129.151.207.180']
+ALLOWED_HOSTS = ['129.151.207.180', 'localhost','127.0.0.1']
 
 DEFAULT_FROM_EMAIL = "drew@northwindengineering.com"
 
 # settings.py
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = 'smtp.zoho.com'
+# EMAIL_HOST = 'smtp.zoho.com'
+EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
+# Use 465 for SSL
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'drew@northwindengineering.com'
-EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
+# EMAIL_HOST_USER = 'drew@northwindengineering.com'
+EMAIL_HOST_USER = 'ridafatima0302@gmail.com'
+# EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
+EMAIL_HOST_PASSWORD = 'ejqj ocxp wfxg vvlv'
 
 
 # Application definition
@@ -146,8 +150,7 @@ USE_TZ = True
 
 STATIC_URL =  '/static/'
 # Additional locations of static files
-STATICFILES_DIRS = [
-     os.path.join(BASE_DIR, 'northwindapp/static'), ]
+
 # List of finder classes that know how to find static files in various locations.
 STATICFILES_FINDERS = [
     'django.contrib.staticfiles.finders.FileSystemFinder',
@@ -155,8 +158,7 @@ STATICFILES_FINDERS = [
 ]
 
 # Location where `collectstatic` will copy static files for deployment
-STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')  
-
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.0/ref/settings/#default-auto-field
 
@@ -211,4 +213,9 @@ LOGGING = {
 }
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+#SECURE_SSL_REDIRECT = True
+#SESSION_COOKIE_SECURE = True
+#CSRF_COOKIE_SECURE = True
+#SECURE_HSTS_SECONDS = 31536000  # 1 year
 

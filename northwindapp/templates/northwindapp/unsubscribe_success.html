@@ -1,9 +1,12 @@
 <!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unsubscribe Success</title>
+    <!-- Favicon -->
+    <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
+    <title>Unsubscribed</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -11,12 +14,17 @@
             padding: 50px;
         }
         h1 {
-            color: #28a745;
+            margin-top:150px;
+            color: black;
+            font-size: 28px;
+        }
+        p{
+            font-size: 18px;
         }
     </style>
 </head>
 <body>
-    <h1>You have been unsubscribed successfully!</h1>
+    <h1>You have been unsubscribed!</h1>
     <p>We are sorry to see you go. If you change your mind, you can always re-subscribe.</p>
 </body>
 </html>

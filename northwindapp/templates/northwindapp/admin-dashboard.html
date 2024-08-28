@@ -192,7 +192,7 @@
   
     <form method="post" action="{% url 'create-client' %}">
         {% csrf_token %}
-        {{ form.as_p }}
+        {{ report_form.as_p }}
         <button class="create-client" type="submit">Create Client</button>
     </form>
 

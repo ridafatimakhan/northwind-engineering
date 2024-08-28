@@ -45,6 +45,7 @@ from django.conf import settings
 from django.templatetags.static import static  # Import the static function
 from .models import UnsubscribeReason
 from django.views.decorators.http import require_POST
+from urllib.parse import quote
 
 # Create your views here.
 
@@ -118,6 +119,7 @@ def client_detail_view(request, client_id):
     }
     return render(request, 'northwindapp/client-detail.html', context)
 
+
 #edit report view
 @login_required
 @user_passes_test(lambda u: u.is_staff)
@@ -130,7 +132,13 @@ def edit_report_view(request, report_id):
             return redirect('client-detail', client_id=report.client.pk)
     else:
         form = ReportForm(instance=report)
-    return render(request, 'northwindapp/edit-report.html', {'form': form, 'report': report})
+    
+    context = {
+        'form': form,
+        'report': report,
+    }
+    return render(request, 'northwindapp/edit-report.html', context)
+
 
 #download report view
 @login_required
@@ -190,17 +198,19 @@ def create_client_view(request):
         if form.is_valid():
             # Save the new user
             user = form.save()
-            
+             # Prepare the from email with the name and settings email
+            from_email = f'Northwind Engineering OÜ <{settings.EMAIL_HOST_USER}>'
+
             # Send email notification
             send_mail(
                 'Welcome to Northwind Engineering OÜ!',
                 f'Dear {user.full_name},\n\n'
-                f'Thank you for registering with us. Your account has been created successfully.\n\n'
+                f'Your account at www.northwindengineering.com has been created. To access your account, visit our website and click ‘Login’ on the top right corner of the page. All project reports and other deliverables will be located here.\n\n'
                 f'Your credentials are as follows:\n'
                 f'Email: {user.email}\n'
                 f'Password: {form.cleaned_data.get("password1")}\n\n'
                 f'Best regards,\nNorthwind Engineering OÜ',
-                'drew@northwindengineering.com',  # Replace with your 'from' email
+                from_email, 
                 [user.email],
                 fail_silently=False,
             )
@@ -293,7 +303,7 @@ def contact_view(request):
             email_message = f"Name: {name}\nEmail: {email}\nPhone: {phone}\nMessage:\n{message}"
             
             # Send the email
-            send_mail(subject, email_message, email, ['drew@northwindengineering.com'])
+            send_mail(subject, email_message, email, ['ridafatima0302@gmail.com'])
             
             return redirect('success')  # Redirect to a success page or render a success template
     else:
@@ -331,49 +341,81 @@ def newsletter_signup(request):
         form = NewsletterForm(request.POST)
         if form.is_valid():
             signup = form.save()
-
             name = signup.name
             email = signup.email
 
-            subject = 'Welcome to Northwind Engineering'
-            unsubscribe_url = request.build_absolute_uri(reverse('unsubscribe'))
-            logo_url = request.build_absolute_uri(static('northwindapp/assets/logos/northwindEngineeringLogo.jpg'))  # Correctly build the logo URL
+            # URL-encode the email address
+            encoded_email = quote(email)
+            unsubscribe_url = request.build_absolute_uri(reverse('unsubscribe_page')) + f"?email={encoded_email}"
+
+            subject = 'Northwind Engineering Newsletter'
             message = f"""
                 <html>
                 <body>
                     <p>Dear {name},</p>
-                    <p>Thank you for joining the Northwind Engineering newsletter! We are excited to have you on board.</p>
+                    <p>Thank you for joining the Northwind Engineering newsletter! You will hear from us every few months about interesting developments, tips and tricks about wind turbine design and modeling, industry news, and our exciting projects.</p>
                     <p>If you ever wish to unsubscribe, please click the button below:</p>
                     <p><a href="{unsubscribe_url}" style="display:inline-block; padding:10px 20px; background-color:#f44336; color:#ffffff; text-decoration:none; border-radius:5px;">Unsubscribe</a></p>
-                    <p>Best regards,<br>The Northwind Engineering OÜ</p>
-                    <br>
-                    <img src="{logo_url}" alt="Northwind Engineering Logo" style="width:200px; height:auto;">
+                    <p>Best regards,<br>Northwind Engineering OÜ</p>
                 </body>
                 </html>
             """
 
-            from_email = settings.EMAIL_HOST_USER
+            from_email = f'Northwind Engineering <{settings.EMAIL_HOST_USER}>'
             to_email = email
 
             try:
                 send_mail(subject, "", from_email, [to_email], html_message=message)
-                email_sent = True
-            except Exception as e:
-                email_sent = False
-                error_message = str(e)
-
-            if email_sent:
                 return JsonResponse({'status': 'success', 'message': 'Thank you for subscribing!'})
-            else:
-                return JsonResponse({'status': 'error', 'message': f'Error sending email: {error_message}'})
+            except Exception as e:
+                return JsonResponse({'status': 'error', 'message': f'Error sending email: {str(e)}'})
         else:
             return JsonResponse({'status': 'error', 'message': 'Invalid form submission.'})
 
     return redirect('home')
 
+def add_newsletter_signup(request):
+    if request.method == 'POST':
+        name = request.POST.get('name')
+        email = request.POST.get('email')
+        company = request.POST.get('company')
+        
+        if name and email and company:
+            NewsletterSignup.objects.create(name=name, email=email, company=company)
+            messages.success(request, 'New signup added!')
+        else:
+            messages.error(request, 'Please fill out all fields.')
+    
+    return redirect('latest-newsletter-signups')
+
+@require_POST
+def delete_newsletter_signup(request):
+    signup_id = request.POST.get('signup_id')
+    if signup_id:
+        count, _ = NewsletterSignup.objects.filter(id=signup_id).delete()
+        if count:
+            messages.success(request, 'Signup deleted successfully.')
+        else:
+            messages.error(request, 'Signup not found.')
+    else:
+        messages.error(request, 'No signup ID provided.')
+    return redirect('latest-newsletter-signups')
+
+def delete_unsubscribe_reason(request, id):
+    reason = get_object_or_404(UnsubscribeReason, id=id)
+    
+    if request.method == 'POST':
+        reason.delete()
+        messages.success(request, 'Unsubscribe reason deleted successfully.')
+    else:
+        messages.error(request, 'Failed to delete unsubscribe reason.')
+    
+    return redirect('latest-newsletter-signups')
+
 def latest_newsletter_signups(request):
     # Query to get the last 10 signups
     signups = NewsletterSignup.objects.all().order_by('-id')[:10]
+    unsubscribe_reasons = UnsubscribeReason.objects.all().order_by('-id')[:10]
 
     # Calculate statistics
     now = timezone.now()
@@ -394,7 +436,11 @@ def latest_newsletter_signups(request):
         'today': NewsletterSignup.objects.filter(created_at__range=(today_start, today_end)).count(),
     }
 
-    return render(request, 'northwindapp/latest_signups.html', {'signups': signups, 'stats': stats})
+    return render(request, 'northwindapp/latest_signups.html', {
+        'signups': signups,
+        'stats': stats,
+        'unsubscribe_reasons': unsubscribe_reasons
+    })
 
 def download_signups_pdf(request):
     signups = NewsletterSignup.objects.all().order_by('-id')
@@ -451,39 +497,36 @@ def signup_stats(request):
 
     return JsonResponse({'labels': labels, 'counts': counts})
 
-@require_POST
-def unsubscribe(request):
-    email = request.POST.get('email')
-    reason = request.POST.get('reason', '')
-
-    if not email:
-        return HttpResponseBadRequest('Email is required.')
-
-    try:
-        # Remove the email from the NewsletterSignup model
-        deleted_count, _ = NewsletterSignup.objects.filter(email=email).delete()
-
-        if deleted_count == 0:
-            return HttpResponseBadRequest('Email not found.')
-
-        # Save the reason for unsubscribing
-        UnsubscribeReason.objects.create(email=email, reason=reason)
-
-        # Redirect to a success page or show a success message
-        return redirect('unsubscribe_success')
-
-    except Exception as e:
-        return HttpResponseBadRequest(f'An error occurred: {str(e)}')
-
 def unsubscribe_page(request):
-    # Render the unsubscribe form page
-    return render(request, 'northwindapp/unsubscribe.html')
+    email = request.GET.get('email', '')
+    return render(request, 'northwindapp/unsubscribe.html', {'email': email})
+
 
 def unsubscribe_success(request):
     return render(request, 'northwindapp/unsubscribe_success.html')
 
+@require_POST
+def unsubscribe_post(request):
+    email = request.POST.get('email')
+    reason = request.POST.get('reason', '')
 
+    if not email:
+        messages.error(request, 'Email is required.')
+        return redirect('unsubscribe_page')
 
+    try:
+        deleted_count, _ = NewsletterSignup.objects.filter(email=email).delete()
+        if deleted_count == 0:
+            messages.error(request, 'Email not found.')
+            return redirect('unsubscribe_page')
+
+        UnsubscribeReason.objects.create(email=email, reason=reason)
+        return redirect('unsubscribe_success')
+
+    except Exception as e:
+        messages.error(request, f'An error occurred: {str(e)}')
+        return redirect('unsubscribe_page')
+    
 def generate_pdf(request):
     # Retrieve all unsubscribe reasons from the database
     unsubscribe_reasons = UnsubscribeReason.objects.all()
@@ -504,5 +547,29 @@ def generate_pdf(request):
     
     return response
 
-def test_template(request):
-    return render(request, 'northwindapp/test_template.html')
+def sample_report_view(request, report_id):
+    # Define the mapping between report IDs and file names
+    report_files = {
+        'power_curves': 'sample_report_1.pdf',
+        'extreme_loads': 'extreme_loads.pdf',
+        'fatigue_loads': 'fatigue_loads.pdf',
+    }
+
+    # Get the file name from the mapping
+    file_name = report_files.get(report_id)
+
+    if not file_name:
+        return HttpResponse(status=404)  # File not found
+
+    # Construct the full path to the report
+    report_path = os.path.join(settings.MEDIA_ROOT, 'reports', file_name)
+
+    # Check if the file exists
+    if not os.path.exists(report_path):
+        return HttpResponse(status=404)
+
+    # Serve the file
+    with open(report_path, 'rb') as report_file:
+        response = HttpResponse(report_file.read(), content_type='application/pdf')
+        response['Content-Disposition'] = f'attachment; filename="{file_name}"'
+        return response

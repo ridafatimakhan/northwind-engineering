@@ -8,26 +8,29 @@ from django.conf import settings
 from django.conf.urls.static import static
 from .views import reactivate_client_view
 from .views import delete_client_view
-from .views import newsletter_signup, unsubscribe, latest_newsletter_signups, download_signups_pdf, signup_stats, unsubscribe_success, unsubscribe_page
+from .views import newsletter_signup, unsubscribe_post, latest_newsletter_signups, download_signups_pdf, signup_stats, unsubscribe_success, unsubscribe_page
 from .views import generate_pdf
+from .views import delete_unsubscribe_reason
 
-from .views import test_template
 
 urlpatterns = [
     path('', views.index, name='index'),  # Map root URL to index view
     path('translate/', translate_text, name='translate_text'),
     path('contact/', views.contact_view, name='contact'),
     path('newsletter-signup/', newsletter_signup, name='newsletter_signup'),
-    path('unsubscribe/submit', unsubscribe, name='unsubscribe'),  # Unsubscribe URL
-    path('unsubscribe/success/', unsubscribe_success, name='unsubscribe_success'),
     path('unsubscribe/', unsubscribe_page, name='unsubscribe_page'),
+    path('unsubscribe/submit/', unsubscribe_post, name='unsubscribe_post'),
+    path('unsubscribe/success/', unsubscribe_success, name='unsubscribe_success'),
     path('success/', TemplateView.as_view(template_name="northwindapp/success.html"), name='success'),  
     path('login/', views.login_view, name='login'),
     path('logout/', views.logout_view, name='logout'),
     path('admin-dashboard/', views.admin_dashboard, name='admin-dashboard'),
     path('latest-signups/', latest_newsletter_signups, name='latest-newsletter-signups'),
+    path('add_newsletter_signup/', views.add_newsletter_signup, name='add_newsletter_signup'),
+    path('delete_newsletter_signup/', views.delete_newsletter_signup, name='delete_newsletter_signup'),
     path('download-signups-pdf/', download_signups_pdf, name='download_signups_pdf'),
     path('api/newsletter_signups/', signup_stats, name='signup_stats'),
+    path('delete/<int:id>/', delete_unsubscribe_reason, name='delete_unsubscribe_reason'),
     path('generate-pdf/', generate_pdf, name='generate_pdf'),
     path('user-dashboard/', views.user_dashboard, name='user-dashboard'),
     path('password/change/', auth_views.PasswordChangeView.as_view(template_name='northwindapp/password-change.html', success_url='/password/change/done/'), name='password-change'),
@@ -43,11 +46,10 @@ urlpatterns = [
     path('client/<int:client_id>/deactivate/', views.deactivate_client_view, name='deactivate-client'),
     path('reactivate-client/<int:client_id>/', reactivate_client_view, name='reactivate-client'),
     path('client/delete/<int:client_id>/', delete_client_view, name='delete-client'),
-     path('test-template/', test_template, name='test_template'),
     path('reset/<uidb64>/<token>/', auth_views.PasswordResetConfirmView.as_view(
         template_name='northwindapp/password-reset-confirm.html',
         success_url=reverse_lazy('password-reset-complete')
     ), name='password-resetc-onfirm'),
-
+ path('report/<str:report_id>/', views.sample_report_view, name='sample_report_view'),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 

@@ -83,7 +83,14 @@
 <body>
     <div class="container">
         <h2>Unsubscribe from Newsletter</h2>
-        <form method="POST" action="{% url 'unsubscribe' %}">
+        {% if messages %}
+            <div class="message {% if messages.tags == 'error' %}error{% endif %}">
+                {% for message in messages %}
+                    {{ message }}
+                {% endfor %}
+            </div>
+        {% endif %}
+        <form method="POST" action="{% url 'unsubscribe_post' %}">
             {% csrf_token %}
             <div class="form-group">
                 <label for="email">Email:</label>
@@ -95,7 +102,6 @@
             </div>
             <button type="submit">Unsubscribe</button>
         </form>
-        
     </div>
 </body>
 </html>

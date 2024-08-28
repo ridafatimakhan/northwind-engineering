@@ -3,8 +3,6 @@
 <head>
     <!-- Load static files -->
     {% load static %}   
-    <script src="{% static 'northwindapp/js/main.js' %}"></script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cookie Consent</title>
@@ -16,7 +14,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    padding: 20px;
+    padding: 40px;
     text-align: center;
     z-index: 1000;
     display: flex;
@@ -52,7 +50,8 @@
     border: none;
     border-radius: 3px;
     width: 100px;
-    font-size: 18px;
+    font-size: 12px;
+    margin-top: 0;
 }
 
 #close-banner {
@@ -68,8 +67,8 @@
 
 .button-container {
     display: flex;
-    margin-top: 3px;
-    margin-bottom: 3px;
+    margin-top:0 !important;
+    margin-bottom:2px;
 }
 
 #cookie-consent-banner button:hover,
@@ -79,7 +78,7 @@
 
 /* Specific styles for privacy policy banner */
 .policy-container {
-    max-width: 900px;
+    max-width: 950px;
     width: 100%;
     background: rgba(0, 0, 0, 0.6);
     border: 1px solid #ccc;
@@ -89,8 +88,19 @@
     margin-bottom: 20px;
     text-align: left; /* Align text inside the container */
     height: auto;
+    position: relative; /* Needed for absolute positioning of the button */
+    display: flex; /* Enable flexbox layout */
+    flex-direction: column; /* Default column direction */
 }
-
+/* New header styles */
+.policy-header {
+    display: flex; /* Enable flexbox layout for header */
+    align-items: center; /* Vertically center items */
+    justify-content: space-between; /* Space out items */
+    margin-bottom: 20px; /* Space below the header */
+    margin: 0 auto;
+    flex: 1; /* Allow heading to take available space */
+}
 .policy-container h2 {
     margin-top: 0;
     color: rgb(63, 120, 39);
@@ -128,12 +138,10 @@
 }
 
 #close-privacy-policy {
-    position: absolute;
-    top: 10px;
-    right: 20px;
+    
     background: transparent;
     border: none;
-    font-size: 18px;
+    font-size: 12px;
     cursor: pointer;
     color: rgb(63, 120, 39);
 }
@@ -260,8 +268,11 @@
     <!-- Privacy Policy Banner -->
     <div id="privacy-policy-banner">
         <div class="policy-container">
+            <!-- New header container -->
+        <div class="policy-header">
             <button id="close-privacy-policy" onclick="hidePrivacyPolicyBanner()">×</button>
             <h2> Welcome to Northwind Engineering Policy!</h2>
+        </div>
             <p>We collect essential and analytics cookies which helps in understanding how users interact with the website.</p>
             <h2>How We Use Your Information</h2>
             <p>The information we collect is used for various purposes, such as improving our website and services. Sending periodic emails and updates to subscribers who have joined our newsletter or contacted us through the contact form. Analyzing user behavior to enhance user experience.</p>

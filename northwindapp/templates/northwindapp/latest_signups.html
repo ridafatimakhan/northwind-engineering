@@ -8,6 +8,7 @@
      <!-- Favicon -->
      <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         body {
@@ -16,7 +17,7 @@
             margin: 0;
             padding: 0;
         }
-        
+
         .navbar {
             background-color: black;
             color: #ffffff;
@@ -92,9 +93,7 @@
             font-size: 22px;
             text-align: center;
         }
-        
-        /* Media Queries for Smaller Screens */
-        
+                
         /* Media Queries for Smaller Screens */
 @media (max-width: 767px) {
     .navbar {
@@ -138,9 +137,110 @@
         margin-top: 25px;
     }
 }
+    /* Styles for messages */
+.alert {
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+    position: relative;
+    width: 900px; /* Set the width */
+    margin: 0 auto; /* Center align the alert */
+}
 
-        
-       
+/* Specific styling for info messages with light green background */
+.alert-info {
+    background-color: transparent; /* Light green background */
+    border-color: #c3e6cb; /* Slightly darker green border */
+    color: #155724; /* Darker green text color */
+}
+
+/* Additional styling to ensure the messages are visible */
+.alert.alert-{{ message.tags }} {
+    width: 700px; /* Ensure width is applied */
+    text-align: center; /* Center text */
+}
+
+    /* Table Styles */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top:0;
+        overflow-x: auto;
+    }
+
+    th, td {
+        border: 1px solid #dee2e6;
+        padding: 10px;
+        text-align: left;
+    }
+
+    th {
+        background-color: black;
+        color: white;
+        font-weight: bold;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+
+    thead {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    /* Scrollbar Styles */
+    .table-container {
+        max-height: 400px; /* Adjust as needed */
+        overflow-y: auto;
+        margin-top: 5px;
+        border: 1px solid #dee2e6;
+        border-radius: 5px;
+    }
+
+    /* General container styling for the filter row */
+.row {
+    display: flex;
+    justify-content: center; /* Center the filter on the page */
+    margin-top: 10px; /* Add some space above the filter */
+}
+
+/* Styling for the filter container (col-md-3) */
+.col-md-3 {
+    display: flex;
+    justify-content: center; /* Center the dropdown inside its column */
+    align-items: center;
+}
+
+#filter {
+    width: 60%; /* Make the dropdown fill the container */
+    padding: 10px; /* Add padding inside the dropdown */
+    border-radius: 5px; /* Rounded corners */
+    border: 1px solid #ccc; /* Light gray border */
+    font-size: 16px; /* Increase font size */
+    color: #333; /* Darker text color for better readability */
+    background-color: #f8f9fa; /* Light background color */
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for a 3D effect */
+    appearance: none; /* Remove default arrow */
+    -webkit-appearance: none; /* Remove default arrow on Safari */
+}
+
+/* Hover and focus states for the select dropdown */
+#filter:hover, #filter:focus {
+    border-color: #63a227; /* Green border on hover/focus */
+    box-shadow: 0px 2px 5px rgba(99, 162, 39, 0.4); /* Greenish shadow on hover/focus */
+    outline: none; /* Remove the default outline */
+}
+
+
+/* Styling for the dropdown options */
+#filter option {
+    padding: 10px; /* Add padding inside options */
+    background-color: #fff; /* White background for options */
+    color: #333; /* Dark text for options */
+}
+
     </style>
 </head>
 <body>
@@ -155,13 +255,20 @@
     </span>
     <a href="{% url 'admin-dashboard' %}" class="btn btn-secondary ms-auto">Back to Dashboard</a>
 </nav>
-
-
-<br><br>
+{% if messages %}
+    <div class="alert alert-info">
+        {% for message in messages %}
+            <div class="alert alert-{{ message.tags }}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+<br>
 <div class="container">
     <div class="row">
         <div class="col-md-12">
-            <h2>Newsletter Signups</h2>
+            <h2>Signups Plot</h2>
         </div>
     </div>
 
@@ -174,8 +281,9 @@
                 <option value="six_months">Last 6 Months</option>
                 <option value="three_months">Last 3 Months</option>
                 <option value="last_month">Last Month</option>
-                <option value="today">Today</option>
                 <option value="current_month">Current Month</option>
+                <option value="today">Today</option>
+               
             </select>
         </div>
     </div>
@@ -184,16 +292,109 @@
     <div class="chart-container">
         <canvas id="signupChart"></canvas>
     </div>
-    <!-- Buttons -->
-    <div class="row">
-        <div class="col-md-12">
-            <a href="{% url 'download_signups_pdf' %}" class="btn btn-primary">Newsletter Signups</a>
-        </div>
-        <div class="col-md-12">
-            <a href="{% url 'generate_pdf' %}" class="btn btn-primary">Unsubscribe Reasons</a>
-        </div>   
-    </div>
+    <br>
 
+    <!-- Add Signup Form -->
+<h2>Add New Signup</h2>
+<form method="POST" action="{% url 'add_newsletter_signup' %}">
+    {% csrf_token %}
+    <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" name="name" required>
+    </div>
+    <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+    </div>
+    <div class="mb-3">
+        <label for="company" class="form-label">Company</label>
+        <input type="text" class="form-control" id="company" name="company" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Add Signup</button>
+</form>
+
+    <!-- Newsletter Signups Section -->
+<h2>Newsletter Signups</h2>
+<div class="row">
+    <div class="col-md-12 text-end">
+        <a href="{% url 'download_signups_pdf' %}" class="btn btn-primary" aria-label="Download">
+            <i class="fas fa-download"></i>
+        </a>
+    </div>
+</div>
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Signup Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for signup in signups %}
+            <tr>
+                <td data-label="Name">{{ signup.name }}</td>
+                <td data-label="Email">{{ signup.email }}</td>
+                <td data-label="Company">{{ signup.company }}</td>
+                <td data-label="Signup Date">{{ signup.created_at|date:"F j, Y, g:i a" }}</td>
+                <td data-label="Actions">
+                    <form action="{% url 'delete_newsletter_signup' %}" method="post" style="display:inline;">
+                        {% csrf_token %}
+                        <input type="hidden" name="signup_id" value="{{ signup.id }}">
+                        <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this signup?');">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<br>
+<br>
+    <!-- Unsubscribe Reasons Section -->
+<h2>Unsubscribe Reasons</h2>
+<div class="col-md-12 d-flex justify-content-end">
+  <a href="{% url 'generate_pdf' %}" class="btn btn-primary" aria-label="Download Unsubscribe Reasons">
+      <i class="fas fa-download"></i>
+  </a>
+</div>
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Reason</th>
+                <th>Date</th>
+                <th>Action</th> <!-- New header for Action column -->
+            </tr>
+        </thead>
+        <tbody>
+            {% for reason in unsubscribe_reasons %}
+            <tr>
+                <td data-label="Email">{{ reason.email }}</td>
+                <td data-label="Reason">{{ reason.reason }}</td>
+                <td data-label="Date">{{ reason.date|date:"F j, Y, g:i a" }}</td>
+                <td data-label="Action">
+                    <!-- Action button with confirmation -->
+                    <form action="{% url 'delete_unsubscribe_reason' reason.id %}" method="post" style="display:inline;">
+                        {% csrf_token %}
+                        <button type="submit" class="btn btn-danger btn-sm" aria-label="Delete" onclick="return confirm('Are you sure you want to delete this entry?');">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<br><br>
 <!-- Script to handle filter changes and update chart -->
 <script>
     // Initialize Chart.js line chart
@@ -205,8 +406,8 @@ var signupChart = new Chart(ctx, {
         datasets: [{
             label: 'Number of Signups',
             data: [],  // This will be populated dynamically
-            backgroundColor: 'rgba(54, 162, 235, 0.2)',
-            borderColor: 'rgba(54, 162, 235, 1)',
+            backgroundColor: 'rgb(155, 195, 138) ',
+            borderColor: 'rgb(63, 120, 39)',
             borderWidth: 2,
             fill: false, // Fill the area under the line
             spanGaps: true // Allows line to break where there are gaps in data
@@ -215,27 +416,55 @@ var signupChart = new Chart(ctx, {
     options: {
         scales: {
             x: {
+                grid: {
+                    color: '#d3d3d3',  // Color of the x-axis grid lines
+                    borderColor: '#d3d3d3',  // Color of the x-axis border line
+                    borderWidth: 0  // Thickness of the x-axis border line
+                },
                 title: {
                     display: true,
-                    text: 'Time Period'  // X-axis label
+                    text: 'Time Period',  // X-axis label
+                    color: 'black',
+                    font: {
+                        weight: 100,
+                        size: 14  // Font size for x-axis title
+                    }
                 },
                 ticks: {
-                    autoSkip: false // Show all x-axis labels
+                    autoSkip: false,// Show all x-axis labels
+                    color: 'black',
+                    font: {
+                        weight: '90'
+                    }
                 }
             },
             y: {
+                grid: {
+                    color: '#d3d3d3',  // Color of the y-axis grid lines
+                    borderColor: '#d3d3d3',  // Color of the y-axis border line
+                    borderWidth: 1  // Thickness of the y-axis border line
+                },
                 title: {
                     display: true,
-                    text: 'Number of Signups' // Y-axis label
+                    text: 'Number of Signups',// Y-axis label
+                    color: 'black',
+                    font: {
+                        weight: 100,
+                        size: 14  // Font size for x-axis title
+                    }
                 },
                 ticks: {
-                    stepSize: 10 // Set the gap between y-axis labels
+                    stepSize: 10, // Set the gap between y-axis labels
+                    color: 'black',
+                    font: {
+                        weight: '90'
+                    }
                 }
             }
         },
         elements: {
-            line: {
-                tension: 0 // Set to 0 to disable Bezier curve
+            bar: {
+                borderWidth: 2 // Customize bar border width if needed
             }
         }
     }

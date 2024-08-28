@@ -54,6 +54,42 @@ form {
     border-radius: 4px;
 }
 
+/* Apply same width to phone number input as other inputs */
+.form-group input[type="tel"] {
+    width: 100%; /* Make the input field take up the full width of the form-group */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding-left: 2.5em; /* Make space for the flag */
+}
+
+/* Ensure intl-tel-input plugin doesn't override the styles */
+.iti {
+    width: 100% !important; /* Force the international telephone input to use full width */
+    position: relative;/* Ensure positioning context for the flag container */
+
+}
+
+.iti__flag-container {
+   
+    margin-top: 4%;
+    left: 10px; /* Adjust this value to control the position of the flag */
+    transform: translateY(-50%); /* Center the flag vertically */
+    z-index: 1; /* Ensure flag is on top of input */
+    height: auto;
+}
+
+.iti__selected-dial-code {
+    padding-left: 2.5em; /* Align with the space provided for the flag */
+  
+}
+
+/* Ensure the label is not obscured */
+.form-group label {
+    position: relative; /* Ensure label doesn't interfere with the flag */
+}
+
+
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
     border-color: rgb(63, 120, 39);
     outline: none;

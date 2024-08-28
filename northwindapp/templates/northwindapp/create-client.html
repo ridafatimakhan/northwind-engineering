@@ -12,6 +12,10 @@
     <link href="{% static 'northwindapp/css/create_client_styles.css' %}" rel="stylesheet" />
     <!-- Favicon -->
     <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.min.js"></script>
 
 </head>
 <body>
@@ -39,54 +43,120 @@
             <div class="form-group">
                 {{ form.email.label_tag }}
                 {{ form.email }}
-                {{ form.email.errors }}
+                {% if form.email.errors %}
+                    <div class="text-danger custom-help-text">
+                        {% for error in form.email.errors %}
+                            <p><em>{{ error }}</em></p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
             
             <!-- Full name -->
             <div class="form-group">
                 {{ form.full_name.label_tag }}
                 {{ form.full_name }}
-                {{ form.full_name.errors }}
+                {% if form.full_name.errors %}
+                    <div class="text-danger">
+                        {% for error in form.full_name.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
             
             <!-- Phone number -->
             <div class="form-group">
-                {{ form.phone_number.label_tag }}
-                {{ form.phone_number }}
-                {{ form.phone_number.errors }}
+                <label for="phone_number">Phone Number</label>
+                <input type="tel" id="phone_number" name="phone_number" class="form-control" placeholder="Enter your phone number">
+                {% if form.phone_number.errors %}
+            <div class="text-danger">
+                {% for error in form.phone_number.errors %}
+                    <p>{{ error }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
             </div>
             
             <!-- Address -->
             <div class="form-group">
                 {{ form.address.label_tag }}
                 {{ form.address }}
-                {{ form.address.errors }}
+                {% if form.address.errors %}
+                    <div class="text-danger">
+                        {% for error in form.address.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
             
             <!-- User type -->
             <div class="form-group">
                 {{ form.user_type.label_tag }}
                 {{ form.user_type }}
-                {{ form.user_type.errors }}
+                {% if form.user_type.errors %}
+                    <div class="text-danger">
+                        {% for error in form.user_type.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
-            
+        
             <!-- Password -->
             <div class="form-group">
                 {{ form.password1.label_tag }}
                 {{ form.password1 }}
-                <p>{{ form.password1.help_text }}</p>
-                {{ form.password1.errors }}
+                <small class="form-text text-muted custom-help-text"><em>{{ form.password1.help_text }}</em></small>
+                {% if form.password1.errors %}
+                    <div class="text-danger">
+                        {% for error in form.password1.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
-            
+        
             <!-- Password confirmation -->
             <div class="form-group">
                 {{ form.password2.label_tag }}
                 {{ form.password2 }}
-                {{ form.password2.errors }}
+                <small class="form-text text-muted custom-help-text"><em>{{ form.password2.help_text }}</em></small>
+                {% if form.password2.errors %}
+                    <div class="text-danger">
+                        {% for error in form.password2.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
             </div>
-            
+        
             <button type="submit" class="btn btn-submit">Create Client</button>
         </form>
+        
     </div>
 </body>
+<style>
+    .custom-help-text {
+        color: #6c757d; /* Bootstrap's default muted text color */
+        font-size: 0.9rem; /* Slightly smaller font size */
+        font-style: italic; /* Optional: Italicize the text */
+        margin-top: 5px; /* Adds some spacing above the help text */
+    }
+    
+</style>
+<script>
+    // Initialize the intl-tel-input plugin
+    document.addEventListener('DOMContentLoaded', function() {
+        var input = document.querySelector("#phone_number");
+        window.intlTelInput(input, {
+            separateDialCode: true,
+            preferredCountries: ['ca','us', 'gb', 'ee'], // Optional: Set default preferred countries
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.min.js" // Optional: For formatting and validation
+        });
+            // Ensure the plugin's flag dropdown aligns with the input field
+   // input.parentElement.style.position = 'relative';
+    });
+</script>
 </html>
