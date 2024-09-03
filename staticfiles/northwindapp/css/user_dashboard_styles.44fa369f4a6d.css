@@ -1,0 +1,146 @@
+/* General Styles */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:rgb(231, 232, 227);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    margin: 0 auto;
+    background-color: #c7dabb;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height:auto;
+    width: 1200px;
+    padding-bottom: 15px;
+    min-height: 500px; /* Minimum height */
+}
+
+
+/* Headings */
+h1 {
+    color: black; /* Primary color */
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+}
+/* Navbar Styles */
+.navbar {
+    margin-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: black; /* Black background for the navbar */
+}
+.nav-item{
+    background-color: black;
+}
+.navbarDropdown {
+    background-color: black; /* Black background for the dropdown button */
+    color: white; /* White text color for better contrast */
+}
+.navbarDropdown:hover {
+    
+    color: white; /* White text color for better contrast */
+}
+h2 {
+    color: rgb(0, 0, 0); /* Primary color */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    text-align: center;
+    padding: 20px 0;
+
+}
+h3 {
+    color: black; /* Primary color */
+    border-bottom: 2px solid rgb(63, 120, 39);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* Links */
+a {
+    color: rgb(43, 0, 198); /* Primary color */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+/* List Styles */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 1 5px rgba(0, 0, 0, 0.1);
+    height: 45px;
+}
+
+li a {
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: rgb(63, 120, 39);
+}
+
+.btn-primary:hover {
+    background-color: black;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h1, h2 {
+        font-size: 1.2em;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}

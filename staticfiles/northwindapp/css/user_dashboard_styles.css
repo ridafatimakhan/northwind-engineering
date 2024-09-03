@@ -3,20 +3,21 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color:rgb(231, 232, 227);
     color: #333;
     margin: 0;
     padding: 0;
 }
 
-.container {
+.container-fluid {
     margin: 0 auto;
-    padding-top:0;
-    background-color: rgb(255, 255, 255);
+    background-color: #c7dabb;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    height:600px;
-    width: auto;
+    height:auto;
+    width: 1200px;
+    padding-bottom: 15px;
+    min-height: 500px; /* Minimum height */
 }
 
 
@@ -29,6 +30,9 @@ h1 {
 }
 /* Navbar Styles */
 .navbar {
+    margin-top: 0;
+    padding-left: 0;
+    padding-right: 0;
     background-color: black; /* Black background for the navbar */
 }
 .nav-item{
@@ -43,7 +47,7 @@ h1 {
     color: white; /* White text color for better contrast */
 }
 h2 {
-    color: rgb(63, 120, 39); /* Primary color */
+    color: rgb(0, 0, 0); /* Primary color */
     padding-bottom: 10px;
     margin-bottom: 20px;
     font-size: 25px;
@@ -78,10 +82,11 @@ ul {
 
 li {
     background-color: white;
-    padding: 15px;
+    padding: 10px;
     margin-bottom: 10px;
     border-radius: 5px;
-    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1 5px rgba(0, 0, 0, 0.1);
+    height: 45px;
 }
 
 li a {

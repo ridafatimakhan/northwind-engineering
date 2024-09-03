@@ -234,10 +234,21 @@ def client_password_change(request):
         if form.is_valid():
             user = form.save()
             update_session_auth_hash(request, user)  # Important to keep the user logged in
+        
+            # Send email notification
+            send_mail(
+                subject='Your Password Has Been Changed',
+                message='Dear {},\n\nThis is a confirmation that your password was successfully changed. If you did not make this change, please contact our support team immediately.\n\nBest regards,\nNorthwind Engineering OÜ'.format(user.full_name),
+                from_email='Northwind Engineering OÜ <drew@northwindengineering.com>',
+                recipient_list=[user.email],
+                fail_silently=False,
+            )
+
             messages.success(request, 'Your password was successfully updated!')
             return redirect('client-detail', client_id=request.user.pk)
     else:
         form = PasswordChangeForm(request.user)
+    
     return render(request, 'northwindapp/password-change.html', {'form': form})
 
 #password reset, forgot password
@@ -288,13 +299,12 @@ def delete_client_view(request, client_id):
     messages.success(request, 'Client deleted successfully.')
     return redirect('admin-dashboard')
 
-#contact form
 def contact_view(request):
     if request.method == 'POST':
         form = ContactForm(request.POST)
         if form.is_valid():
             name = form.cleaned_data['name']
-            email = form.cleaned_data['email']
+            email = form.cleaned_data['email']  # The user's email
             phone = form.cleaned_data['phone']
             message = form.cleaned_data['message']
             
@@ -302,8 +312,11 @@ def contact_view(request):
             subject = f"New Contact Form Submission from {name}"
             email_message = f"Name: {name}\nEmail: {email}\nPhone: {phone}\nMessage:\n{message}"
             
-            # Send the email
-            send_mail(subject, email_message, email, ['ridafatima0302@gmail.com'])
+            # Use the authenticated email as the sender
+            from_email = f'Northwind Engineering <{settings.EMAIL_HOST_USER}>'
+            
+            # Send the email to the contact person
+            send_mail(subject, email_message, from_email, ['drew@northwindengineering.com'])
             
             return redirect('success')  # Redirect to a success page or render a success template
     else:

@@ -8,9 +8,6 @@
         {% load static %}       
         <!-- Favicon -->
         <link rel="icon" href="{% static 'northwindapp/assets/logos/NWE.png' %}" />
-       
-        <!-- Bootstrap CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
         
         <!--icons flags-->
@@ -64,14 +61,15 @@
             background-position: left center;
             padding-left: 30px; /* Ensure space for flag icon */
         }
+        
     </style>
-    <body id="page-top">
+    <body id="home">
         {% include 'northwindapp/cookie-banner.html' %}
       
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3" id="mainNav">
             <div class="container d-flex justify-content-between align-items-center">
-                <a class="navbar-brand d-flex align-items-center" href="#page-top">
+                <a class="navbar-brand d-flex align-items-center" href="#home">
                     <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Icon">
                 </a>
                 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
@@ -80,7 +78,7 @@
                 <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav mx-auto" style="text-align: center; width: 100%;">
                         <li class="nav-item">
-                            <a class="nav-link" href="#page-top">HOME</a>
+                            <a class="nav-link" href="#home">HOME</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
@@ -105,7 +103,10 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#contact">CONTACT</a>
-                        </li>                      
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#newsletterModal">NEWSLETTER</a>
+                        </li>                                        
                         <li class="nav-item">
                             <a class="nav-link" href="{% url 'login' %}">LOGIN</a>
                         </li>
@@ -521,7 +522,7 @@
                         <h3 >PERFORMANCE & LOADS CALCULATIONS</h3>
                         <p>Modeling and analysis of the entire turbine from specific cases to full certification load sets.</p>
                         <div class="divider"></div>
-                        <div class="sub-divider">AEROELASTIC MODELING ACCORDING TO IEC 61400-1 (OPENFAST, HAWC2)</div>
+                        <div class="sub-divider">AEROELASTIC MODELING ACCORDING TO IEC 61400-1/2 (OPENFAST, HAWC2)</div>
                         <div class="separator"></div>
                         <div class="sub-divider" >SIMPLIFIED LOAD MODELING ACCORDING TO IEC 61400-2</div>
                         <div class="separator"></div>
@@ -637,26 +638,42 @@
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p1.png' %}" alt="Project 1">
-                                <h3>AEROELASTIC SIMULATIONS OF 2.3MW WIND TURBINE FOR LIFETIME EXTENSION</h3>
+                                <img src="{% static 'northwindapp/assets/projects/p2.png' %}" alt="Project 2">
+                                <h3>AEROELASTIC SIMULATIONS OF 75KW WIND TURBINE FOR DESIGN LOADS</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description"  style="text-align: justify;">
+                                    <ul>
+                                        <li>Built and tuned a fixed pitch, fixed speed model in OpenFAST</li>
+                                        <li>Performed loads and performance simulations using FAST aeroelastic code</li>
+                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue and extreme loads requirements</li>
+                                        <li>Conducted full post-processing, analysis, and reporting</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p4.jpg' %}" alt="Project 4">
+                                <h3>CERTIFICATION SUPPORT FOR 10KW WIND TURBINE (AWEA 9.1)</h3>
                             </div>
                             <div class="project-back">
                                 <p class="project-description">
                                     <ul>
-                                        <li>Created OpenFAST aeroelastic turbine model matching client specifications</li>
-                                        <li>Tuned variable speed and pitch-regulated controller algorithms</li>
-                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue analysis</li>
-                                        <li>Conducted lifetime extension analysis following DNVGL-ST-0262</li>
-                                        <li>Performed certification, site-specific, and curtailed modes simulations</li>
-                                        <li>Developed custom Python post-processing scripts</li>
-                                        <li>Compared loads and annual energy production</li>
+                                        <li>Performed simple load model calculations according to AWEA 9.1 standard (also compliant with IEC 61400-2 / ClassNK)</li>
+                                        <li>Conducted component stress analysis (both analytical and FEA)</li>
+                                        <li>Calculated power curves and annual energy production (AEP)</li>
+                                        <li>Prepared certification documentation</li>
+                                        <li>Cooperated with certification authorities (e.g., Intertek)</li>
                                     </ul>
                                 </p>
-                                
                             </div>
                         </div>
                     </div>
-                    <!-- Project 10 -->
+                    <!-- Project 3 -->
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
@@ -674,8 +691,81 @@
                                 </ul></p>
                             </div>
                         </div>
+                    </div>                                        
+                    <!-- Project 4 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p1.png' %}" alt="Project 1">
+                                <h3>AEROELASTIC SIMULATIONS OF 2.3MW WIND TURBINE FOR LIFETIME EXTENSION</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Created OpenFAST aeroelastic turbine model matching client specifications</li>
+                                        <li>Tuned variable speed and pitch-regulated controller algorithms</li>
+                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue analysis</li>
+                                        <li>Conducted lifetime extension analysis following DNVGL-ST-0262</li>
+                                        <li>Performed certification, site-specific, and curtailed modes simulations</li>
+                                        <li>Developed custom Python post-processing scripts</li>
+                                        <li>Compared loads and annual energy production</li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
                     </div>
-                    <!-- Project 3 -->
+                      <!-- Project 5 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p5.png' %}" alt="Project 5">
+                                <h3>POWER CURVE AND LOADS VALIDATION & OPTIMIZATION</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>Experience with MW and kW scale turbines</li>
+                                        <li>Performed in-depth performance analyses considering blade soiling, turbulence, shear, veer, and shadowing</li>
+                                        <li>Tuned controllers for optimum production</li>
+                                    </ul> 
+                                </p>
+                            </div>
+                        </div>
+                    </div>                    
+                    <!-- Project 6 -->
+                    <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/Picture11.png' %}" alt="Project 9">
+                                <h3>CFD MODELING IN OPENFOAM OF NOVEL VAWT WITH FLOW CONCENTRATING ENCLOUSRE</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description"> <ul>
+                                    <li>Developed validated approach to modeling internal rotor and enclosure</li>
+                                    <li>2D and 3D simulations to predict loads and power for design purposes</li>
+                                    <li>Reynolds-Averaged Navier-Stokes with URANS and k − ω SST turbulence model</li>
+                                    <li>Ensured Fully resolved boundary layers (y+ > 1)</li>
+                                    <li>Implemented Arbitrary Mesh Interface (AMI) to represent rotating and static meshes</li>
+                                </ul></p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Project 7 -->
+                     <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p9.png' %}" alt="Project 9">
+                                <h3>20KW WIND TURBINE DESIGN SUPPORT</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description"> <ul>
+                                    <li>Provided the conceptual design support</li>
+                                    <li>Performed load calculations with SLM according to IEC 61400-2</li>
+                                </ul></p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 8 -->
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
@@ -696,45 +786,24 @@
                             </div>
                         </div>
                     </div>   
-                    <!-- Project 4 -->
+                    <!-- Project 9 -->
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p4.jpg' %}" alt="Project 4">
-                                <h3>CERTIFICATION SUPPORT FOR 10KW WIND TURBINE (AWEA 9.1)</h3>
+                                <img src="{% static 'northwindapp/assets/projects/p7.jpg' %}" alt="Project 7">
+                                <h3>WIND TUNNEL <br> TESTING</h3>
                             </div>
                             <div class="project-back">
                                 <p class="project-description">
                                     <ul>
-                                        <li>Performed simple load model calculations according to AWEA 9.1 standard (also compliant with IEC 61400-2 / ClassNK)</li>
-                                        <li>Conducted component stress analysis (both analytical and FEA)</li>
-                                        <li>Calculated power curves and annual energy production (AEP)</li>
-                                        <li>Prepared certification documentation</li>
-                                        <li>Cooperated with certification authorities (e.g., Intertek)</li>
-                                    </ul>
+                                        <li>Conducted 2D airfoil tests at TU Delft and Deutsche WindGuard wind tunnels</li>
+                                        <li>Performed full rotor testing at UW Large Scale Wind facility</li>
+                                    </ul>  
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <!-- Project 5 -->
-                    <div class="project-item">
-                        <div class="project-card">
-                            <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p5.png' %}" alt="Project 5">
-                                <h3>POWER CURVE AND LOADS VALIDATION & OPTIMIZATION</h3>
-                            </div>
-                            <div class="project-back">
-                                <p class="project-description">
-                                    <ul>
-                                        <li>Experience with MW and kW scale turbines</li>
-                                        <li>Performed in-depth performance analyses considering blade soiling, turbulence, shear, veer, and shadowing</li>
-                                        <li>Tuned controllers for optimum production</li>
-                                    </ul> 
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 6 -->
+                    <!-- Project 10 -->
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
@@ -752,24 +821,7 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Project 7 -->
-                    <div class="project-item">
-                        <div class="project-card">
-                            <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p7.jpg' %}" alt="Project 7">
-                                <h3>WIND TUNNEL ROTOR<br> TESTING</h3>
-                            </div>
-                            <div class="project-back">
-                                <p class="project-description">
-                                    <ul>
-                                        <li>Conducted 2D airfoil tests at TU Delft and Deutsche WindGuard wind tunnels</li>
-                                        <li>Performed full rotor testing at UW Large Scale Wind facility</li>
-                                    </ul>  
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 8 -->
+                    <!-- Project 11 -->
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
@@ -783,58 +835,6 @@
                                         <li>Analyzed field tests of the active flap on an outdoor test rig</li>
                                     </ul>
                                 </p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 9 -->
-                    <div class="project-item">
-                        <div class="project-card">
-                            <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p9.png' %}" alt="Project 9">
-                                <h3>20KW WIND TURBINE DESIGN SUPPORT</h3>
-                            </div>
-                            <div class="project-back">
-                                <p class="project-description"> <ul>
-                                    <li>Provided the conceptual design support</li>
-                                    <li>Performed load calculations with SLM according to IEC 61400-2</li>
-                                </ul></p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 2 -->
-                    <div class="project-item">
-                        <div class="project-card">
-                            <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p2.png' %}" alt="Project 2">
-                                <h3>AEROELASTIC SIMULATIONS OF 75KW WIND TURBINE FOR DESIGN LOADS</h3>
-                            </div>
-                            <div class="project-back">
-                                <p class="project-description"  style="text-align: justify;">
-                                    <ul>
-                                        <li>Built and tuned a fixed pitch, fixed speed model in OpenFAST</li>
-                                        <li>Performed loads and performance simulations using FAST aeroelastic code</li>
-                                        <li>Ran thousands of simulations per IEC 61400-1 for fatigue and extreme loads requirements</li>
-                                        <li>Conducted full post-processing, analysis, and reporting</li>
-                                    </ul>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Project 11 -->
-                    <div class="project-item">
-                        <div class="project-card">
-                            <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/Picture11.png' %}" alt="Project 9">
-                                <h3>CFD MODELING IN OPENFOAM OF NOVEL VAWT WITH FLOW CONCENTRATING ENCLOUSRE</h3>
-                            </div>
-                            <div class="project-back">
-                                <p class="project-description"> <ul>
-                                    <li>Developed validated approach to modeling internal rotor and enclosure</li>
-                                    <li>2D and 3D simulations to predict loads and power for design purposes</li>
-                                    <li>Reynolds-Averaged Navier-Stokes with URANS and k − ω SST turbulence model</li>
-                                    <li>Ensured Fully resolved boundary layers (y+ > 1)</li>
-                                    <li>Implemented Arbitrary Mesh Interface (AMI) to represent rotating and static meshes</li>
-                                </ul></p>
                             </div>
                         </div>
                     </div>
@@ -892,7 +892,65 @@
                                 </a>
                             </div>
                         </div>
-                    </div>                  
+                    </div> 
+                    
+                    <div class="flip-card" onclick="toggleFlip(this)">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/AliHassanKhan.jpg' %}" alt="Team Member 1">
+                                <h4>Ali Hassan Khan, PhD.</h4>
+                                <p class="text-muted">
+                                    Mechanical Engineer<br>
+                                    Specialty: Computational fluid dynamics (CFD)<br>
+                                 <!-- LinkedIn Icon and Link -->
+                                 <a href="https://www.linkedin.com/in/ali-hassan-khan-21135085/" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>
+                                </p>
+                            </div>
+                            <div class="flip-card-back">
+                                {% comment %} <h5>Ali Hassan Khan, PhD.</h5><br> {% endcomment %}
+                                <ul>
+                                    <li>Industry experience simulating Vertical (VAWTs) and Horizontal (HAWTs) axis wind turbines in CFD</li>
+                                    <li>Experience in mechanical design (CAD, FEA)</li>
+                                </ul>  
+                                   <!-- LinkedIn Icon and Link -->
+                                   <a href="https://www.linkedin.com/in/ali-hassan-khan-21135085/" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>  
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flip-card" onclick="toggleFlip(this)">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/joespoh.jpg' %}" alt="Team Member 1">
+                                <h4>Joseph Spossey, B.Eng.</h4>
+                                <p class="text-muted">
+                                    Mechanical Engineer<br>
+                                    Specialty: Testing, inspection, and certification of wind turbines<br>
+                                 <!-- LinkedIn Icon and Link -->
+                                 <a href="https://www.linkedin.com/in/joseph-spossey-a5993842/" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>
+                                </p>
+                            </div>
+                            <div class="flip-card-back">
+                                {% comment %} <h5>Joseph Spossey, B.Eng.</h5><br> {% endcomment %}
+                                    <ul>
+                                    <li>15+ years wind industry experience</li>
+                                    <li>Former technical expert and manager of the global wind team at Intertek</li>
+                                    <li>Extensive experience with IEC 61400 and ACP-101 certification planning and execution</li>
+                                    </ul>    
+                                     <!-- LinkedIn Icon and Link -->
+                                 <a href="https://www.linkedin.com/in/joseph-spossey-a5993842/" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
                     <div class="flip-card" onclick="toggleFlip(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
@@ -948,69 +1006,16 @@
                             </div>
                         </div>
                     </div>
-                    <div class="flip-card" onclick="toggleFlip(this)">
-                        <div class="flip-card-inner">
-                            <div class="flip-card-front">
-                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/joespoh.jpg' %}" alt="Team Member 1">
-                                <h4>Joseph Spossey, B.Eng.</h4>
-                                <p class="text-muted">
-                                    Mechanical Engineer<br>
-                                    Specialty: Testing, inspection, and certification of wind turbines<br>
-                                 <!-- LinkedIn Icon and Link -->
-                                 <a href="https://www.linkedin.com/in/joseph-spossey-a5993842/" target="_blank">
-                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
-                                </a>
-                                </p>
-                            </div>
-                            <div class="flip-card-back">
-                                {% comment %} <h5>Joseph Spossey, B.Eng.</h5><br> {% endcomment %}
-                                    <ul>
-                                    <li>15+ years wind industry experience</li>
-                                    <li>Former technical expert and manager of the global wind team at Intertek</li>
-                                    <li>Extensive experience with IEC 61400 and ACP-101 certification planning and execution</li>
-                                    </ul>    
-                                     <!-- LinkedIn Icon and Link -->
-                                 <a href="https://www.linkedin.com/in/joseph-spossey-a5993842/" target="_blank">
-                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="flip-card" onclick="toggleFlip(this)">
-                        <div class="flip-card-inner">
-                            <div class="flip-card-front">
-                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/AliHassanKhan.jpg' %}" alt="Team Member 1">
-                                <h4>Ali Hassan Khan, PhD.</h4>
-                                <p class="text-muted">
-                                    Mechanical Engineer<br>
-                                    Specialty: Computational fluid dynamics (CFD)<br>
-                                 <!-- LinkedIn Icon and Link -->
-                                 <a href="https://www.linkedin.com/in/ali-hassan-khan-21135085/" target="_blank">
-                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
-                                </a>
-                                </p>
-                            </div>
-                            <div class="flip-card-back">
-                                {% comment %} <h5>Ali Hassan Khan, PhD.</h5><br> {% endcomment %}
-                                <ul>
-                                    <li>Industry experience simulating Vertical (VAWTs) and Horizontal (HAWTs) axis wind turbines in CFD</li>
-                                    <li>Experience in mechanical design (CAD, FEA)</li>
-                                </ul>  
-                                   <!-- LinkedIn Icon and Link -->
-                                   <a href="https://www.linkedin.com/in/ali-hassan-khan-21135085/" target="_blank">
-                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
-                                </a>  
-                            </div>
-                        </div>
-                    </div>
+                    
+
                     <div class="flip-card" onclick="toggleFlip(this)">
                         <div class="flip-card-inner">
                             <div class="flip-card-front">
                                 <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/network.jpg' %}" alt="Team Member 1">
                                 <h4>Strong Network</h4>
                                 <p class="text-muted">
-                                    Be a Part of<br>
-                                    Our Success Story<br>
+                                    {% comment %} Be a Part of<br>
+                                    Our Success Story<br> {% endcomment %}
                                  <!-- LinkedIn Icon and Link -->
                                  <a href="https://www.linkedin.com/company/northwind-engineering/?trk=similar-pages&originalSubdomain=ee" target="_blank">
                                     <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
@@ -1020,7 +1025,7 @@
                             <div class="flip-card-back">
                                 {% comment %} <h5>Strong Network</h5><br> {% endcomment %}
                                 <ul>
-                                    <li>Our years of experience in industry and academia have resulted in an excellent network of contacts and advisors that we leverage strategically to enhance our capabilities.</li>
+                                    <li>Over our years in industry and academia we have built up an excellent network of contacts and advisors that we leverage strategically to enhance our capabilities</li>
                                 </ul>   
                                 <!-- LinkedIn Icon and Link -->
                                 <a href="https://www.linkedin.com/company/northwind-engineering/?trk=similar-pages&originalSubdomain=ee" target="_blank">
@@ -1048,223 +1053,214 @@ function toggleFlip(card) {
     // Update the currently flipped card
     currentlyFlippedCard = card.classList.contains('flipped') ? card : null;
 }
+</script>
 
-        </script>
-            <!--Staistics section-->
-        <section class="page-section" id="metrics">
-            <div class="container px-4 px-lg-5">
-                <div class="title-bar">
-                    <p>VISUALIZING OUR IMPACT</p>
-                    <h2>OUR STATISTICS</h2>
-                    <div class="divider"></div> <!-- Line inside the title bar -->
+<!--Statistics section-->
+<section class="page-section" id="metrics">
+    <div class="container px-4 px-lg-5">
+        <div class="title-bar">
+            <p>VISUALIZING OUR IMPACT</p>
+            <h2>OUR STATISTICS</h2>
+            <div class="divider"></div> <!-- Line inside the title bar -->
+        </div>
+        <br><br>
+        <!-- Slideshow container -->
+        <div class="slideshow-container">
+            <!-- Container for the slides -->
+            <div class="slide-wrapper">
+                <!-- Slide 1 -->
+                <div class="mySlides">
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+                        <div class="stat-value" data-target="42">42</div>
+                        <div class="stat-label">Total Projects</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-person-lines-fill"></i>
+                        </div>
+                        <div class="stat-value" data-target="20">20</div>
+                        <div class="stat-label">Clients</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <div class="stat-value" data-target="11">11</div>
+                        <div class="stat-label">OpenFAST Models</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <div class="stat-value" data-target="10">10</div>
+                        <div class="stat-label">Structural Evaluations</div>
+                    </div>
                 </div>
-                <div id="treemap"></div>
+
+                <!-- Slide 2 -->
+                <div class="mySlides">
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-compass"></i>
+                        </div>
+                        <div class="stat-value" data-target="8">8</div>
+                        <div class="stat-label">FAST7 Models</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-calendar-event-fill"></i>
+                        </div>
+                        <div class="stat-value" data-target="7">7</div>
+                        <div class="stat-label">Years in Business</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-box"></i>
+                        </div>
+                        <div class="stat-value" data-target="5">5</div>
+                        <div class="stat-label">Component Designs</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-wind"></i>
+                        </div>
+                        <div class="stat-value" data-target="3">3</div>
+                        <div class="stat-label">HAWC2 Models</div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="mySlides">
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <div class="stat-value" data-target="9">9</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+                        <div class="stat-value" data-target="42">42</div>
+                        <div class="stat-label">Total Projects</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-person-lines-fill"></i>
+                        </div>
+                        <div class="stat-value" data-target="20">20</div>
+                        <div class="stat-label">Clients</div>
+                    </div>
+                    <div class="stat-widget">
+                        <div class="stat-icon">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <div class="stat-value" data-target="11">11</div>
+                        <div class="stat-label">OpenFAST Models</div>
+                    </div>
+                </div>
             </div>
-        </section>  
-        <style>
-            #treemap {
-                position: relative;
-                width: 100%;
-                height: 500px; /* Set a fixed height for the treemap container */
-                margin: 0 auto;
-                margin-top: 8%;
-                margin-bottom: -16%;
-                overflow: hidden; /* Prevent overflow */
-            }
-            .node {
-                border: solid 1px white;
-                font: 14px sans-serif;
-                line-height: 20px;
-                overflow: hidden;
-                position: absolute;
-                text-align: center;
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                color: black;
-                font-weight: 500;
-                padding: 5px;
-                transition: background-color 0.3s, transform 0.3s, cursor 0.3s; /* Smooth transition for cursor as well */
-                cursor: pointer; /* Default cursor style for interactive nodes */
-                box-sizing: border-box; /* Ensure padding and borders are included in width/height */
 
-            }
-            
-            .node:hover {
-                background-color: rgba(0, 0, 0, 0.2); /* Slightly darken background */
-                transform: scale(1.05); /* Slightly enlarge the node */
-                z-index: 1; /* Ensure the hovered node is above others */
-            }
-            /* Media Queries */
+            <!-- Next and previous buttons -->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
 
-            /* For tablets (768px and below) */
-            @media screen and (max-width: 768px) {
-                .node {
-                    font-size: 12px; /* Reduce font size */
-                    padding: 4px; /* Adjust padding to maintain proportions */
-                }
-            }
+        <br>
 
-            /* For large phones (600px and below) */
-            @media screen and (max-width: 600px) {
-                .node {
-                    font-size: 11px; /* Further reduce font size */
-                    padding: 3px; /* Adjust padding to maintain proportions */
-                }
-            }
+        <!-- The dots/circles -->
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </div>
+</section>
 
-            /* For small phones (480px and below) */
-            @media screen and (max-width: 480px) {
-                .node {
-                    font-size: 9px; /* Further reduce font size */
-                    padding: 2px; /* Adjust padding to maintain proportions */
-                }
-            }
 
-            /* For very small phones (320px and below) */
-            @media screen and (max-width: 320px) {
-                .node {
-                    font-size: 7px; /* Further reduce font size */
-                    padding: 1px; /* Adjust padding to maintain proportions */
-                }
-            }
-            /* For larger screens like tablets (1024px and below) */
-            @media screen and (max-width: 1024px) {
-                .node {
-                    font-size: 13px; /* Slightly reduce font size */
-                    padding: 4px; /* Adjust padding to maintain proportions */
-                }
-            }
 
-            /* For Samsung Galaxy Note or similar devices (1440px and below) */
-            @media screen and (max-width: 1440px) {
-                .node {
-                    font-size: 13px;
-                    padding: 4px;
-                }
-            }
 
-            /* For mid-sized screens like the Samsung Galaxy S series (1080px and below) */
-            @media screen and (max-width: 1080px) {
-                .node {
-                    font-size: 12px; /* Further reduce font size */
-                    padding: 3px;
-                }
-            }
+<script>
+    let slideIndex = 0;
+    const totalWidgets = document.querySelectorAll('.stat-widget').length;
+    const widgetsPerSlide = 4;
 
-            /* For smaller screens like Samsung Galaxy A series (720px and below) */
-            @media screen and (max-width: 720px) {
-                .node {
-                    font-size: 11px; /* Reduce font size */
-                    padding: 2px;
-                }
-            }
+    // Function to animate counting
+    function animateCount(element, target) {
+        let start = 0;
+        const increment = Math.ceil(target / 100); // Increment step
+        const duration = 2000; // Duration of the animation in milliseconds
+        const intervalTime = duration / (target / increment); // Interval time for each step
 
-            /* For very small screens (480px and below) */
-            @media screen and (max-width: 480px) {
-                .node {
-                    font-size: 9px; /* Further reduce font size */
-                    padding: 2px;
-                }
+        const interval = setInterval(() => {
+            start += increment;
+            if (start >= target) {
+                element.textContent = target;
+                clearInterval(interval);
+            } else {
+                element.textContent = start;
             }
+        }, intervalTime);
+    }
 
-            /* For ultra-small screens like Samsung's smallest phones (320px and below) */
-            @media screen and (max-width: 320px) {
-                .node {
-                    font-size: 7px; /* Further reduce font size */
-                    padding: 1px; /* Adjust padding to maintain proportions */
-                }
+    // Function to start counting animation on visible slides
+    function startCountingOnVisibleSlides() {
+        const slide = document.querySelectorAll('.mySlides')[slideIndex];
+        const statValues = slide.querySelectorAll('.stat-value');
+        statValues.forEach(statValue => {
+            const target = parseInt(statValue.getAttribute('data-target'), 10);
+            if (!isNaN(target)) {
+                animateCount(statValue, target);
             }
-            @media screen and (max-width: 360px) {
-                .node {
-                    font-size: 8px; /* Smaller font size for narrow screen */
-                    padding: 1px; /* Minimize padding to fit content */
-                }
-                /* For 4K screens (3840px and above) */
-            }
-            @media screen and (min-width: 3840px) {
-                #treemap {
-                    height: 700px; /* Increase height for better visibility */
-                }
+        });
+    }
 
-                .node {
-                    font-size: 16px; /* Larger font size for high-resolution screens */
-                    padding: 10px; /* Increase padding for better appearance */
-                }
-            }
+    function showSlides(n) {
+        const slides = document.querySelector('.slide-wrapper');
+        const slideWidth = document.querySelector('.stat-widget').offsetWidth + 20; // Include the margin
 
-        </style>
-        <script src="https://d3js.org/d3.v7.min.js"></script>
-        <script>
-            document.addEventListener('DOMContentLoaded', function() {
-                // Set up dimensions based on the container size
-                const container = document.getElementById('treemap');
-                const width = container.offsetWidth;
-                const height = container.offsetHeight;
-        
-                // Sample data in a hierarchical format
-                const data = {
-                    "name": "root",
-                    "children": [
-                        {"name": "Total Projects", "value": 42},
-                        {"name": "Clients", "value": 20},
-                        {"name": "OpenFAST Models", "value": 11},
-                        {"name": "Structural Evaluations", "value": 10},
-                        {"name": "FAST7 Models", "value": 8},
-                        {"name": "Years in business", "value": 7},
-                        {"name": "Component Designs", "value": 5},
-                        {"name": "HAWC2 Models", "value": 3},
-                        {"name": "Blade Designs", "value": 2},
-                        {"name": "Countries", "value": 9}
-                    ]
-                };
-        
-                // Create the treemap layout
-                const treemap = d3.treemap()
-                    .size([width, height])
-                    .padding(2);
-        
-                // Create a hierarchy from the data
-                const root = d3.hierarchy(data)
-                    .sum(d => d.value)
-                    .sort((a, b) => b.value - a.value);
-        
-                treemap(root);
-        
-                // Append the treemap to the DOM
-                const nodes = d3.select("#treemap")
-                    .append("div")
-                    .style("position", "relative")
-                    .style("width", width + "px")
-                    .style("height", height + "px")
-                    .selectAll(".node")
-                    .data(root.leaves())
-                    .enter().append("div")
-                    .attr("class", "node")
-                    .style("left", d => d.x0 + "px")
-                    .style("top", d => d.y0 + "px")
-                    .style("width", d => d.x1 - d.x0 + "px")
-                    .style("height", d => d.y1 - d.y0 + "px")
-                    .style("background", d => {
-                        // Custom color scheme - you can change these colors as you like
-                        if (d.data.name === "Total Projects") return "rgb(255, 173, 173)"; // Tomato
-                        if (d.data.name === "Clients") return "#79b379"; // SteelBlue
-                        if (d.data.name === "OpenFAST Models") return "rgb(255, 194, 235)"; // Gold
-                        if (d.data.name === "Structural Evaluations") return "rgb(145, 223, 207)"; // LimeGreen
-                        if (d.data.name === "FAST7 Models") return "rgb(206, 206, 243)"; // SlateBlue
-                        if (d.data.name === "Years in business") return "rgb(255, 173, 173)"; // OrangeRed
-                        if (d.data.name === "Component Designs") return "rgb(168, 187, 123)"; // LightSeaGreen
-                        if (d.data.name === "HAWC2 Models") return "rgb(255, 214, 173)"; // HotPink
-                        if (d.data.name === "Blade Designs") return "rgb(255, 132, 132)"; // BlueViolet
-                        if (d.data.name === "Countries") return "rgb(132, 194, 255)"; // DarkTurquoise
-                        return "#D3D3D3"; // Default light grey for other nodes
-                    });
-        
-                // Add text labels, now centered
-                nodes.append("text")
-                    .text(d => d.data.name + " (" + d.data.value + ")");
-            });
-        </script>
+        // Reset slide index if it exceeds the number of slides, looping back to start
+        if (n >= totalWidgets) { 
+            slideIndex = 0; 
+        } else if (n < 0) { 
+            slideIndex = totalWidgets - widgetsPerSlide; 
+        }
+
+        // Move the slide wrapper horizontally
+        slides.style.transform = `translateX(${-slideIndex * slideWidth}px)`;
+
+        // Update dots (if using dots)
+        const dots = document.getElementsByClassName("dot");
+        Array.from(dots).forEach(dot => dot.classList.remove("active"));
+        dots[Math.floor(slideIndex / widgetsPerSlide)].classList.add("active");
+
+        // Start counting on the current slide
+        startCountingOnVisibleSlides();
+    }
+
+    function plusSlides(n) {
+        slideIndex += n;
+        showSlides(slideIndex);
+    }
+
+    function currentSlide(n) {
+        slideIndex = n * widgetsPerSlide;
+        showSlides(slideIndex);
+    }
+
+    // Initialize the slideshow
+    showSlides(slideIndex);
+
+    // Optional auto-slide functionality
+    setInterval(() => plusSlides(1), 5000); // Change slide every 5 seconds
+</script>
+
+
+
             <!-- Showcase clients -->
         <section class="page-section" id="clients">
             <div class="container px-4 px-lg-5">

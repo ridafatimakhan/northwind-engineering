@@ -29,23 +29,23 @@ SECRET_KEY = 'django-insecure-ma3*5h6gz-s0=0!&_w%1=0-b8qo&o46xxoyg+@!+45+a$kb*^9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['129.151.207.180', 'localhost','127.0.0.1']
+ALLOWED_HOSTS = ['129.151.207.180', 'localhost','127.0.0.1', '172.20.10.2']
 
-DEFAULT_FROM_EMAIL = "drew@northwindengineering.com"
+DEFAULT_FROM_EMAIL = 'Northwind Engineering OÜ <drew@northwindengineering.com>'  # Set display name and email
 
 # settings.py
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-# EMAIL_HOST = 'smtp.zoho.com'
-EMAIL_HOST = 'smtp.gmail.com'
+EMAIL_HOST = 'smtp.zoho.com'
+#EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 # Use 465 for SSL
 EMAIL_USE_TLS = True
-# EMAIL_HOST_USER = 'drew@northwindengineering.com'
-EMAIL_HOST_USER = 'ridafatima0302@gmail.com'
-# EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
-EMAIL_HOST_PASSWORD = 'ejqj ocxp wfxg vvlv'
-
+EMAIL_HOST_USER = 'drew@northwindengineering.com'
+#EMAIL_HOST_USER = 'ridafatima0302@gmail.com'
+EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
+#EMAIL_HOST_PASSWORD = 'ejqj ocxp wfxg vvlv'
+EMAIL_SUBJECT_PREFIX = '[Northwind Engineering OÜ]'
 
 # Application definition
 

@@ -14,10 +14,10 @@
     <link href="{% static 'northwindapp/css/user_dashboard_styles.css' %}" rel="stylesheet" />
 </head>
 <body>
-    <div class="container mt-5"><br>
+    <div class="container-fluid mt-5" ><br>
         <!-- Navbar with Profile Dropdown -->
         <nav class="navbar navbar-expand-lg">
-            <div class="container-fluid">
+            <div class="container">
                 <a class="navbar-brand" href="{% url 'index' %}">
                     <img src="{% static 'northwindapp/assets/logos/northwindEngineeringLogo.jpg' %}" alt="Northwind Engineering OÜ Logo" style="height: 50px;">
                 </a>
@@ -47,10 +47,10 @@
         <!-- Display personalized greeting -->
         <h2>Hello, {{ client_name }}</h2>
         <br>
-        <h3>Here you can download the files!</h3>
+        <h3>See below for shared files.</h3>
         <ul class="list-unstyled">
             {% for report in reports %}
-            <li class="mb-3 p-3 bg-white rounded shadow-sm">
+            <li class="mb-3 p-3 rounded shadow-sm">
                 <a href="{{ report.report_file.url }}" target="_blank" class="fw-bold">{{ report.report_file.url|basename }}</a>
                 - {{ report.description }}
                 - {{ report.uploaded_at }}
@@ -62,7 +62,7 @@
         </ul>
         <br><br><br><br>
         <!-- Button to go back to home page -->
-        {% comment %} <a href="{% url 'index' %}" class="btn btn-primary">Back to Home</a> {% endcomment %}
+       <!--  <a href="{% url 'index' %}" class="btn btn-primary">Back to Home</a> -->
     </div>
 
     <!-- Bootstrap JavaScript Bundle (including Popper) -->
