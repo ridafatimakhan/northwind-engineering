@@ -1185,79 +1185,102 @@ function toggleFlip(card) {
 
 
 <script>
-    let slideIndex = 0;
-    const totalWidgets = document.querySelectorAll('.stat-widget').length;
-    const widgetsPerSlide = 4;
+    document.addEventListener('DOMContentLoaded', () => {
+        let slideIndex = 0;
+        const totalWidgets = document.querySelectorAll('.stat-widget').length;
+        const widgetsPerSlide = 4;
+        const slides = document.querySelectorAll('.mySlides');
 
-    // Function to animate counting
-    function animateCount(element, target) {
-        let start = 0;
-        const increment = Math.ceil(target / 100); // Increment step
-        const duration = 2000; // Duration of the animation in milliseconds
-        const intervalTime = duration / (target / increment); // Interval time for each step
+        // Function to animate counting
+        function animateCount(element, target) {
+            let start = 0;
+            const increment = Math.ceil(target / 100); // Increment step
+            const duration = 2000; // Duration of the animation in milliseconds
+            const intervalTime = duration / (target / increment); // Interval time for each step
 
-        const interval = setInterval(() => {
-            start += increment;
-            if (start >= target) {
-                element.textContent = target;
-                clearInterval(interval);
-            } else {
-                element.textContent = start;
-            }
-        }, intervalTime);
-    }
-
-    // Function to start counting animation on visible slides
-    function startCountingOnVisibleSlides() {
-        const slide = document.querySelectorAll('.mySlides')[slideIndex];
-        const statValues = slide.querySelectorAll('.stat-value');
-        statValues.forEach(statValue => {
-            const target = parseInt(statValue.getAttribute('data-target'), 10);
-            if (!isNaN(target)) {
-                animateCount(statValue, target);
-            }
-        });
-    }
-
-    function showSlides(n) {
-        const slides = document.querySelector('.slide-wrapper');
-        const slideWidth = document.querySelector('.stat-widget').offsetWidth + 20; // Include the margin
-
-        // Reset slide index if it exceeds the number of slides, looping back to start
-        if (n >= totalWidgets) { 
-            slideIndex = 0; 
-        } else if (n < 0) { 
-            slideIndex = totalWidgets - widgetsPerSlide; 
+            const interval = setInterval(() => {
+                start += increment;
+                if (start >= target) {
+                    element.textContent = target;
+                    clearInterval(interval);
+                } else {
+                    element.textContent = start;
+                }
+            }, intervalTime);
         }
 
-        // Move the slide wrapper horizontally
-        slides.style.transform = `translateX(${-slideIndex * slideWidth}px)`;
+        // Function to start counting animation on visible slides
+        function startCountingOnVisibleSlides() {
+            if (slides.length === 0) return; // No slides found
 
-        // Update dots (if using dots)
-        const dots = document.getElementsByClassName("dot");
-        Array.from(dots).forEach(dot => dot.classList.remove("active"));
-        dots[Math.floor(slideIndex / widgetsPerSlide)].classList.add("active");
+            const slide = slides[slideIndex];
+            if (!slide) return; // Ensure the slide exists
 
-        // Start counting on the current slide
-        startCountingOnVisibleSlides();
-    }
+            const statValues = slide.querySelectorAll('.stat-value');
+            statValues.forEach(statValue => {
+                const target = parseInt(statValue.getAttribute('data-target'), 10);
+                if (!isNaN(target)) {
+                    animateCount(statValue, target);
+                }
+            });
+        }
 
-    function plusSlides(n) {
-        slideIndex += n;
+        // Function to show slides
+        function showSlides(n) {
+            if (slides.length === 0) return; // No slides found
+
+            const slideWidth = document.querySelector('.stat-widget').offsetWidth + 20; // Include the margin
+
+            // Ensure slideIndex is within bounds
+            if (n >= slides.length) {
+                slideIndex = 0; 
+            } else if (n < 0) { 
+                slideIndex = slides.length - 1; 
+            } else {
+                slideIndex = n;
+            }
+
+            // Move the slide wrapper horizontally
+            document.querySelector('.slide-wrapper').style.transform = `translateX(${-slideIndex * slideWidth}px)`;
+
+            // Update dots
+            const dots = document.getElementsByClassName("dot");
+            Array.from(dots).forEach(dot => dot.classList.remove("active"));
+            if (dots.length > 0) {
+                dots[slideIndex].classList.add("active");
+            }
+
+            // Start counting on the current slide
+            startCountingOnVisibleSlides();
+        }
+
+        // Function to move slides
+        function plusSlides(n) {
+            showSlides(slideIndex + n);
+        }
+
+        // Function to set current slide
+        function currentSlide(n) {
+            showSlides(n);
+        }
+
+        // Initialize the slideshow
         showSlides(slideIndex);
-    }
 
-    function currentSlide(n) {
-        slideIndex = n * widgetsPerSlide;
-        showSlides(slideIndex);
-    }
+        // Optional auto-slide functionality
+        setInterval(() => plusSlides(1), 5000); // Change slide every 5 seconds
 
-    // Initialize the slideshow
-    showSlides(slideIndex);
+        // Event listeners for navigation buttons
+        document.querySelector('.prev').addEventListener('click', () => plusSlides(-1));
+        document.querySelector('.next').addEventListener('click', () => plusSlides(1));
 
-    // Optional auto-slide functionality
-    setInterval(() => plusSlides(1), 5000); // Change slide every 5 seconds
+        // Event listeners for dots
+        Array.from(document.getElementsByClassName('dot')).forEach((dot, index) => {
+            dot.addEventListener('click', () => currentSlide(index));
+        });
+    });
 </script>
+
 
 
 

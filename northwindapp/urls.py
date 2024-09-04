@@ -10,7 +10,7 @@ from .views import reactivate_client_view
 from .views import delete_client_view
 from .views import newsletter_signup, unsubscribe_post, latest_newsletter_signups, download_signups_pdf, signup_stats, unsubscribe_success, unsubscribe_page
 from .views import generate_pdf
-from .views import delete_unsubscribe_reason
+from .views import delete_unsubscribe_reason,  user_report_download
 
 
 urlpatterns = [
@@ -33,6 +33,7 @@ urlpatterns = [
     path('delete/<int:id>/', delete_unsubscribe_reason, name='delete_unsubscribe_reason'),
     path('generate-pdf/', generate_pdf, name='generate_pdf'),
     path('user-dashboard/', views.user_dashboard, name='user-dashboard'),
+    path('download-report/<int:report_id>/', user_report_download, name='user_report_download'),
     path('password/change/', auth_views.PasswordChangeView.as_view(template_name='northwindapp/password-change.html', success_url='/password/change/done/'), name='password-change'),
     path('password/change/done/', auth_views.PasswordChangeDoneView.as_view(template_name='northwindapp/password-change-done.html'), name='password-change-done'),
     path('password/reset/', auth_views.PasswordResetView.as_view(template_name='northwindapp/password-reset.html'), name='password-reset'),

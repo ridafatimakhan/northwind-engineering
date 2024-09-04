@@ -37,6 +37,7 @@ from django.contrib.auth import authenticate, login as auth_login
 from django.template.loader import get_template
 import xhtml2pdf.pisa as pisa
 import io
+from django.http import HttpResponse, Http404
 from django.utils import timezone
 from datetime import timedelta
 import calendar
@@ -186,6 +187,25 @@ def user_dashboard(request):
     }
     
     return render(request, 'northwindapp/user-dashboard.html', context)
+
+@login_required
+def user_report_download(request, report_id):
+    try:
+        # Retrieve the report that matches the report_id and belongs to the logged-in user
+        report = Report.objects.get(id=report_id, client=request.user)
+        file_path = os.path.join(settings.MEDIA_ROOT, report.report_file.name)
+        
+        # Check if the file exists on the server
+        if os.path.exists(file_path):
+            # Open the file and prepare it for download
+            with open(file_path, 'rb') as file:
+                response = HttpResponse(file.read(), content_type='application/pdf')
+                response['Content-Disposition'] = f'attachment; filename={os.path.basename(file_path)}'
+                return response
+        else:
+            raise Http404("File does not exist")
+    except Report.DoesNotExist:
+        raise Http404("You do not have permission to access this file")
 
 
 # Admin to add users
@@ -485,12 +505,16 @@ def signup_stats(request):
         counts = [NewsletterSignup.objects.filter(created_at__month=month, created_at__year=now.year).count() for month in range(1, 13)]
     elif filter == 'six_months':
         start_date = now - timedelta(days=182)
-        labels = [calendar.month_name[(now.month - i) % 12] for i in range(6)]
-        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12, created_at__year=now.year).count() for i in range(6)]
+        labels = [calendar.month_name[(now.month - i) % 12 or 12] for i in range(6)]
+        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12 or 12, created_at__year=now.year).count() for i in range(6)]
+        labels.reverse()
+        counts.reverse()
     elif filter == 'three_months':
         start_date = now - timedelta(days=91)
-        labels = [calendar.month_name[(now.month - i) % 12] for i in range(3)]
-        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12, created_at__year=now.year).count() for i in range(3)]
+        labels = [calendar.month_name[(now.month - i) % 12 or 12] for i in range(3)]
+        counts = [NewsletterSignup.objects.filter(created_at__month=(now.month - i) % 12 or 12, created_at__year=now.year).count() for i in range(3)]
+        labels.reverse()
+        counts.reverse()
     elif filter == 'last_month':
         start_date = now - timedelta(days=30)
         labels = [calendar.month_name[now.month - 1]]

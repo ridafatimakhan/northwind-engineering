@@ -43430,3 +43430,1383 @@ INFO 2024-09-03 18:47:35,955 autoreload Watching for file changes with StatReloa
 INFO 2024-09-03 18:48:53,502 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-03 18:48:53.496758+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
 INFO 2024-09-03 18:48:53,507 basehttp "GET / HTTP/1.1" 200 116628
 INFO 2024-09-03 18:48:53,571 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 11:00:10,243 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 11:00:18,084 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:00:18.063860+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
+INFO 2024-09-04 11:00:18,087 basehttp "GET / HTTP/1.1" 200 116628
+INFO 2024-09-04 11:00:18,175 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 11:00:27,304 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:00:27.304852+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
+INFO 2024-09-04 11:00:27,307 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 11:00:39,338 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:00:39.338226+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
+INFO 2024-09-04 11:00:39,340 basehttp "POST /login/ HTTP/1.1" 200 10633
+INFO 2024-09-04 11:00:52,728 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:00:52.728064+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
+INFO 2024-09-04 11:00:52,729 basehttp "POST /login/ HTTP/1.1" 200 10633
+INFO 2024-09-04 11:03:38,355 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 11:03:45,411 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:03:45.406955+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'FDbX2kqW4dZs73YpQ4XdVabjt8rjdclu'}
+INFO 2024-09-04 11:03:45,424 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 11:03:45,562 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:03:45.562689+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:03:45,565 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 11:04:07,557 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:04:07.557819+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:04:07,560 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 11:04:07,784 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:04:07.784714+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:04:07,790 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 11:04:09,714 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=current_month, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:04:09.714327+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:04:09,717 basehttp "GET /api/newsletter_signups/?filter=current_month HTTP/1.1" 200 40
+INFO 2024-09-04 11:04:12,836 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=three_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:04:12.836376+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:04:12,838 basehttp "GET /api/newsletter_signups/?filter=three_months HTTP/1.1" 200 64
+INFO 2024-09-04 11:24:39,428 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
+INFO 2024-09-04 11:24:41,363 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 11:24:50,177 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:24:50.177283+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:24:50,182 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 11:24:50,423 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:24:50.423684+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:24:50,426 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 11:24:54,899 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=1_year, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:24:54.898093+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:24:54,901 basehttp "GET /api/newsletter_signups/?filter=1_year HTTP/1.1" 200 182
+INFO 2024-09-04 11:25:01,728 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=three_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:01.728324+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:01,731 basehttp "GET /api/newsletter_signups/?filter=three_months HTTP/1.1" 200 64
+INFO 2024-09-04 11:25:07,242 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=six_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:07.242793+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:07,242 basehttp "GET /api/newsletter_signups/?filter=six_months HTTP/1.1" 200 97
+INFO 2024-09-04 11:25:11,316 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=5_years, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:11.316317+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:11,318 basehttp "GET /api/newsletter_signups/?filter=5_years HTTP/1.1" 200 90
+INFO 2024-09-04 11:25:14,307 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=1_year, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:14.307175+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:14,309 basehttp "GET /api/newsletter_signups/?filter=1_year HTTP/1.1" 200 182
+INFO 2024-09-04 11:25:28,434 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
+INFO 2024-09-04 11:25:30,230 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 11:25:35,080 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:35.080378+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:35,084 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 11:25:35,221 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:35.221854+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:35,232 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 11:25:37,027 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=current_month, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:37.027510+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:37,030 basehttp "GET /api/newsletter_signups/?filter=current_month HTTP/1.1" 200 40
+INFO 2024-09-04 11:25:38,163 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=last_month, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:38.162671+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:38,167 basehttp "GET /api/newsletter_signups/?filter=last_month HTTP/1.1" 200 37
+INFO 2024-09-04 11:25:39,691 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=three_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:39.691764+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:39,694 basehttp "GET /api/newsletter_signups/?filter=three_months HTTP/1.1" 200 64
+INFO 2024-09-04 11:25:42,248 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=six_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:42.248764+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:42,249 basehttp "GET /api/newsletter_signups/?filter=six_months HTTP/1.1" 200 97
+INFO 2024-09-04 11:25:45,153 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=1_year, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:45.153765+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:45,155 basehttp "GET /api/newsletter_signups/?filter=1_year HTTP/1.1" 200 182
+INFO 2024-09-04 11:25:47,769 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=5_years, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:25:47.768657+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:25:47,771 basehttp "GET /api/newsletter_signups/?filter=5_years HTTP/1.1" 200 90
+INFO 2024-09-04 11:29:25,241 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
+INFO 2024-09-04 11:29:27,102 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 11:46:30,677 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=six_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:46:30.677713+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:46:30,679 basehttp "GET /api/newsletter_signups/?filter=six_months HTTP/1.1" 200 97
+INFO 2024-09-04 11:53:49,671 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=three_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 11:53:49.671080+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 11:53:49,673 basehttp "GET /api/newsletter_signups/?filter=three_months HTTP/1.1" 200 64
+INFO 2024-09-04 12:00:47,017 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:00:47.017541+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:00:47,023 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 12:00:47,139 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:00:47.139798+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:00:47,142 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 12:00:48,566 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=six_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:00:48.566847+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:00:48,567 basehttp "GET /api/newsletter_signups/?filter=six_months HTTP/1.1" 200 97
+INFO 2024-09-04 12:11:47,779 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:11:47.779847+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:11:47,783 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 12:11:47,867 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:11:47.867211+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:11:47,869 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 12:11:49,187 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:11:49.186622+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:11:49,188 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 12:11:50,940 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:11:50.939853+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:11:50,942 basehttp "GET / HTTP/1.1" 200 116628
+INFO 2024-09-04 12:13:31,657 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:13:31.657956+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:13:31,660 basehttp "GET / HTTP/1.1" 200 116628
+INFO 2024-09-04 12:18:42,226 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 12:18:42.225366+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:18:42,235 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:19:24,423 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:19:24.423487+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:19:24,431 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:19:35,134 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:19:35.134411+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:19:35,137 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:21:54,463 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:21:54.463389+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:21:54,467 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 12:22:01,101 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:01.100377+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'g2lo5NySuWpitUAMD4DPkj9PsX25Qig3', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54'}
+INFO 2024-09-04 12:22:01,116 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 12:22:01,139 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:01.139108+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:22:01,141 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 12:22:02,332 middleware Visit logged - IP: 127.0.0.1, Path: /latest-signups/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:02.331819+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:22:02,334 basehttp "GET /latest-signups/ HTTP/1.1" 200 15445
+INFO 2024-09-04 12:22:02,533 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=today, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:02.533547+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:22:02,536 basehttp "GET /api/newsletter_signups/?filter=today HTTP/1.1" 200 36
+INFO 2024-09-04 12:22:04,682 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=three_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:04.682248+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:22:04,686 basehttp "GET /api/newsletter_signups/?filter=three_months HTTP/1.1" 200 64
+INFO 2024-09-04 12:22:08,634 middleware Visit logged - IP: 127.0.0.1, Path: /api/newsletter_signups/?filter=six_months, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:22:08.634333+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:22:08,642 basehttp "GET /api/newsletter_signups/?filter=six_months HTTP/1.1" 200 97
+INFO 2024-09-04 12:24:19,414 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:24:19.414749+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:24:19,422 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:24:24,396 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:24:24.396382+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:24:24,407 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:33:24,503 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:33:29,179 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:33:29.173698+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:33:29,182 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:33:51,112 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:33:51.112430+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:33:51,128 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:09,935 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:34:15,260 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:15.256961+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:15,263 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:17,020 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:17.020452+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:17,026 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:31,353 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:31.353516+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:31,363 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:34,796 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:34.796433+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:34,799 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:35,159 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:34:35,178 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255719
+INFO 2024-09-04 12:34:35,184 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:34:35,205 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:34:35,206 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:34:35,214 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:34:35,215 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:34:35,228 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:34:35,229 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:34:35,243 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:34:35,247 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:34:35,253 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:34:35,303 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:34:35,305 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:34:35,314 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:34:35,315 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:34:35,320 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:34:35,331 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:34:35,337 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:34:35,362 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:34:35,366 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:34:35,428 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:34:35,428 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:34:35,429 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:34:35,443 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:34:35,482 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:34:35,484 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:34:35,485 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:34:35,488 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:34:35,507 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:34:35,507 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:34:35,510 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:34:35,536 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:34:35,547 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:34:35,547 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:34:35,561 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:34:35,561 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:34:35,562 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:34:35,604 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:34:35,612 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:34:35,615 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:34:35,615 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:34:35,615 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:34:35,623 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:34:35,629 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:34:35,635 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:34:35,637 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:34:35,638 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:34:35,649 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:34:35,650 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:34:35,680 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:34:35,682 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:34:35,912 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:35.912927+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:35,914 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:36,020 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 12:34:36,860 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:34:47,207 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:47.206343+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:47,224 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:47,358 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255720
+INFO 2024-09-04 12:34:53,509 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:34:53.509453+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:34:53,513 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:34:53,617 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255720
+INFO 2024-09-04 12:34:53,627 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:34:53,628 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:34:53,668 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:34:53,668 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:34:53,698 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:34:54,025 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:34:54,045 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:34:54,047 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:34:54,047 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:34:54,053 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:34:54,068 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:34:54,079 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:34:54,080 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:34:54,084 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:34:54,088 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:34:54,091 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:34:54,096 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:34:54,099 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:34:54,110 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:34:54,111 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:34:54,118 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:34:54,118 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:34:54,126 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:34:54,131 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:34:54,140 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:34:54,199 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:34:54,200 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:34:54,200 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:34:54,230 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:34:54,232 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:34:54,245 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:34:54,305 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:34:54,305 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:34:54,306 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:34:54,316 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:34:54,329 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:34:54,329 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:34:54,364 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:34:54,371 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:34:54,414 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:34:54,421 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:34:54,422 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:34:54,424 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:34:54,504 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:34:54,511 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:34:54,513 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:34:54,515 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:34:54,515 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:34:54,520 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:34:54,536 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:34:54,562 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:34:55,467 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:35:10,133 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:35:10.133488+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:35:10,142 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:35:10,233 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255720
+INFO 2024-09-04 12:35:30,580 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:35:30.580266+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:35:30,582 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:35:30,704 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255740
+INFO 2024-09-04 12:35:38,890 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:35:38.890024+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:35:38,898 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:35:38,988 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:35:38,988 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:35:38,993 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255740
+INFO 2024-09-04 12:35:39,010 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:35:39,014 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:35:39,033 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:35:39,193 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:35:39,219 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:35:39,244 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:35:39,247 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:35:39,248 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:35:39,248 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:35:39,248 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:35:39,283 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:35:39,285 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:35:39,287 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:35:39,291 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:35:39,294 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:35:39,298 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:35:39,311 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:35:39,356 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:35:39,363 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:35:39,391 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:35:39,401 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:35:39,406 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:35:39,418 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:35:39,437 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:35:39,439 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:35:39,451 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:35:39,529 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:35:39,560 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:35:39,577 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:35:39,644 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:35:39,650 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:35:39,679 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:35:39,680 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:35:39,733 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:35:39,733 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:35:39,749 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:35:39,829 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:35:39,830 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:35:39,830 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:35:39,830 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:35:39,831 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:35:39,845 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:35:39,935 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:35:39,936 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:35:39,940 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:35:39,941 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:35:39,942 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:35:39,964 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:35:39,966 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:35:41,561 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:35:50,706 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:35:50.706757+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:35:50,708 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:35:50,795 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:35:50,799 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255741
+INFO 2024-09-04 12:35:50,814 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:35:50,844 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:35:50,936 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:35:50,983 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:35:51,148 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:35:51,179 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:35:51,179 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:35:51,193 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:35:51,206 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:35:51,206 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:35:51,216 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:35:51,239 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:35:51,304 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:35:51,307 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:35:51,346 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:35:51,354 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:35:51,392 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:35:51,425 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:35:51,443 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:35:51,444 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:35:51,462 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:35:51,463 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:35:51,471 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:35:51,498 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:35:51,508 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:35:51,555 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:35:51,564 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:35:51,578 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:35:51,580 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:35:51,610 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:35:51,610 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:35:51,645 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:35:51,652 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:35:51,660 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:35:51,680 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:35:51,692 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:35:51,695 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:35:51,696 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:35:51,731 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:35:51,741 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:35:51,762 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:35:51,776 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:35:51,785 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:35:51,787 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:35:51,787 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:35:51,804 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:35:51,809 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:35:51,814 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:35:51,817 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:35:51,839 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:35:52,945 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:36:12,171 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:36:19,896 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:36:19.891109+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:36:19,900 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:36:19,987 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 12:36:21,961 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:36:21.960011+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:36:21,967 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:36:22,429 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255741
+INFO 2024-09-04 12:36:22,449 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:36:22,452 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:36:22,496 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:36:22,514 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:36:22,514 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:36:22,519 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:36:22,534 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:36:22,536 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:36:22,544 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:36:22,565 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:36:22,577 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:36:22,580 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:36:22,580 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:36:22,616 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:36:22,649 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:36:22,670 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:36:22,688 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:36:22,699 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:36:22,708 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:36:22,721 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:36:22,722 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:36:22,728 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:36:22,756 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:36:22,767 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:36:22,774 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:36:22,846 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:36:22,847 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:36:22,847 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:36:22,848 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:36:22,848 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:36:22,886 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:36:22,900 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:36:22,920 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:36:22,926 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:36:22,930 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:36:22,931 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:36:22,944 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:36:22,958 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:36:23,162 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:36:23,163 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:36:23,165 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:36:23,198 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:36:23,198 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:36:23,206 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:36:23,212 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:36:23,243 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:36:23,244 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:36:23,246 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:36:23,313 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:36:23,320 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:36:23,796 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:36:24,563 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:37:01,767 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:37:01.767607+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:37:01,782 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:37:01,888 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255741
+INFO 2024-09-04 12:37:21,316 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:37:27,171 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:37:27.167408+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:37:27,173 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:37:27,440 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:37:27,459 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:37:27,466 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:37:27,472 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:37:27,502 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:37:27,504 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:37:27,526 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:37:27,535 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:37:27,543 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:37:27,549 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:37:27,549 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:37:27,552 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:37:27,560 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255741
+INFO 2024-09-04 12:37:27,568 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:37:27,570 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:37:27,578 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:37:27,607 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:37:27,615 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:37:27,623 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:37:27,625 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:37:27,626 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:37:27,626 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:37:27,677 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:37:27,678 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:37:27,685 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:37:27,737 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:37:27,740 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:37:27,748 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:37:27,754 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:37:27,756 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:37:27,760 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:37:27,853 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:37:27,855 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:37:27,855 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:37:27,857 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:37:27,874 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:37:27,885 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:37:27,905 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:37:27,933 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:37:27,933 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:37:27,934 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:37:27,934 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:37:27,947 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:37:27,966 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:37:27,968 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:37:27,969 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:37:27,970 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:37:27,978 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:37:27,994 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:37:27,995 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:37:27,997 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:37:28,000 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:37:28,932 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:37:31,665 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:37:31.665595+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:37:31,675 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:37:31,752 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:37:31,752 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:37:31,756 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255741
+INFO 2024-09-04 12:37:31,773 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:37:31,779 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:37:31,800 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:37:31,945 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:37:31,955 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:37:32,116 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:37:32,116 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:37:32,116 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:37:32,117 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:37:32,119 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:37:32,119 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:37:32,250 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:37:32,257 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:37:32,260 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:37:32,262 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:37:32,264 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:37:32,272 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:37:32,333 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:37:32,334 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:37:32,334 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:37:32,343 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:37:32,359 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:37:32,360 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:37:32,373 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:37:32,379 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:37:32,380 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:37:32,390 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:37:32,392 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:37:32,416 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:37:32,416 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:37:32,418 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:37:32,429 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:37:32,431 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:37:32,443 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:37:32,444 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:37:32,444 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:37:32,450 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:37:32,450 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:37:32,458 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:37:32,484 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:37:32,485 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:37:32,504 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:37:32,504 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:37:32,520 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:37:32,520 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:37:32,528 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:37:32,534 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:37:32,544 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:37:32,550 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:37:33,180 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:38:24,720 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:38:28,886 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:38:28.883182+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:38:28,889 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:38:29,057 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255763
+INFO 2024-09-04 12:39:09,221 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:39:09.221538+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:39:09,269 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:39:09,502 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255763
+INFO 2024-09-04 12:39:30,968 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:39:35,829 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:39:35.823652+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:39:35,848 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:39:36,022 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 12:39:42,335 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:39:42.335271+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:39:42,355 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:39:42,635 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:39:42,664 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:39:42,668 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:39:42,680 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:39:42,685 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255763
+INFO 2024-09-04 12:39:42,703 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:39:42,716 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:39:42,717 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:39:42,727 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:39:42,729 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:39:42,758 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:39:42,775 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:39:42,776 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:39:42,827 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:39:42,828 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:39:42,843 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:39:42,844 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:39:42,878 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:39:42,884 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:39:42,925 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:39:42,935 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:39:42,937 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:39:42,942 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:39:42,958 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:39:42,959 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:39:42,962 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:39:42,983 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:39:42,998 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:39:43,057 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:39:43,072 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:39:43,073 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:39:43,074 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:39:43,092 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:39:43,102 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:39:43,112 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:39:43,129 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:39:43,130 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:39:43,145 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:39:43,147 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:39:43,167 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:39:43,182 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:39:43,188 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:39:43,188 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:39:43,188 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:39:43,190 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:39:43,195 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:39:43,211 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:39:43,211 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:39:43,212 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:39:43,212 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:39:43,217 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:39:43,240 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:39:44,073 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:39:53,890 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:39:53.890197+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:39:53,896 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:39:53,969 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:39:53,969 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:39:53,974 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255763
+INFO 2024-09-04 12:39:54,018 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:39:54,019 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:39:54,102 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:39:54,196 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:39:54,212 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:39:54,237 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:39:54,241 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:39:54,242 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:39:54,255 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:39:54,283 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:39:54,285 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:39:54,287 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:39:54,292 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:39:54,326 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:39:54,338 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:39:54,341 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:39:54,344 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:39:54,371 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:39:54,382 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:39:54,409 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:39:54,410 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:39:54,446 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:39:54,446 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:39:54,451 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:39:54,466 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:39:54,467 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:39:54,496 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:39:54,506 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:39:54,506 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:39:54,520 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:39:54,526 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:39:54,538 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:39:54,547 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:39:54,548 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:39:54,584 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:39:54,627 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:39:54,648 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:39:54,686 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:39:54,688 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:39:54,688 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:39:54,689 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:39:54,690 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:39:54,711 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:39:54,712 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:39:54,712 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:39:54,714 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:39:54,717 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:39:54,741 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:39:54,751 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:39:55,335 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:40:04,717 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:40:04.717068+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:40:04,725 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:40:04,791 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:40:04,792 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:40:04,793 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255763
+INFO 2024-09-04 12:40:04,816 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:40:04,817 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:40:04,883 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:40:04,984 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:40:05,034 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:40:05,034 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:40:05,034 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:40:05,035 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:40:05,035 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:40:05,036 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:40:05,094 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:40:05,098 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:40:05,102 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:40:05,103 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:40:05,104 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:40:05,105 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:40:05,137 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:40:05,141 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:40:05,155 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:40:05,171 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:40:05,188 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:40:05,253 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:40:05,254 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:40:05,257 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:40:05,266 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:40:05,268 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:40:05,274 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:40:05,278 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:40:05,296 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:40:05,304 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:40:05,333 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:40:05,333 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:40:05,350 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:40:05,355 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:40:05,359 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:40:05,413 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:40:05,414 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:40:05,422 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:40:05,431 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:40:05,431 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:40:05,440 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:40:05,449 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:40:05,450 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:40:05,457 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:40:05,470 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:40:05,476 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:40:05,478 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:40:05,481 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:40:05,483 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:40:06,167 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:40:30,384 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 12:42:41,156 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 12:42:41.155516+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:42:41,215 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:42:41,420 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 255792
+INFO 2024-09-04 12:44:03,732 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 12:44:08,608 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 12:44:08.604863+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:44:08,610 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:44:08,956 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 256119
+INFO 2024-09-04 12:44:13,417 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 12:44:13.417367+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:44:13,423 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:44:13,510 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 12:44:13,512 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 256119
+INFO 2024-09-04 12:44:13,523 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 12:44:13,541 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 12:44:13,541 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 12:44:13,553 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 12:44:13,823 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 12:44:13,873 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 12:44:13,914 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 12:44:13,914 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 12:44:14,005 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 12:44:14,012 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 12:44:14,013 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 12:44:14,044 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 12:44:14,045 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 12:44:14,059 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 12:44:14,074 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 12:44:14,076 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 12:44:14,133 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 12:44:14,155 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 12:44:14,164 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 12:44:14,167 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 12:44:14,181 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 12:44:14,190 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 12:44:14,235 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 12:44:14,297 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 12:44:14,297 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 12:44:14,310 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 12:44:14,311 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 12:44:14,344 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 12:44:14,358 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 12:44:14,359 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 12:44:14,399 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 12:44:14,399 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 12:44:14,443 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 12:44:14,462 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 12:44:14,467 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 12:44:14,469 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 12:44:14,482 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 12:44:14,506 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 12:44:14,545 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 12:44:14,566 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 12:44:14,568 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 12:44:14,577 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 12:44:14,577 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 12:44:14,590 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 12:44:14,595 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 12:44:14,607 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 12:44:14,609 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 12:44:14,613 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:44:14,615 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 12:44:14,992 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 12:44:16,212 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 12:44:36,581 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 12:44:36.581898+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 12:44:36,583 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 12:44:36,841 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 12:45:39,357 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 13:01:57,335 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 13:02:13,747 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 13:02:13.743801+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 13:02:13,749 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 13:02:14,014 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 256865
+INFO 2024-09-04 13:02:26,753 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 13:02:26.753731+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 13:02:26,755 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 13:02:26,879 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 256866
+INFO 2024-09-04 13:29:54,972 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 13:29:54.972253+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 13:29:54,981 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 13:29:55,038 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 13:36:53,204 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 13:36:53.204162+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 13:36:53,209 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 13:36:53,275 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:00:26,389 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:00:32,571 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:00:32.563481+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:00:32,574 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:00:32,901 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257149
+INFO 2024-09-04 15:00:39,087 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:00:39.087274+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:00:39,092 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:00:39,161 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 15:00:39,165 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257149
+INFO 2024-09-04 15:00:39,170 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 15:00:39,185 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 15:00:39,185 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 15:00:39,233 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 15:00:39,444 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 15:00:39,500 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 15:00:39,502 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 15:00:39,502 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 15:00:39,530 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 15:00:39,532 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 15:00:39,535 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 15:00:39,543 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 15:00:39,552 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 15:00:39,557 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 15:00:39,569 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 15:00:39,569 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 15:00:39,581 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 15:00:39,586 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 15:00:39,588 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 15:00:39,588 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 15:00:39,607 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 15:00:39,625 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 15:00:39,653 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 15:00:39,690 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 15:00:39,702 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 15:00:39,704 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 15:00:39,705 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 15:00:39,731 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 15:00:39,733 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 15:00:39,761 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 15:00:39,764 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 15:00:39,764 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 15:00:39,774 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 15:00:39,790 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 15:00:39,807 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 15:00:39,808 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 15:00:39,810 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 15:00:39,821 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 15:00:39,841 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 15:00:39,894 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 15:00:39,904 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 15:00:39,910 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 15:00:39,912 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 15:00:39,912 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 15:00:39,919 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 15:00:39,934 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 15:00:39,935 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 15:00:39,935 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 15:00:39,939 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:00:39,940 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 15:00:41,080 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:01:07,188 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:01:07.188283+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:01:07,200 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:01:19,949 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:01:19.949346+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:01:19,956 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:01:20,012 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 15:01:20,012 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 15:01:20,015 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257127
+INFO 2024-09-04 15:01:20,026 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 15:01:20,027 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 15:01:20,038 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 15:01:20,207 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 15:01:20,266 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 15:01:20,266 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 15:01:20,267 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 15:01:20,272 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 15:01:20,273 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 15:01:20,274 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 15:01:20,281 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 15:01:20,287 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 15:01:20,290 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 15:01:20,301 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 15:01:20,303 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 15:01:20,306 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 15:01:20,307 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 15:01:20,317 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 15:01:20,329 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 15:01:20,329 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 15:01:20,355 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 15:01:20,355 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 15:01:20,364 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 15:01:20,365 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 15:01:20,367 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 15:01:20,371 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 15:01:20,383 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 15:01:20,384 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 15:01:20,406 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 15:01:20,406 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 15:01:20,413 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 15:01:20,416 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 15:01:20,418 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 15:01:20,419 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 15:01:20,423 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 15:01:20,435 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 15:01:20,436 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 15:01:20,454 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 15:01:20,462 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 15:01:20,463 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 15:01:20,493 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 15:01:20,500 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 15:01:20,522 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 15:01:20,531 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 15:01:20,531 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 15:01:20,547 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 15:01:20,556 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 15:01:20,557 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:01:20,620 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 15:01:21,296 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:01:46,038 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:01:46.038874+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:01:46,106 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:01:46,259 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257101
+INFO 2024-09-04 15:01:49,222 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:01:49.222737+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:01:49,232 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:01:49,284 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 15:01:49,285 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 15:01:49,288 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257101
+INFO 2024-09-04 15:01:49,296 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 15:01:49,296 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 15:01:49,306 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 15:01:49,398 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 15:01:49,414 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 15:01:49,449 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 15:01:49,454 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 15:01:49,461 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 15:01:49,472 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 15:01:49,481 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 15:01:49,490 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 15:01:49,490 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 15:01:49,493 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 15:01:49,505 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 15:01:49,520 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 15:01:49,521 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 15:01:49,522 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 15:01:49,527 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 15:01:49,529 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 15:01:49,544 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 15:01:49,552 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 15:01:49,558 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 15:01:49,559 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 15:01:49,563 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 15:01:49,578 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 15:01:49,578 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 15:01:49,582 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 15:01:49,583 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 15:01:49,589 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 15:01:49,596 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 15:01:49,605 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 15:01:49,614 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 15:01:49,623 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 15:01:49,625 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 15:01:49,625 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 15:01:49,649 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 15:01:49,654 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 15:01:49,670 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 15:01:49,671 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 15:01:49,672 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 15:01:49,672 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 15:01:49,673 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 15:01:49,680 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 15:01:49,687 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 15:01:49,692 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 15:01:49,693 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 15:01:49,696 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:01:49,718 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 15:01:49,833 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 15:01:50,562 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:01:59,501 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:04:14,930 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 15:04:14.930184+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:04:14,933 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:04:15,002 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:04:59,304 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:10:29,618 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 15:10:29.610471+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:10:29,628 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:10:29,702 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:21:49,465 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:22:16,080 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:22:27,558 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257097
+INFO 2024-09-04 15:22:32,983 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 15:22:32.976636+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:22:32,987 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:22:33,060 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:27:29,234 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:28:00,040 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:28:00.030954+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:28:00,042 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:28:00,296 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257140
+INFO 2024-09-04 15:28:06,276 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:28:06.276947+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:28:06,283 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:28:06,380 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 15:28:06,380 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 15:28:06,384 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257140
+INFO 2024-09-04 15:28:06,398 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 15:28:06,414 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 15:28:06,417 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 15:28:06,562 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 15:28:06,586 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 15:28:06,586 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 15:28:06,604 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 15:28:06,617 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 15:28:06,625 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 15:28:06,627 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 15:28:06,649 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 15:28:06,654 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 15:28:06,670 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 15:28:06,678 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 15:28:06,687 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 15:28:06,720 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 15:28:06,726 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 15:28:06,727 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 15:28:06,732 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 15:28:06,791 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 15:28:06,792 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 15:28:06,794 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 15:28:06,794 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 15:28:06,806 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 15:28:06,813 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 15:28:06,855 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 15:28:06,877 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 15:28:06,877 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 15:28:06,910 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 15:28:06,941 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 15:28:06,942 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 15:28:06,942 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 15:28:06,945 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 15:28:06,947 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 15:28:06,951 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 15:28:06,971 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 15:28:06,999 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 15:28:07,000 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 15:28:07,000 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 15:28:07,016 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 15:28:07,017 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 15:28:07,047 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 15:28:07,049 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 15:28:07,063 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 15:28:07,069 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 15:28:07,069 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 15:28:07,088 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 15:28:07,100 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:28:07,100 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 15:28:08,057 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 15:28:15,469 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:29:32,819 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:29:38,692 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 15:29:38.684182+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:29:38,695 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:29:38,961 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257140
+INFO 2024-09-04 15:32:19,995 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36, Time: 2024-09-04 15:32:19.994412+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:32:20,004 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:32:20,105 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 15:33:52,888 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 15:34:06,739 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 15:34:06.734406+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 15:34:06,747 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 15:34:07,182 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257118
+INFO 2024-09-04 16:01:06,635 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 16:01:18,207 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:18.193516+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 16:01:18,265 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:01:18,419 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:01:21,732 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:21.732115+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 16:01:21,737 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:01:31,393 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:31.393097+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'F56zqylY3Of299djUvBXGdAnzBKIDNpc'}
+INFO 2024-09-04 16:01:31,411 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:01:31,454 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:31.454930+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'JwdhY2CeViYmCAjtoG3unaeF5HzLQbk3'}
+INFO 2024-09-04 16:01:31,456 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:01:36,829 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:36.828815+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'JwdhY2CeViYmCAjtoG3unaeF5HzLQbk3'}
+INFO 2024-09-04 16:01:36,833 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:01:38,305 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:38.305092+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'JwdhY2CeViYmCAjtoG3unaeF5HzLQbk3'}
+INFO 2024-09-04 16:01:38,308 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:01:44,036 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:44.035486+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'by3f29sod875cpw32pp3hxk41kbtkx54', 'csrftoken': 'JwdhY2CeViYmCAjtoG3unaeF5HzLQbk3'}
+INFO 2024-09-04 16:01:44,054 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:01:44,104 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:44.103495+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+INFO 2024-09-04 16:01:44,106 basehttp "GET /user-dashboard/ HTTP/1.1" 200 2695
+INFO 2024-09-04 16:01:44,158 basehttp "GET /static/northwindapp/css/user_dashboard_styles.css HTTP/1.1" 304 0
+WARNING 2024-09-04 16:01:57,417 log Forbidden (CSRF token from POST incorrect.): /login/
+INFO 2024-09-04 16:01:57,418 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:57.418794+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+WARNING 2024-09-04 16:01:57,423 basehttp "POST /login/ HTTP/1.1" 403 2517
+INFO 2024-09-04 16:01:57,577 middleware Visit logged - IP: 127.0.0.1, Path: /favicon.ico, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:01:57.577089+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+WARNING 2024-09-04 16:01:57,577 log Not Found: /favicon.ico
+WARNING 2024-09-04 16:01:57,577 basehttp "GET /favicon.ico HTTP/1.1" 404 11541
+INFO 2024-09-04 16:02:43,311 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:02:43.311917+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+INFO 2024-09-04 16:02:43,315 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:02:51,182 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:02:51.182022+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+INFO 2024-09-04 16:02:51,184 basehttp "POST /login/ HTTP/1.1" 200 10633
+INFO 2024-09-04 16:03:04,619 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:04.619551+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qyRsXFtdxDbejdN0EH3lYwKIWZC5OsjC', 'sessionid': 'h60j7exysrop5vmkjn1nx2remlkz7ovi'}
+INFO 2024-09-04 16:03:04,637 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:04,668 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:04.668436+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:04,670 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:03:10,950 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:10.950935+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:10,953 basehttp "GET /client/23/ HTTP/1.1" 200 2663
+INFO 2024-09-04 16:03:20,571 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:20.571639+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:20,573 basehttp "POST /client/23/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:20,611 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:20.611456+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:20,615 basehttp "GET /client/23/ HTTP/1.1" 200 3195
+INFO 2024-09-04 16:03:26,961 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:26.961308+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:26,964 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:03:29,882 middleware Visit logged - IP: 127.0.0.1, Path: /logout/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:29.882420+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp', 'sessionid': 'jwksgjvdxzr7019bbb0zuke4gpembw44'}
+INFO 2024-09-04 16:03:29,886 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:29,911 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:29.911175+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp'}
+INFO 2024-09-04 16:03:29,915 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:03:33,808 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:33.808323+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'vxjQrqgnfQ23UAQa6iJmk2sdPLfPcVhp'}
+INFO 2024-09-04 16:03:33,820 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:33,841 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:33.841074+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qZrnyacP6cmMqVjGKkgGC1kuRuULSxlb', 'sessionid': '9jqtfbpqpv23xru1u2vifanuelahfkvu'}
+INFO 2024-09-04 16:03:33,844 basehttp "GET /user-dashboard/ HTTP/1.1" 200 2930
+INFO 2024-09-04 16:03:39,446 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:39.446388+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qZrnyacP6cmMqVjGKkgGC1kuRuULSxlb', 'sessionid': '9jqtfbpqpv23xru1u2vifanuelahfkvu'}
+INFO 2024-09-04 16:03:39,448 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:03:44,282 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:44.282678+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'qZrnyacP6cmMqVjGKkgGC1kuRuULSxlb', 'sessionid': '9jqtfbpqpv23xru1u2vifanuelahfkvu'}
+INFO 2024-09-04 16:03:44,306 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:44,340 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:44.340943+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:03:44,342 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:03:45,949 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:45.949054+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:03:45,952 basehttp "GET /client/23/ HTTP/1.1" 200 3195
+INFO 2024-09-04 16:03:56,049 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:56.049320+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:03:56,053 basehttp "POST /client/23/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:03:56,076 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:03:56.075958+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:03:56,079 basehttp "GET /client/23/ HTTP/1.1" 200 3694
+INFO 2024-09-04 16:04:04,484 middleware Visit logged - IP: 127.0.0.1, Path: /report/63/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:04.484746+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:04,488 basehttp "GET /report/63/delete/ HTTP/1.1" 200 1120
+INFO 2024-09-04 16:04:04,525 basehttp "GET /static/northwindapp/css/delete_report_styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:04:05,500 middleware Visit logged - IP: 127.0.0.1, Path: /report/63/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:05.499540+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:05,502 basehttp "POST /report/63/delete/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:04:05,521 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:05.521146+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:05,523 basehttp "GET /client/23/ HTTP/1.1" 200 3195
+INFO 2024-09-04 16:04:16,072 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:16.071207+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:16,074 basehttp "POST /client/23/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:04:16,103 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:16.102877+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:16,105 basehttp "GET /client/23/ HTTP/1.1" 200 3739
+INFO 2024-09-04 16:04:18,694 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:18.694037+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:18,697 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:04:20,013 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:20.013946+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:20,018 basehttp "GET /client/23/ HTTP/1.1" 200 3739
+INFO 2024-09-04 16:04:23,246 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:23.246809+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:23,251 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:04:25,362 middleware Visit logged - IP: 127.0.0.1, Path: /logout/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:25.361622+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf', 'sessionid': 'vh46y6fjfflbfpo5qqpt6vspy3zfp6e4'}
+INFO 2024-09-04 16:04:25,365 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:04:25,380 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:25.380626+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf'}
+INFO 2024-09-04 16:04:25,382 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:04:25,456 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:04:31,782 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:31.781584+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'tkAvxP6wVKQd7QsSOPgwoufaqlx8gmhf'}
+INFO 2024-09-04 16:04:31,795 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:04:31,817 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:04:31.817593+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:04:31,819 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3228
+INFO 2024-09-04 16:05:23,424 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:05:23.424667+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:05:23,431 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3234
+INFO 2024-09-04 16:05:25,664 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:05:25.664658+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:05:25,666 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3234
+INFO 2024-09-04 16:05:33,292 middleware Visit logged - IP: 127.0.0.1, Path: /media/reports/unsubscriberlist.png, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:05:33.291807+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:05:33,299 basehttp "GET /media/reports/unsubscriberlist.png HTTP/1.1" 200 504566
+INFO 2024-09-04 16:13:48,167 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 16:13:53,450 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:13:53.446431+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:13:53,453 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:13:53,516 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:13:55,004 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:13:55.004884+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:13:55,009 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:14:03,893 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:14:03.892325+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'h0QFYk0qYv1lQyFFpr9dGDAiZJlTHjFZ', 'sessionid': 'm2frkvnbwndap2mxrkvvn9ipsqvu58nz'}
+INFO 2024-09-04 16:14:03,916 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:14:03,956 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:14:03.955328+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:14:03,966 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:14:06,451 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:14:06.451005+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:14:06,453 basehttp "GET /client/23/ HTTP/1.1" 200 3739
+INFO 2024-09-04 16:15:26,599 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:26.599997+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:15:26,602 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:15:29,070 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:29.070323+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:15:29,073 basehttp "GET /client/23/ HTTP/1.1" 200 3739
+INFO 2024-09-04 16:15:30,592 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:30.591649+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:15:30,594 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:15:31,603 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:31.603811+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:15:31,622 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:15:37,704 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:37.704509+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': '49YZQrZ2doJJbuc923VW1mSErJv4VlJz', 'sessionid': 'jkt6sd49oji6jcklachbxo2d9nxhx7oo'}
+INFO 2024-09-04 16:15:37,716 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:15:37,750 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:37.750502+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:15:37,751 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3278
+INFO 2024-09-04 16:15:42,123 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:42.123329+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:15:42,125 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3278
+INFO 2024-09-04 16:15:44,017 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:15:44.017800+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:15:44,019 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3278
+INFO 2024-09-04 16:16:08,117 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:08.117994+00:00, Cookies: {}
+INFO 2024-09-04 16:16:08,119 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:16:08,602 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 200 257118
+INFO 2024-09-04 16:16:08,854 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo.jpg HTTP/1.1" 200 11958
+INFO 2024-09-04 16:16:08,855 basehttp "GET /static/northwindapp/assets/t-img/person1-rocky.jpg HTTP/1.1" 200 8367
+INFO 2024-09-04 16:16:08,863 basehttp "GET /static/northwindapp/assets/t-img/person2-Lionel-Trottet.jpg HTTP/1.1" 200 7079
+INFO 2024-09-04 16:16:08,868 basehttp "GET /static/northwindapp/assets/t-img/person3-brianForbes.jpg HTTP/1.1" 200 6351
+INFO 2024-09-04 16:16:08,868 basehttp "GET /static/northwindapp/assets/t-img/person4-dajohns.jpg HTTP/1.1" 200 7132
+INFO 2024-09-04 16:16:09,108 basehttp "GET /static/northwindapp/assets/t-img/person5-indrek.jpg HTTP/1.1" 200 8116
+INFO 2024-09-04 16:16:09,124 basehttp "GET /static/northwindapp/assets/t-img/person6-odilon.jpg HTTP/1.1" 200 5757
+INFO 2024-09-04 16:16:09,124 basehttp "GET /static/northwindapp/assets/t-img/person7-jonKem.jpg HTTP/1.1" 200 8441
+INFO 2024-09-04 16:16:09,138 basehttp "GET /static/northwindapp/assets/t-img/person8-josh.jpg HTTP/1.1" 200 5734
+INFO 2024-09-04 16:16:09,141 basehttp "GET /static/northwindapp/assets/reports/powerCurve.png HTTP/1.1" 200 22380
+INFO 2024-09-04 16:16:09,152 basehttp "GET /static/northwindapp/assets/projects/p1.png HTTP/1.1" 200 172490
+INFO 2024-09-04 16:16:09,152 basehttp "GET /static/northwindapp/assets/projects/Picture10.jpg HTTP/1.1" 200 325328
+INFO 2024-09-04 16:16:09,170 basehttp "GET /static/northwindapp/assets/projects/p5.png HTTP/1.1" 200 324299
+INFO 2024-09-04 16:16:09,172 basehttp "GET /static/northwindapp/assets/projects/Picture11.png HTTP/1.1" 200 220789
+INFO 2024-09-04 16:16:09,183 basehttp "GET /static/northwindapp/assets/projects/p9.png HTTP/1.1" 200 92907
+INFO 2024-09-04 16:16:09,199 basehttp "GET /static/northwindapp/assets/projects/p3.png HTTP/1.1" 200 463423
+INFO 2024-09-04 16:16:09,218 basehttp "GET /static/northwindapp/assets/reports/extLoads.png HTTP/1.1" 200 88570
+INFO 2024-09-04 16:16:09,228 basehttp "GET /static/northwindapp/assets/projects/p7.jpg HTTP/1.1" 200 51544
+INFO 2024-09-04 16:16:09,238 basehttp "GET /static/northwindapp/assets/projects/p6.jpg HTTP/1.1" 200 54897
+INFO 2024-09-04 16:16:09,247 basehttp "GET /static/northwindapp/assets/projects/p8.jpg HTTP/1.1" 200 35479
+INFO 2024-09-04 16:16:09,255 basehttp "GET /static/northwindapp/assets/reports/fmatrix.png HTTP/1.1" 200 17849
+INFO 2024-09-04 16:16:09,257 basehttp "GET /static/northwindapp/assets/projects/p12.jpg HTTP/1.1" 200 475472
+INFO 2024-09-04 16:16:09,273 basehttp "GET /static/northwindapp/assets/teams/drewGertz.jpg HTTP/1.1" 200 33096
+INFO 2024-09-04 16:16:09,275 basehttp "GET /static/northwindapp/assets/teams/AliHassanKhan.jpg HTTP/1.1" 200 48379
+INFO 2024-09-04 16:16:09,285 basehttp "GET /static/northwindapp/assets/projects/p4.jpg HTTP/1.1" 200 80911
+INFO 2024-09-04 16:16:09,285 basehttp "GET /static/northwindapp/assets/teams/joespoh.jpg HTTP/1.1" 200 23521
+INFO 2024-09-04 16:16:09,285 basehttp "GET /static/northwindapp/assets/projects/p2.png HTTP/1.1" 200 80407
+INFO 2024-09-04 16:16:09,297 basehttp "GET /static/northwindapp/assets/teams/Mike.jpg HTTP/1.1" 200 27668
+INFO 2024-09-04 16:16:09,306 basehttp "GET /static/northwindapp/assets/teams/ingdemurtas.jpg HTTP/1.1" 200 117629
+INFO 2024-09-04 16:16:09,323 basehttp "GET /static/northwindapp/assets/teams/network.jpg HTTP/1.1" 200 117676
+INFO 2024-09-04 16:16:09,328 basehttp "GET /static/northwindapp/assets/clients/CBC.png HTTP/1.1" 200 61645
+INFO 2024-09-04 16:16:09,329 basehttp "GET /static/northwindapp/assets/clients/bes_transparent_360x_2x.png HTTP/1.1" 200 30517
+INFO 2024-09-04 16:16:09,330 basehttp "GET /static/northwindapp/assets/clients/armouredge.png HTTP/1.1" 200 25022
+INFO 2024-09-04 16:16:09,341 basehttp "GET /static/northwindapp/assets/clients/kodair.png HTTP/1.1" 200 89561
+INFO 2024-09-04 16:16:09,357 basehttp "GET /static/northwindapp/assets/clients/carter_1x.png HTTP/1.1" 200 13138
+INFO 2024-09-04 16:16:09,357 basehttp "GET /static/northwindapp/assets/clients/eocycle.png HTTP/1.1" 200 18206
+INFO 2024-09-04 16:16:09,358 basehttp "GET /static/northwindapp/assets/clients/espe.png HTTP/1.1" 200 20501
+INFO 2024-09-04 16:16:09,359 basehttp "GET /static/northwindapp/assets/clients/olsenwings.png HTTP/1.1" 200 40038
+INFO 2024-09-04 16:16:09,359 basehttp "GET /static/northwindapp/assets/clients/headlogo.png HTTP/1.1" 200 21328
+INFO 2024-09-04 16:16:09,360 basehttp "GET /static/northwindapp/assets/clients/noventech.png HTTP/1.1" 200 32871
+INFO 2024-09-04 16:16:09,384 basehttp "GET /static/northwindapp/assets/clients/RG.png HTTP/1.1" 200 6780
+INFO 2024-09-04 16:16:09,384 basehttp "GET /static/northwindapp/assets/clients/rwe_2x.jpg HTTP/1.1" 200 2651
+INFO 2024-09-04 16:16:09,385 basehttp "GET /static/northwindapp/assets/clients/tuge.png HTTP/1.1" 200 12068
+INFO 2024-09-04 16:16:09,385 basehttp "GET /static/northwindapp/assets/clients/RyseEnergy.webp HTTP/1.1" 200 5424
+INFO 2024-09-04 16:16:09,386 basehttp "GET /static/northwindapp/assets/clients/sonsight.png HTTP/1.1" 200 28990
+INFO 2024-09-04 16:16:09,387 basehttp "GET /static/northwindapp/assets/clients/pecos.png HTTP/1.1" 200 41168
+INFO 2024-09-04 16:16:09,408 basehttp "GET /static/northwindapp/assets/clients/vikingwind.png HTTP/1.1" 200 23528
+INFO 2024-09-04 16:16:09,409 basehttp "GET /static/northwindapp/assets/clients/kite.png HTTP/1.1" 200 12302
+INFO 2024-09-04 16:16:09,410 basehttp "GET /static/northwindapp/assets/logos/NWE.png HTTP/1.1" 200 85308
+INFO 2024-09-04 16:16:09,414 basehttp "GET /static/northwindapp/assets/clients/EITC.png HTTP/1.1" 200 243058
+INFO 2024-09-04 16:16:09,544 basehttp "GET /static/northwindapp/assets/bg-img/landing.jpg HTTP/1.1" 200 4929914
+INFO 2024-09-04 16:16:10,522 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:10.522385+00:00, Cookies: {'csrftoken': 'ANk8KwhmWVeDqwpaEj2ZniNXH3RJYg5s'}
+INFO 2024-09-04 16:16:10,527 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:16:10,581 basehttp "GET /static/northwindapp/assets/logos/northwindEngineeringLogo_1.png HTTP/1.1" 200 113410
+INFO 2024-09-04 16:16:18,313 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:18.313608+00:00, Cookies: {'csrftoken': 'ANk8KwhmWVeDqwpaEj2ZniNXH3RJYg5s'}
+INFO 2024-09-04 16:16:18,325 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:16:18,339 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:18.339024+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:18,340 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:16:18,375 basehttp "GET /static/northwindapp/css/admin_dashboard_styles.css HTTP/1.1" 200 7526
+INFO 2024-09-04 16:16:19,585 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:19.585013+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:19,586 basehttp "GET /client/23/ HTTP/1.1" 200 3739
+INFO 2024-09-04 16:16:19,618 basehttp "GET /static/northwindapp/css/client_detail_styles.css HTTP/1.1" 200 4571
+INFO 2024-09-04 16:16:22,517 middleware Visit logged - IP: 127.0.0.1, Path: /report/62/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:22.517708+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:22,520 basehttp "GET /report/62/delete/ HTTP/1.1" 200 1148
+INFO 2024-09-04 16:16:22,551 basehttp "GET /static/northwindapp/css/delete_report_styles.css HTTP/1.1" 200 1710
+INFO 2024-09-04 16:16:23,666 middleware Visit logged - IP: 127.0.0.1, Path: /report/62/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:23.666673+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:23,668 basehttp "POST /report/62/delete/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:16:23,687 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:23.687128+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:23,690 basehttp "GET /client/23/ HTTP/1.1" 200 3207
+INFO 2024-09-04 16:16:25,190 middleware Visit logged - IP: 127.0.0.1, Path: /report/64/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:25.190806+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:25,193 basehttp "GET /report/64/delete/ HTTP/1.1" 200 1158
+INFO 2024-09-04 16:16:26,074 middleware Visit logged - IP: 127.0.0.1, Path: /report/64/delete/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:26.073295+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:26,076 basehttp "POST /report/64/delete/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:16:26,094 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:26.094213+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:26,100 basehttp "GET /client/23/ HTTP/1.1" 200 2663
+INFO 2024-09-04 16:16:29,208 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:29.208137+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:16:29,211 basehttp "GET /user-dashboard/ HTTP/1.1" 200 2684
+INFO 2024-09-04 16:16:48,553 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:48.553053+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:48,555 basehttp "POST /client/23/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:16:48,570 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:48.570863+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:48,572 basehttp "GET /client/23/ HTTP/1.1" 200 3229
+INFO 2024-09-04 16:16:52,927 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:52.926876+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:52,929 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:16:54,373 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:54.373354+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:16:54,376 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:16:58,568 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:16:58.568898+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:16:58,572 basehttp "GET /user-dashboard/ HTTP/1.1" 200 2984
+ERROR 2024-09-04 16:17:06,652 log Internal Server Error: /download-report/65/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py", line 196, in user_report_download
+    file_path = os.path.join(settings.MEDIA_ROOT, report.file.name)
+                                                  ^^^^^^^^^^^
+AttributeError: 'Report' object has no attribute 'file'
+INFO 2024-09-04 16:17:06,662 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/65/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:06.662182+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+ERROR 2024-09-04 16:17:06,665 basehttp "GET /download-report/65/ HTTP/1.1" 500 81453
+INFO 2024-09-04 16:17:18,845 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:18.845673+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:17:18,847 basehttp "GET /client/23/ HTTP/1.1" 200 3229
+INFO 2024-09-04 16:17:30,717 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:30.717162+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:17:30,721 basehttp "POST /client/23/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:17:30,747 middleware Visit logged - IP: 127.0.0.1, Path: /client/23/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:30.747463+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:17:30,750 basehttp "GET /client/23/ HTTP/1.1" 200 3779
+INFO 2024-09-04 16:17:33,258 middleware Visit logged - IP: 127.0.0.1, Path: /admin-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:33.258294+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:17:33,263 basehttp "GET /admin-dashboard/ HTTP/1.1" 200 7768
+INFO 2024-09-04 16:17:34,698 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:34.698068+00:00, Cookies: {'csrftoken': 'fCdCZOks1veCrPx7l54OxVgNrALvDt2T', 'sessionid': '9bg5dyv28mnn0cyluocrq4smaatuhjpf'}
+INFO 2024-09-04 16:17:34,701 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:17:38,578 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:38.578830+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:17:38,583 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3318
+INFO 2024-09-04 16:17:40,713 middleware Visit logged - IP: 127.0.0.1, Path: /logout/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:40.713853+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE', 'sessionid': 'xgfxif6r8ciplt6ta9drlicvs1owj98x'}
+INFO 2024-09-04 16:17:40,720 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:17:40,735 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:40.734201+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE'}
+INFO 2024-09-04 16:17:40,736 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:17:49,481 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:49.481042+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'PSAsiWW2eBVJs4kAD9NlZKeTy1RNl1RE'}
+INFO 2024-09-04 16:17:49,492 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:17:49,523 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:17:49.523538+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'VSTfzb3D98DRAOyIOcrSdHL13bzbRZjY', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g'}
+INFO 2024-09-04 16:17:49,525 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3318
+INFO 2024-09-04 16:18:10,674 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 16:18:16,784 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:18:16.727220+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'VSTfzb3D98DRAOyIOcrSdHL13bzbRZjY', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g'}
+INFO 2024-09-04 16:18:16,840 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:18:16,968 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:18:19,147 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:18:19.147768+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'VSTfzb3D98DRAOyIOcrSdHL13bzbRZjY', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g'}
+INFO 2024-09-04 16:18:19,156 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:18:23,969 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:18:23.969513+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'csrftoken': 'VSTfzb3D98DRAOyIOcrSdHL13bzbRZjY', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g'}
+INFO 2024-09-04 16:18:23,984 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:18:24,020 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:18:24.020646+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+INFO 2024-09-04 16:18:24,022 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3318
+ERROR 2024-09-04 16:18:26,178 log Internal Server Error: /download-report/66/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py", line 196, in user_report_download
+    file_path = os.path.join(settings.MEDIA_ROOT, report.file.name)
+                                                  ^^^^^^^^^^^
+AttributeError: 'Report' object has no attribute 'file'
+INFO 2024-09-04 16:18:26,183 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/66/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:18:26.183337+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+ERROR 2024-09-04 16:18:26,186 basehttp "GET /download-report/66/ HTTP/1.1" 500 81452
+INFO 2024-09-04 16:21:20,627 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
+INFO 2024-09-04 16:21:21,878 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 16:21:33,495 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:21:33.495312+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+INFO 2024-09-04 16:21:33,497 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3318
+ERROR 2024-09-04 16:21:35,921 log Internal Server Error: /download-report/66/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py", line 196, in user_report_download
+    file_path = os.path.join(settings.MEDIA_ROOT, report_file.file.name)
+                                                  ^^^^^^^^^^^^^^^^
+AttributeError: 'Report' object has no attribute 'file'
+INFO 2024-09-04 16:21:35,932 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/66/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:21:35.932862+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+ERROR 2024-09-04 16:21:35,935 basehttp "GET /download-report/66/ HTTP/1.1" 500 81482
+ERROR 2024-09-04 16:21:38,512 log Internal Server Error: /download-report/66/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py", line 196, in user_report_download
+    file_path = os.path.join(settings.MEDIA_ROOT, report_file.file.name)
+                                                  ^^^^^^^^^^^^^^^^
+AttributeError: 'Report' object has no attribute 'file'
+INFO 2024-09-04 16:21:38,519 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/66/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:21:38.519783+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+ERROR 2024-09-04 16:21:38,521 basehttp "GET /download-report/66/ HTTP/1.1" 500 81619
+ERROR 2024-09-04 16:22:55,632 log Internal Server Error: /download-report/66/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py", line 196, in user_report_download
+    file_path = os.path.join(settings.MEDIA_ROOT, report_file.file.name)
+                                                  ^^^^^^^^^^^^^^^^
+AttributeError: 'Report' object has no attribute 'file'
+INFO 2024-09-04 16:22:55,639 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/66/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:22:55.639898+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+ERROR 2024-09-04 16:22:55,641 basehttp "GET /download-report/66/ HTTP/1.1" 500 81482
+INFO 2024-09-04 16:24:34,200 autoreload C:\Users\Hp\OneDrive\Documents\GitHub\Northwind-Engineering\northwindapp\views.py changed, reloading.
+INFO 2024-09-04 16:24:36,127 autoreload Watching for file changes with StatReloader
+INFO 2024-09-04 16:25:17,020 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:25:17.017743+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+INFO 2024-09-04 16:25:17,022 basehttp "GET / HTTP/1.1" 200 117590
+INFO 2024-09-04 16:25:17,110 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-04 16:25:21,622 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:25:21.622135+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+INFO 2024-09-04 16:25:21,623 basehttp "GET /login/ HTTP/1.1" 200 10430
+INFO 2024-09-04 16:25:32,410 middleware Visit logged - IP: 127.0.0.1, Path: /login/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:25:32.410080+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': '8TvlmJXVjyFAYwePG6OgyWPlka4TuB19'}
+INFO 2024-09-04 16:25:32,442 basehttp "POST /login/ HTTP/1.1" 302 0
+INFO 2024-09-04 16:25:32,529 middleware Visit logged - IP: 127.0.0.1, Path: /user-dashboard/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:25:32.529153+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
+INFO 2024-09-04 16:25:32,531 basehttp "GET /user-dashboard/ HTTP/1.1" 200 3327
+INFO 2024-09-04 16:25:34,172 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/66/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:25:34.172501+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
+INFO 2024-09-04 16:25:34,175 basehttp "GET /download-report/66/ HTTP/1.1" 200 2847
+INFO 2024-09-04 16:27:40,131 middleware Visit logged - IP: 127.0.0.1, Path: /download-report/65/, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-04 16:27:40.131450+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
+INFO 2024-09-04 16:27:40,155 basehttp "GET /download-report/65/ HTTP/1.1" 200 2484436

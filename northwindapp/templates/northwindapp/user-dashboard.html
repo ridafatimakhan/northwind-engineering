@@ -51,15 +51,18 @@
         <ul class="list-unstyled">
             {% for report in reports %}
             <li class="mb-3 p-3 rounded shadow-sm">
-                <a href="{{ report.report_file.url }}" target="_blank" class="fw-bold">{{ report.report_file.url|basename }}</a>
+                <a href="{% url 'user_report_download' report.id %}" target="_blank" class="fw-bold">
+                    {{ report.report_file.name|basename }}
+                </a>
                 - {{ report.description }}
-                - {{ report.uploaded_at }}
+                - {{ report.uploaded_at|date:"F j, Y, g:i a" }}
                 <br><br>
             </li>
             {% empty %}
             <li>No files found.</li>
             {% endfor %}
         </ul>
+        
         <br><br><br><br>
         <!-- Button to go back to home page -->
        <!--  <a href="{% url 'index' %}" class="btn btn-primary">Back to Home</a> -->

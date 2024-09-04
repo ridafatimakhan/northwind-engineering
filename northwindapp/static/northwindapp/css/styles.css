@@ -11220,10 +11220,15 @@ html {
 }
 
 
+
+
 /* Statistics Widgets CSS */
 /* Slideshow container */
 #metrics {
-  margin-bottom: -18%;
+  position: relative;
+  padding-top: 50px;
+  padding-bottom: 25px;
+  overflow: hidden; /* Ensure no overflow issues */
 }
 
 .slideshow-container {
@@ -11258,9 +11263,8 @@ html {
   border: 1px solid #ddd; /* Optional: Add border for clarity */
   margin: 10px; /* Add margin for spacing between widgets */
   min-width: calc(100% / 4 - 20px); /* Ensure each widget takes up 1/4th of the slide */
-
+ 
 }
-
 
 /* Next & previous buttons */
 .prev, .next {
@@ -11295,6 +11299,7 @@ html {
 
 /* Dots/bullets/indicators */
 .dot {
+  margin-top: 3%;
   cursor: pointer;
   height: 10px;
   width: 10px;
@@ -11319,6 +11324,7 @@ html {
   background-color: rgb(231, 232, 227);
   width: 70%;
   gap: 1px;
+  margin-bottom: 3%;
 }
 
 .stat-widget:hover {
@@ -11345,5 +11351,99 @@ html {
   font-weight:700;
  
 }
+/* Media Queries */
+
+/* Large screens (desktops) */
+@media (min-width: 1920px) {
+  #metrics{
+    padding-bottom: 50px; /* Increase bottom padding to ensure dots are visible */
+    min-height: 500px; /* Increase minimum height for larger screens */
+
+  }
+  .stat-widget {
+    flex: 1 0 calc(25% - 20px); /* Adjust width to account for gap */
+    margin-bottom: 5%; 
+    margin-top: 50px;  
+    min-width: calc(100% / 4 - 20px); /* Ensure each widget takes up 1/4th of the slide */
+  }
+  .dot {
+    margin-top: 3%;
+    cursor: pointer;
+    height: 10px;
+    width: 10px;
+    margin: 0 2px;
+    background-color: rgb(63, 120, 39);
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+  }
+  
+  .active, .dot:hover {
+    background-color:rgb(73, 127, 52) ;
+  }
+  .stat-widget {
+    text-align: center;
+    margin: 15px 0; /* Reduced margin */
+    padding: 10px;  /* Reduced padding */
+    border:none;
+    /* background-color: #f4f4f4; */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    background-color: rgb(231, 232, 227);
+    width: 70%;
+    gap: 1px;
+    margin-bottom: 3%;
+  }
+  
+  .stat-widget:hover {
+    transform: scale(1.05);
+  }
+  
+  .stat-icon {
+    font-size: 24px;
+    color: rgb(63, 120, 39);
+    margin-bottom: 10px;
+  }
+  
+  .stat-value {
+    font-size: 45px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 5px;
+  }
+  
+  .stat-label {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+    font-weight:700;
+   
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 1199px) {
+  .stat-widget {
+    flex: 1 0 calc(33% - 20px); /* 3 widgets per slide */
+    min-width: calc(100% / 3 - 20px);
+  }
+
+  .mySlides {
+    gap: 20px; /* Adjust the gap between widgets */
+  }
+}
+
+/* Small screens (mobile devices) */
+@media (max-width: 767px) {
+  .stat-widget {
+    flex: 1 0 calc(50% - 20px); /* 2 widgets per slide */
+    min-width: calc(100% / 2 - 20px);
+  }
+
+  .mySlides {
+    flex-direction: column; /* Stack widgets vertically */
+    gap: 10px; /* Adjust the gap between widgets */
+  }
 
 
+}
