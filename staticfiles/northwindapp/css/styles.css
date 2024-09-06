@@ -11263,7 +11263,27 @@ html {
   border: 1px solid #ddd; /* Optional: Add border for clarity */
   margin: 10px; /* Add margin for spacing between widgets */
   min-width: calc(100% / 4 - 20px); /* Ensure each widget takes up 1/4th of the slide */
- 
+  opacity: 0;
+  transform: translateX(100px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+/* Add a class to activate the animation */
+.active-slide .stat-widget {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.stat-widget:nth-child(1) {
+  transition-delay: 0.2s;
+}
+.stat-widget:nth-child(2) {
+  transition-delay: 0.4s;
+}
+.stat-widget:nth-child(3) {
+  transition-delay: 0.6s;
+}
+.stat-widget:nth-child(4) {
+  transition-delay: 0.8s;
 }
 
 /* Next & previous buttons */

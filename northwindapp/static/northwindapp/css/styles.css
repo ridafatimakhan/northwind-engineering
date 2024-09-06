@@ -11263,8 +11263,9 @@ html {
   border: 1px solid #ddd; /* Optional: Add border for clarity */
   margin: 10px; /* Add margin for spacing between widgets */
   min-width: calc(100% / 4 - 20px); /* Ensure each widget takes up 1/4th of the slide */
- 
+  
 }
+
 
 /* Next & previous buttons */
 .prev, .next {
