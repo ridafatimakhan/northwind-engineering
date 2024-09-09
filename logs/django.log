@@ -45308,3 +45308,9 @@ INFO 2024-09-06 23:36:48,326 middleware Visit logged - IP: 127.0.0.1, Path: /, U
 INFO 2024-09-06 23:36:48,330 basehttp "GET / HTTP/1.1" 200 117610
 INFO 2024-09-06 23:37:37,204 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-06 23:37:37.204715+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
 INFO 2024-09-06 23:37:37,207 basehttp "GET / HTTP/1.1" 200 117610
+INFO 2024-09-09 12:13:52,410 autoreload Watching for file changes with StatReloader
+INFO 2024-09-09 12:13:59,387 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-09 12:13:59.367818+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
+INFO 2024-09-09 12:13:59,391 basehttp "GET / HTTP/1.1" 200 119928
+INFO 2024-09-09 12:13:59,477 basehttp "GET /static/northwindapp/css/styles.css HTTP/1.1" 304 0
+INFO 2024-09-09 12:17:41,650 middleware Visit logged - IP: 127.0.0.1, Path: /, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36, Time: 2024-09-09 12:17:41.649395+00:00, Cookies: {'cookie-consent-dismissed': 'true', 'sessionid': 'g9238wk1xx6jqp8c6g9ex6j5kkauw57g', 'csrftoken': 'PPWeej1FLWCEFtCZrjkK2Z5NUVIcygUh'}
+INFO 2024-09-09 12:17:41,653 basehttp "GET / HTTP/1.1" 200 119928
