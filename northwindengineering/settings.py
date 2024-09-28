@@ -31,20 +31,21 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['129.151.207.180', 'localhost','127.0.0.1', '172.20.10.2']
 
-DEFAULT_FROM_EMAIL = 'Northwind Engineering OÜ <drew@northwindengineering.com>'  # Set display name and email
+DEFAULT_FROM_EMAIL = 'Northwind Engineering OÜ <ridafatima0302@gmail.com>'  # Set display name and email
 
 # settings.py
+RECAPTCHA_PUBLIC_KEY = '6LcpnD4qAAAAAJbMQIv7FKW_eB2ttxxIHVgp-F_d'
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = 'smtp.zoho.com'
-#EMAIL_HOST = 'smtp.gmail.com'
+#EMAIL_HOST = 'smtp.zoho.com'
+EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 # Use 465 for SSL
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'drew@northwindengineering.com'
-#EMAIL_HOST_USER = 'ridafatima0302@gmail.com'
-EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
-#EMAIL_HOST_PASSWORD = 'ejqj ocxp wfxg vvlv'
+#EMAIL_HOST_USER = 'drew@northwindengineering.com'
+EMAIL_HOST_USER = 'ridafatima0302@gmail.com'
+#EMAIL_HOST_PASSWORD = 'GknW XLPW m5uV'
+EMAIL_HOST_PASSWORD = 'ejqj ocxp wfxg vvlv'
 EMAIL_SUBJECT_PREFIX = '[Northwind Engineering OÜ]'
 
 # Application definition
@@ -146,19 +147,26 @@ USE_TZ = True
 
 
 # Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/5.0/howto/static-files/
 
-STATIC_URL =  '/static/'
-# Additional locations of static files
 
-# List of finder classes that know how to find static files in various locations.
-STATICFILES_FINDERS = [
-    'django.contrib.staticfiles.finders.FileSystemFinder',
-    'django.contrib.staticfiles.finders.AppDirectoriesFinder',
-]
+#new
 
-# Location where `collectstatic` will copy static files for deployment
+STATIC_URL = '/static/'
+
+
+if DEBUG:
+    STATICFILES_FINDERS = [
+        'django.contrib.staticfiles.finders.FileSystemFinder',
+        'django.contrib.staticfiles.finders.AppDirectoriesFinder',
+    ]
+else:
+    STATICFILES_FINDERS = []
+    STATIC_ROOT = BASE_DIR / 'staticfiles'  # Specify your static folder path here
+
+
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+#new end
+
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.0/ref/settings/#default-auto-field
 

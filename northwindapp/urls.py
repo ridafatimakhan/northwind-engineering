@@ -11,7 +11,8 @@ from .views import delete_client_view
 from .views import newsletter_signup, unsubscribe_post, latest_newsletter_signups, download_signups_pdf, signup_stats, unsubscribe_success, unsubscribe_page
 from .views import generate_pdf
 from .views import delete_unsubscribe_reason,  user_report_download
-
+from django.urls import path
+from .views import log_view
 
 urlpatterns = [
     path('', views.index, name='index'),  # Map root URL to index view
@@ -19,6 +20,7 @@ urlpatterns = [
     path('contact/', views.contact_view, name='contact'),
     path('newsletter-signup/', newsletter_signup, name='newsletter_signup'),
     path('unsubscribe/', unsubscribe_page, name='unsubscribe_page'),
+    path('logs/', log_view, name='log_view'),
     path('unsubscribe/submit/', unsubscribe_post, name='unsubscribe_post'),
     path('unsubscribe/success/', unsubscribe_success, name='unsubscribe_success'),
     path('success/', TemplateView.as_view(template_name="northwindapp/success.html"), name='success'),  

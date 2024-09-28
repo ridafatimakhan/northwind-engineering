@@ -13,5 +13,8 @@
     "design"
   ],
   "author": "Rida Fatima",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "northwind-engineering": "file:"
+  }
 }

@@ -21,6 +21,7 @@ body {
   background-color: var(--bs-body-bg);
   -webkit-text-size-adjust: 100%;
 }
+
 .btn-next {
   color: white;
   margin-left: 10%;
@@ -1102,6 +1103,7 @@ body {
 
 
 /* Clients Styles for carousel */
+/* Clients Styles for carousel */
 #clients {
   background-color: rgb(231, 232, 227);
   overflow: hidden;
@@ -1126,7 +1128,7 @@ body {
     display: flex;
     transition: transform 0.5s ease;
     white-space: nowrap; /* Prevent line breaks within items */
-    gap: 30px; /* Adjust this value for spacing between items */
+    gap: 2px; /* Adjust this value for spacing between items */
     align-items: center; /* Center images vertically */
     width: auto; /* Ensure the width is automatically calculated */
     height:auto;
@@ -1138,10 +1140,16 @@ body {
     height: auto; 
   }
   .carousel-inner a img {
-    width: 100%;
+    width: 83%;
     height: 40%;
     object-fit: cover; 
     display: block; 
+    transition: transform 0.3s ease; /* Ensure the image has a transition */
+
+  }
+  .carousel-inner a:hover img {
+    transform: translateY(-10px); /* Move the image upward */
+    transition: transform 0.4s ease; /* Smooth transition */
   }
   
   .prev-btn, .next-btn {
@@ -1166,6 +1174,38 @@ body {
     right: 60px; /* Adjust as needed */
 }
 
+/* Add border on hover */
+.prev-btn:hover, .next-btn:hover {
+  color: rgb(245, 245, 245); /* Updated text color */
+  background-color: rgb(63, 120, 39); /* Green background on hover */
+  box-shadow: 0 0 0 4px rgb(63, 120, 39), 0 0 0 8px rgba(63, 120, 39, 1); /* Increase border width with an additional shadow */
+}
+
+
+/* Ensure responsiveness */  
+/* Media Query for smaller screens */
+@media screen and (max-width: 768px) {
+  .carousel-inner a {
+    min-width: 90px; /* Reduce the image size */
+  }
+
+  .carousel-inner a img {
+    height: 30%; /* Reduce the image height */
+  }
+
+  .prev-btn, .next-btn {
+    top: 75%; /* Center the buttons vertically */
+    font-size: 28px; /* Adjust the size of the buttons */
+  }
+
+  .prev-btn {
+    left: 10px; /* Align button closer to the left */
+  }
+
+  .next-btn {
+    right: 10px; /* Align button closer to the right */
+  }
+}
 /* Add border on hover */
 .prev-btn:hover, .next-btn:hover {
   color: rgb(245, 245, 245); /* Updated text color */
@@ -11251,7 +11291,7 @@ html {
   display: flex;
   justify-content: space-around;
   gap: 10px; /* Adjust the gap between widgets here */
-
+  cursor: pointer;
 }
 
 /* Individual stat-widget styles */
@@ -11260,10 +11300,11 @@ html {
   box-sizing: border-box;
   padding: 10px;
   background:rgb(231, 232, 227); /* Optional: Add background for better visibility */
-  border: 1px solid #ddd; /* Optional: Add border for clarity */
+  border-bottom: 4px solid rgb(63, 120, 39) !important;
+  border: 1px solid #ddd; 
   margin: 10px; /* Add margin for spacing between widgets */
   min-width: calc(100% / 4 - 20px); /* Ensure each widget takes up 1/4th of the slide */
-  
+  border-bottom: 4px solid rgb(63, 120, 39);
 }
 
 

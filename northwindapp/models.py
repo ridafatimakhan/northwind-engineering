@@ -57,3 +57,15 @@ class UnsubscribeReason(models.Model):
 
     def __str__(self):
         return f"{self.email} - {self.date.strftime('%Y-%m-%d %H:%M:%S')}"    
+
+#visit model
+
+class VisitLog(models.Model):
+    ip_address = models.GenericIPAddressField()
+    path = models.CharField(max_length=255)
+    user_agent = models.TextField()
+    time = models.DateTimeField(auto_now_add=True)
+    cookies = models.JSONField()
+
+    def __str__(self):
+        return f"{self.ip_address} visited {self.path} at {self.time}"    

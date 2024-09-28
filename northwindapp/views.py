@@ -47,16 +47,19 @@ from django.templatetags.static import static  # Import the static function
 from .models import UnsubscribeReason
 from django.views.decorators.http import require_POST
 from urllib.parse import quote
+import requests
+from django.conf import settings
+from .models import VisitLog
 
-# Create your views here.
 
+#home view
 def index(request):
-    background_image_url = static('northwindapp/assets/bg-img/landing.jpg')
+    background_image_url = static('northwindapp/assets/bg-img/landing_reduced.jpg')
     return render(request, 'northwindapp/index.html', {'background_image_url': background_image_url})
 
 
 def login_view(request):
-    background_image_url = static('northwindapp/assets/bg-img/landing.jpg')
+    background_image_url = static('northwindapp/assets/bg-img/landing_reduced.jpg')
 
     if request.method == 'POST':
         email = request.POST.get('email')
@@ -319,30 +322,59 @@ def delete_client_view(request, client_id):
     messages.success(request, 'Client deleted successfully.')
     return redirect('admin-dashboard')
 
+
+
+
+
+
 def contact_view(request):
     if request.method == 'POST':
         form = ContactForm(request.POST)
-        if form.is_valid():
-            name = form.cleaned_data['name']
-            email = form.cleaned_data['email']  # The user's email
-            phone = form.cleaned_data['phone']
-            message = form.cleaned_data['message']
-            
-            # Construct the email message
-            subject = f"New Contact Form Submission from {name}"
-            email_message = f"Name: {name}\nEmail: {email}\nPhone: {phone}\nMessage:\n{message}"
-            
-            # Use the authenticated email as the sender
-            from_email = f'Northwind Engineering <{settings.EMAIL_HOST_USER}>'
-            
-            # Send the email to the contact person
-            send_mail(subject, email_message, from_email, ['drew@northwindengineering.com'])
-            
-            return redirect('success')  # Redirect to a success page or render a success template
+        recaptcha_response = request.POST.get('g-recaptcha-response')
+
+        # Verify reCAPTCHA
+        verify_url = 'https://www.google.com/recaptcha/api/siteverify'
+        data = {
+            'secret': settings.RECAPTCHA_PRIVATE_KEY,  # Your private key
+            'response': recaptcha_response
+        }
+        response = requests.post(verify_url, data=data)
+        result = response.json()
+
+        # Check if reCAPTCHA was successful and evaluate score
+        if result.get('success') and result.get('score', 0) >= 0.5:  # Example threshold for v3
+            if form.is_valid():
+                name = form.cleaned_data['name']
+                email = form.cleaned_data['email']
+                phone = form.cleaned_data['phone']
+                message = form.cleaned_data['message']
+
+                # Construct the email message
+                subject = f"New Contact Form Submission from {name}"
+                email_message = f"Name: {name}\nEmail: {email}\nPhone: {phone}\nMessage:\n{message}"
+
+                # Use the authenticated email as the sender
+                from_email = f'Northwind Engineering <{settings.EMAIL_HOST_USER}>'
+
+                # Send the email to the contact person
+                send_mail(subject, email_message, from_email, ['ridafatima0302@gmail.com'])
+
+                return redirect('success')  # Redirect to a success page or render a success template
+            else:
+                form.add_error(None, 'Form is invalid. Please check the fields and try again.')
+        else:
+            # Handle reCAPTCHA failure based on score
+            if result.get('score', 0) < 0.5:
+                form.add_error(None, 'Suspicious activity detected. Please try again.')
+            else:
+                form.add_error(None, 'Invalid reCAPTCHA. Please try again.')
+
     else:
         form = ContactForm()
-    
+
     return render(request, 'northwindapp/contact.html', {'form': form})
+
+
 
 translator = Translator()
 
@@ -587,9 +619,9 @@ def generate_pdf(request):
 def sample_report_view(request, report_id):
     # Define the mapping between report IDs and file names
     report_files = {
-        'power_curves': 'sample_report_1.pdf',
-        'extreme_loads': 'extreme_loads.pdf',
-        'fatigue_loads': 'fatigue_loads.pdf',
+        'power_curves': 'NE-029-01_powercurve_rev1.pdf',
+        'extreme_loads': 'NE-029-02_extreme_rev1.pdf',
+        'fatigue_loads': 'NE-029-02_fatigue_rev1.pdf',
     }
 
     # Get the file name from the mapping
@@ -610,3 +642,4 @@ def sample_report_view(request, report_id):
         response = HttpResponse(report_file.read(), content_type='application/pdf')
         response['Content-Disposition'] = f'attachment; filename="{file_name}"'
         return response
+

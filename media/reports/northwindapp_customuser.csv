@@ -1,8 +1,0 @@
-id,password,last_login,is_superuser,first_name,last_name,is_staff,is_active,date_joined,full_name,email,phone_number,address,user_type
-10,pbkdf2_sha256$720000$bDZubDaeCQqZLolP7spsxk$GM4X3pq2skeFm2yI1/YXE63qDv/DjPse3wSmgLfBXoY=,2024-08-02 09:01:32.864330,0,,,1,1,2024-07-18 16:12:32.313771,,admin@example.com,,,client
-14,pbkdf2_sha256$720000$6qyIwv5E4Q5koAWhgl3IxJ$JxjDh/XT1CckSivWJV5kzlmF4X0oU+RmGzkSHwv4L+4=,2024-08-01 09:58:13.686424,0,,,0,0,2024-07-22 07:53:02.895870,Rida Fatima,ridafatima0302@gmail.com,58269617,"Kotka 8-12, 11315 Tallinn Estonia",client
-15,pbkdf2_sha256$720000$dpchcS6VV9ZlANpBpBAH6P$g3bR33Wac39QHhEAbky0wHAuDL3ULzfAnH+0Iks2qWU=,,0,,,0,1,2024-07-28 19:07:26.979299,Test client,test@example.com,45678999,random,client
-17,pbkdf2_sha256$720000$xOxoeK9zL3j5l034FXXcJ4$FlYrSEl8BwoM+cqq74/S8mqYrjA4ca/ATt6hs0eRMUE=,,0,,,0,0,2024-07-28 23:03:48.315253,Client Three,client3@example.com,12345678765,Some random address,client
-19,pbkdf2_sha256$720000$FPo3mSGwAZOwrYIgT1QmJj$k3WEuN5n6u+feFIAuPMueJK2vrpNE4z799Th4IbEjLo=,2024-07-28 23:20:36.076579,0,,,0,1,2024-07-28 23:17:00.856604,Rida Fatima,rida@ut.ee,58269617,"Kotka 8-12, 11315 Tallinn Estonia",admin
-20,pbkdf2_sha256$720000$ajWqC9zKl88bRO9F8G1VTc$i76MoxCW1kWcbtYGt46aqDLwsR8PUlnrcDxpmh414xw=,,0,,,0,1,2024-08-01 10:26:06.735231,Test,test5@example.com,12345678905,Test address,client
-21,pbkdf2_sha256$720000$9Dzy8mLAFO5ZwzuifoUh91$SVrGl/ec1G9uj9kxY8E51LlzsJa4vZf8B961/1DTWV4=,,0,,,0,1,2024-08-01 10:26:59.355561,Test,random@example.com,12345678905,Test address,client

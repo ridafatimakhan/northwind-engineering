@@ -51,6 +51,9 @@
          <link href="{% static 'northwindapp/css/styles.css' %}" rel="stylesheet" />
         <!-- Custom JS -->
         {% comment %} <script src="{% static 'northwindapp/js/main.js' %}"></script> {% endcomment %}
+        
+        <script src="https://www.google.com/recaptcha/enterprise.js?render=6LcpnD4qAAAAAJbMQIv7FKW_eB2ttxxIHVgp-F_d"></script>
+
     </head>
     
    
@@ -80,8 +83,10 @@
                         <li class="nav-item">
                             <a class="nav-link" href="#home">HOME</a>
                         </li>
+                           
                         <li class="nav-item">
-                            <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
+                            <a class="nav-link" href="#
+                            ">TESTIMONIALS</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#services">SERVICES</a>
@@ -110,6 +115,7 @@
                         <li class="nav-item">
                             <a class="nav-link" href="{% url 'login' %}">LOGIN</a>
                         </li>
+                      
                        <!-- Custom Dropdown Container -->
                         <li class="nav-item language-selector">
                             <input type="hidden" id="language-select" value="en">
@@ -157,11 +163,15 @@
                                 </ul>
                             </div>
                         </li>
-
+                       
+                     
                     </ul>
+                      
                 </div>
             </div>
+
         </nav>
+      
 
         <script>
             document.addEventListener('DOMContentLoaded', function () {
@@ -332,6 +342,7 @@
                             <div class="btn-group">
                                 <a id="button" class="add" href="#testimonials">Learn More</a>
                             </div>
+
                         </div>
                     </div>
                 </div>
@@ -404,6 +415,42 @@
                     <div class="testimonial-slider">
                         <div class="testimonial-card">
                             <div class="chat-box">
+                                <p class="testimonial-text" >"We hired Northwind Engineering to produce aeroelastic loads calculations for our 20kW and 30kW variable speed, pitch regulated wind turbines. Drew also aided us as an engineering resource and supported several key projects. Northwind Engineering surpassed all expectations and delivered projects and reports ahead of schedule. The professionalism, motivation and high-level of expertise is hard to find! We would not hesitate to recommend Northwind Engineering. Look forward to working with them again in the near future."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person9-shane.jpg' %}" alt="Person 1" class="person-image">
+                                <p class="person-name">Shane Ledwith<br><span class="testimonial-author-line2">Design Manager - Kodair-Wind-Design</span></p>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"I am pleased to recommend Northwind Engineering for their exceptional services in aeroelastic modelling. They provided critical expertise during one of our turbines re-design and were always available for technical support whenever we had problems or questions. Their services were delivered within the agreed-upon timelines, with comprehensive documentation that integrated smoothly with our processes. Drew's professionalism and friendly customer service made our collaboration productive and enjoyable."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person10-sabina.jpg' %}" alt="Person 1" class="person-image">
+                                <p class="person-name">Sabina Auguscik<br><span class="testimonial-author-line2">Structural Design Engineer - Eocycle</span></p>
+                            </div>
+                        </div>	
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"I worked with Drew for 4 years in various roles, as colleague and manager in Blades R&D. Drew contributed to blade technology development projects both as an aerodynamics engineer and project manager. He has a good aerodynamic background and is creative in finding new solutions. Drew is a pro-active, outgoing person who thrives on taking responsibility and driving projects forward."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person11-alex.jpg' %}" alt="Person 1" class="person-image">
+                                <p class="person-name">Alex Loeven<br><span class="testimonial-author-line2">Head of Rotor Performance - Siemens Gamesa</span></p>
+                            </div>
+                        </div>	
+                        <div class="testimonial-card">
+                            <div class="chat-box">
+                                <p class="testimonial-text" >"We have been working with Northwind Engineering on several occasions since 2018. From prototype testing to load calculations and FEM analysis etc. Lately we had Northwind Engineering helping us with a blade structural verification for certification purposes. Every time we experience very professional service and fast response."</p>
+                            </div>
+                            <div class="person-info">
+                                <img src="{% static 'northwindapp/assets/t-img/person12-ulrich.jpg' %}" alt="Person 1" class="person-image">
+                                <p class="person-name">Ulrich Høgenhaven<br><span class="testimonial-author-line2">CEO - Viking Wind</span></p>
+                            </div>
+                        </div>		
+                        <div class="testimonial-card">
+                            <div class="chat-box">
                                 <p class="testimonial-text" >"Drew did some FAST modeling for us and delivered some much needed data very quickly. Communications from him were very timely, precise and professional. He confirmed what he understood to be done and proceeded to do exactly that in a very timely and precise way. He is extremely competent and a pleasure to work with. We would not at all hesitate to work with him again."</p>
                             </div>
                             <div class="person-info">
@@ -474,6 +521,8 @@
                                 <p class="person-name">Josh Groleau<br><span class="testimonial-author-line2">CEO - Pecos Wind Power</span></p>
                             </div>
                         </div>
+
+
                     </div>
                 </div>
             </div>
@@ -573,6 +622,31 @@
                         <div class="separator"></div>
                         <div class="sub-divider" >TECHNOLOGY DEVELOPMENT AND INTEGRATION</div>
                     </div>
+                    {% comment %} <!--Add a new service block-->
+                    <div class="service-block">
+                        <div class="icon"><i class="bi-gear-fill"></i></div>
+                        <h3 >add a new heading</h3>
+                        <p >add new line</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider" >replace with new text</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider">replace with new text</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >replace with new text</div>
+                    </div>
+                     <!--Add a new service block-->
+                     <div class="service-block">
+                        <div class="icon"><i class="bi-gear-fill"></i></div>
+                        <h3 >add a new heading</h3>
+                        <p >add new line</p>
+                        <div class="divider"></div>
+                        <div class="sub-divider" >replace with new text</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider">replace with new text</div>
+                        <div class="separator"></div>
+                        <div class="sub-divider" >replace with new text</div>
+                    </div> {% endcomment %}
+
                 </div>
             </div> <br><br><br>
         </section>
@@ -622,6 +696,18 @@
                         <a href="{% url 'sample_report_view' 'fatigue_loads' %}" target="_blank" rel="noopener noreferrer">See Sample Report</a>
                     </div>
                 </div>
+                 {% comment %} <!-- Report New -->
+                <div class="report-card">
+                    <div class="img-container">
+                    <img src="{% static 'northwindapp/assets/reports/newreport.png' %}" alt="FATIGUE LOADS">
+                    </div>
+                    <div class="content">
+                        <h3>New report heading</h3>
+                        <div class="divider"></div>
+                        <p >New report description.</p><br><br><br><br>
+                        <a href="{% url 'sample_report_view' 'new_report' %}" target="_blank" rel="noopener noreferrer">See Sample Report</a>
+                    </div>
+                </div> {% endcomment %}
             </div><br><br>
         </section>
         <!-- showcase projects -->
@@ -638,7 +724,7 @@
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p2.png' %}" alt="Project 2">
+                                <img src="{% static 'northwindapp/assets/projects/p2_2.jpg' %}" alt="Project 2">
                                 <h3>AEROELASTIC SIMULATIONS OF 75KW WIND TURBINE FOR DESIGN LOADS</h3>
                             </div>
                             <div class="project-back">
@@ -696,7 +782,7 @@
                     <div class="project-item">
                         <div class="project-card">
                             <div class="project-front">
-                                <img src="{% static 'northwindapp/assets/projects/p1.png' %}" alt="Project 1">
+                                <img src="{% static 'northwindapp/assets/projects/p1_2.jpg' %}" alt="Project 1">
                                 <h3>AEROELASTIC SIMULATIONS OF 2.3MW WIND TURBINE FOR LIFETIME EXTENSION</h3>
                             </div>
                             <div class="project-back">
@@ -852,6 +938,39 @@
                             </div>
                         </div>
                     </div>
+                     {% comment %} <!-- Project 13 -->
+                     <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p13.jpg' %}" alt="Project 13">
+                                <h3>new project heading</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>add lines for the project back side</li>
+                                        <li>add lines for the project back side</li>                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                     <!-- Project 14 -->
+                     <div class="project-item">
+                        <div class="project-card">
+                            <div class="project-front">
+                                <img src="{% static 'northwindapp/assets/projects/p14.jpg' %}" alt="Project 14">
+                                <h3>new project heading</h3>
+                            </div>
+                            <div class="project-back">
+                                <p class="project-description">
+                                    <ul>
+                                        <li>add lines for the project back side</li>
+                                        <li>add lines for the project back side</li>                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div> {% endcomment %}
                 </div>
             </div>      
         </section>
@@ -879,7 +998,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Drew Gertz, MASc.</h5> {% endcomment %}
                                 <ul>
                                     <li>13+ years experience in wind turbine modeling and design</li>
                                     <li>Several years R&D experience in Danish wind industry (Siemens, DTU)</li>
@@ -909,7 +1027,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Ali Hassan Khan, PhD.</h5><br> {% endcomment %}
                                 <ul>
                                     <li>Industry experience simulating Vertical (VAWTs) and Horizontal (HAWTs) axis wind turbines in CFD</li>
                                     <li>Experience in mechanical design (CAD, FEA)</li>
@@ -937,7 +1054,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Joseph Spossey, B.Eng.</h5><br> {% endcomment %}
                                     <ul>
                                     <li>15+ years wind industry experience</li>
                                     <li>Former technical expert and manager of the global wind team at Intertek</li>
@@ -966,7 +1082,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Michael Shives, PhD.</h5> <br> {% endcomment %}
                                 <ul>
                                     <li>7+ years industry experience in CFD and modeling rigid body dynamics</li>
                                     <li>Experience designing novel turbine CFD methods, creating methods for predicting tidal/wind farm energy yield with many interacting wakes, designing novel CFD/Blade-Element based routine to optimize turbine blades</li>
@@ -993,7 +1108,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Giorgio Demurtas, PhD.</h5><br> {% endcomment %}
                                 <ul>
                                     <li>10+ years industry experience in wind and solar industries as electrical and conrols engineer</li>  
                                     <li>In depth knowledge of control theory and implementation</li>
@@ -1014,8 +1128,6 @@
                                 <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/network.jpg' %}" alt="Team Member 1">
                                 <h4>Strong Network</h4>
                                 <p class="text-muted">
-                                    {% comment %} Be a Part of<br>
-                                    Our Success Story<br> {% endcomment %}
                                  <!-- LinkedIn Icon and Link -->
                                  <a href="https://www.linkedin.com/company/northwind-engineering/?trk=similar-pages&originalSubdomain=ee" target="_blank">
                                     <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
@@ -1023,7 +1135,6 @@
                                 </p>
                             </div>
                             <div class="flip-card-back">
-                                {% comment %} <h5>Strong Network</h5><br> {% endcomment %}
                                 <ul>
                                     <li>Over our years in industry and academia we have built up an excellent network of contacts and advisors that we leverage strategically to enhance our capabilities</li>
                                 </ul>   
@@ -1034,7 +1145,61 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Repeat for more team members -->
+                    {% comment %} <!-- Repeat for more team members -->
+                    <div class="flip-card" onclick="toggleFlip(this)">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/ingdemurtas.jpg' %}" alt="Team Member 3">
+                                <h4>new team member</h4>
+                                <p class="text-muted">
+                                    add position<br>
+                                    Specialty: add here<br>
+                                     <!-- LinkedIn Icon and Link , update the links-->
+                                    <a href="https://www.linkedin.com/in/giorgiodemurtas/?locale=it_IT" target="_blank">
+                                        <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                    </a>
+                                </p>
+                            </div>
+                            <div class="flip-card-back">
+                                <ul>
+                                    <li>add description line</li>  
+                                    <li>add description line</li>  
+                                    <li>add description line</li>                                  </ul>  
+                                 <!-- LinkedIn Icon and Link, update links -->
+                                 <a href="https://www.linkedin.com/in/giorgiodemurtas/?locale=it_IT" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>  
+                            </div>
+                        </div>
+                    </div>
+                      <!-- Repeat for more team members -->
+                      <div class="flip-card" onclick="toggleFlip(this)">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img class="img-fluid rounded-circle" src="{% static 'northwindapp/assets/teams/ingdemurtas.jpg' %}" alt="Team Member 3">
+                                <h4>new team member</h4>
+                                <p class="text-muted">
+                                    add position<br>
+                                    Specialty: add here<br>
+                                     <!-- LinkedIn Icon and Link , update the links-->
+                                    <a href="https://www.linkedin.com/in/giorgiodemurtas/?locale=it_IT" target="_blank">
+                                        <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                    </a>
+                                </p>
+                            </div>
+                            <div class="flip-card-back">
+                                <ul>
+                                    <li>add description line</li>  
+                                    <li>add description line</li>  
+                                    <li>add description line</li>                                  </ul>  
+                                 <!-- LinkedIn Icon and Link, update links -->
+                                 <a href="https://www.linkedin.com/in/giorgiodemurtas/?locale=it_IT" target="_blank">
+                                    <i class="bi bi-linkedin" style="font-size: 1.5rem; color: #0077B5;"></i>
+                                </a>  
+                            </div>
+                        </div>
+                    </div> {% endcomment %}
+
                  </div>
             </div>
         </section>
@@ -1343,6 +1508,10 @@ function toggleFlip(card) {
                             <a href="https://kitex.tech/" target="_blank" rel="noopener noreferrer">
                                 <img src="{% static 'northwindapp/assets/clients/kite.png' %}" alt="Client 15">
                             </a>
+                            {% comment %} <!--more clients, add image in the folder for client and the code here. -->
+                            <a href="https://kitex.tech/" target="_blank" rel="noopener noreferrer">
+                                <img src="{% static 'northwindapp/assets/clients/kite.png' %}" alt="Client 15">
+                            </a> {% endcomment %}
                         </div>
                     </div>  
                     <button class="next-btn" aria-label="Next slide">&gt;</button>
@@ -1360,7 +1529,7 @@ function toggleFlip(card) {
                 const carouselItems = document.querySelectorAll('.carousel-inner a');
                 const itemStyle = window.getComputedStyle(carouselItems[0]);
                 const itemWidth = carouselItems[0].offsetWidth + parseInt(itemStyle.marginRight); // Include margin
-                const itemsToShow = 6; // Number of items to show at once
+                const itemsToShow = 4; // Number of items to show at once
                 const totalItems = carouselItems.length;
                 let index = 0;
             
@@ -1428,37 +1597,45 @@ function toggleFlip(card) {
                     <div class="row">
                         <!-- Contact Form Column -->
                         <div class="col-lg-6">
-                            <form method="POST" action="{% url 'contact' %}">
+                            <form id="contact-form" method="POST" action="{% url 'contact' %}">
                                 {% csrf_token %}
+                                <!-- Hidden input for reCAPTCHA token -->
+                                <input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response">
+                        
                                 <div class="mb-3 row">
-                                    <label for="name" class="col-sm-4 col-form-label text-end label-black" >Full name:</label>
+                                    <label for="name" class="col-sm-4 col-form-label text-end label-black">Full name:</label>
                                     <div class="col-sm-8">
-                                        <input class="form-control" id="name" name="name" type="text"  placeholder="Enter your name..." required autocomplete="name"  />
+                                        <input class="form-control" id="name" name="name" type="text" placeholder="Enter your name..." required autocomplete="name" />
                                     </div>
                                 </div>
                                 <div class="mb-3 row">
-                                    <label for="email" class="col-sm-4 col-form-label text-end label-black" >Email address:</label>
+                                    <label for="email" class="col-sm-4 col-form-label text-end label-black">Email address:</label>
                                     <div class="col-sm-8">
                                         <input class="form-control" id="email" name="email" type="email" placeholder="name@example.com" required autocomplete="email" />
                                     </div>
                                 </div>
                                 <div class="mb-3 row">
-                                    <label for="phone" class="col-sm-4 col-form-label text-end label-black" >Phone number:</label>
+                                    <label for="phone" class="col-sm-4 col-form-label text-end label-black">Phone number:</label>
                                     <div class="col-sm-8">
-                                        <input class="form-control" id="phone" name="phone" type="tel" placeholder="(123) 456-7890" required autocomplete="tel"  />
+                                        <input class="form-control" id="phone" name="phone" type="tel" placeholder="(123) 456-7890" required autocomplete="tel" />
                                     </div>
                                 </div>
                                 <div class="mb-3 row">
-                                    <label for="message" class="col-sm-4 col-form-label text-end label-black" >Your message:</label>
+                                    <label for="message" class="col-sm-4 col-form-label text-end label-black">Your message:</label>
                                     <div class="col-sm-8">
-                                        <textarea class="form-control" id="message" name="message" placeholder="Enter your message here..." required ></textarea>
+                                        <textarea class="form-control" id="message" name="message" placeholder="Enter your message here..." required></textarea>
                                     </div>
                                 </div>
                                 <div class="d-grid text-end">
-                                    <button class="add" type="submit">Send</button>
+                                    <button class="g-recaptcha add" 
+                                            data-sitekey="6LcpnD4qAAAAAJbMQIv7FKW_eB2ttxxIHVgp-F_d"
+                                            data-callback='onSubmit' 
+                                            data-action='submit'>Send
+                                    </button>
                                 </div>
                             </form>
                         </div>
+                        
             
                         <!-- Map Column -->
                         <div class="col-lg-6">
@@ -1503,6 +1680,24 @@ function toggleFlip(card) {
                 .bindPopup('Northwind Engineering')
                 .openPopup();
         </script>
+        <script>
+            grecaptcha.enterprise.ready(function() {
+                document.getElementById('submit-btn').addEventListener('click', function(event) {
+                    event.preventDefault();  // Prevent form submission before reCAPTCHA validation
+                    grecaptcha.enterprise.execute('6LcpnD4qAAAAAJbMQIv7FKW_eB2ttxxIHVgp-F_d', {action: 'submit'}).then(function(token) {
+                        // Add the token to the hidden input field
+                        document.getElementById('g-recaptcha-response').value = token;
+                        // Submit the form after reCAPTCHA validation
+                        document.getElementById('contact-form').submit();
+                    });
+                });
+            });
+        </script>
+        {% comment %} function onSubmit(token) {
+            document.getElementById('g-recaptcha-response').value = token;
+            document.getElementById('contact-form').submit();
+        } {% endcomment %}
+
         {% include 'northwindapp/footer_home.html' %}
     </body>
 </html>
